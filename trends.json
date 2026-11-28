@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-28T21:00:17Z",
+  "updated": "2026-11-28T21:29:55Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "carlos miguel",
+      "name": "milton delgado",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "sosa palmeiras",
-      "traffic": "500+",
+      "name": "barcelona sc - aucas",
+      "traffic": "200+",
       "rank": 2
+    },
+    {
+      "name": "clima san rafael",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "xuxa",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "lille",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "joaquín correa",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "carlos miguel",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "sosa palmeiras",
+      "traffic": "1000+",
+      "rank": 8
     },
     {
       "name": "tomas palacios",
       "traffic": "200+",
-      "rank": 3
-    },
-    {
-      "name": "estadísticas de palmeiras contra estudiantes de la plata",
-      "traffic": "500+",
-      "rank": 4
-    },
-    {
-      "name": "alexis castro",
-      "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "clima montevideo",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "le mans football club - losc",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "gustavo gómez",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "abel ferreira",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "disney",
-      "traffic": "1000+",
+      "name": "joaquín piquerez",
+      "traffic": "500+",
       "rank": 10
     }
   ]
