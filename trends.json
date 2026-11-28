@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-28T18:00:17Z",
+  "updated": "2026-11-28T18:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "atletico madrid",
-      "traffic": "200+",
+      "name": "stuttgart - frankfurt",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "adolfo cambiaso",
-      "traffic": "200+",
+      "name": "lazio vs",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "angers - lens",
+      "name": "alerta amarilla",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "premier league",
-      "traffic": "2000+",
+      "name": "psv",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "edlp",
+      "name": "charlotte fc - chicago fire",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "elche c. f. - atlético madrid",
-      "traffic": "20000+",
+      "name": "clima tandil",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "ipswich - aston villa",
-      "traffic": "2000+",
+      "name": "atletico madrid",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "torino - lazio",
-      "traffic": "1000+",
+      "name": "adolfo cambiaso",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "posiciones de hamburgo s.v. contra bayern",
+      "name": "premier",
       "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "united vs",
-      "traffic": "500+",
+      "name": "angers - lens",
+      "traffic": "200+",
       "rank": 10
     }
   ]
