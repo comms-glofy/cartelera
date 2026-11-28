@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-28T22:00:20Z",
+  "updated": "2026-11-28T22:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "discapacidad",
-      "traffic": "200+",
+      "name": "vélez - independiente",
+      "traffic": "5000+",
       "rank": 1
     },
     {
-      "name": "madrid",
+      "name": "wizards - magic",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "le havre - racing de estrasburgo",
+      "name": "radar",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "gabigol",
-      "traffic": "100+",
+      "name": "recopa sudamericana",
+      "traffic": "2000+",
       "rank": 4
     },
     {
-      "name": "juan román riquelme",
+      "name": "finales de libertadores",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "conmebol",
-      "traffic": "200+",
+      "name": "posiciones de psg contra fc lorient",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "milton delgado",
-      "traffic": "200+",
+      "name": "posiciones de inter milan contra genoa",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "felipe melo",
-      "traffic": "500+",
+      "name": "la liga",
+      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "barcelona sc - aucas",
+      "name": "posiciones de macará contra liga de quito",
       "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "edlp vs palmeiras",
-      "traffic": "100+",
+      "name": "joaquin correa",
+      "traffic": "500+",
       "rank": 10
     }
   ]
