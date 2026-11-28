@@ -1,20 +1,20 @@
 {
-  "updated": "2026-11-28T18:30:16Z",
+  "updated": "2026-11-28T19:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "stuttgart - frankfurt",
-      "traffic": "100+",
+      "name": "fabián mazzei",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "lazio vs",
-      "traffic": "100+",
+      "name": "stuttgart - frankfurt",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "alerta amarilla",
+      "name": "lazio vs",
       "traffic": "100+",
       "rank": 3
     },
@@ -24,33 +24,33 @@
       "rank": 4
     },
     {
+      "name": "alerta amarilla",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
       "name": "charlotte fc - chicago fire",
       "traffic": "100+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "clima tandil",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "atletico madrid",
-      "traffic": "500+",
-      "rank": 7
+      "traffic": "1000+",
+      "rank": 8
     },
     {
       "name": "adolfo cambiaso",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "premier",
       "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "angers - lens",
-      "traffic": "200+",
       "rank": 10
     }
   ]
