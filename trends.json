@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-28T23:00:19Z",
+  "updated": "2026-11-28T23:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "deportivo madryn - gimnasia jujuy",
-      "traffic": "500+",
+      "name": "daniel hadad",
+      "traffic": "200+",
       "rank": 1
+    },
+    {
+      "name": "hija",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "deportivo madryn - gimnasia jujuy",
+      "traffic": "2000+",
+      "rank": 3
     },
     {
       "name": "brad pitt",
       "traffic": "100+",
-      "rank": 2
-    },
-    {
-      "name": "selección de rugby de escocia",
-      "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "mundial de clubes",
-      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "veron",
-      "traffic": "100+",
+      "name": "selección de rugby de escocia",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "cotización dólar blue hoy",
-      "traffic": "100+",
+      "name": "mundial de clubes",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "vélez - independiente",
-      "traffic": "10000+",
+      "name": "el dia",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "wizards - magic",
+      "name": "veron",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "radar",
+      "name": "cotización dólar blue hoy",
       "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "recopa sudamericana",
-      "traffic": "2000+",
+      "name": "vélez - independiente",
+      "traffic": "50000+",
       "rank": 10
     }
   ]
