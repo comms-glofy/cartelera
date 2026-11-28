@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-28T17:00:17Z",
+  "updated": "2026-11-28T17:30:14Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "elche c. f. - atlético madrid",
-      "traffic": "2000+",
+      "name": "angers - lens",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "ipswich - aston villa",
-      "traffic": "200+",
+      "name": "edlp",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "posiciones de hamburgo s.v. contra bayern",
-      "traffic": "500+",
+      "name": "elche c. f. - atlético madrid",
+      "traffic": "5000+",
       "rank": 3
     },
     {
-      "name": "torino - lazio",
-      "traffic": "200+",
+      "name": "ipswich - aston villa",
+      "traffic": "2000+",
       "rank": 4
     },
     {
-      "name": "united vs",
-      "traffic": "200+",
+      "name": "posiciones de hamburgo s.v. contra bayern",
+      "traffic": "1000+",
       "rank": 5
+    },
+    {
+      "name": "torino - lazio",
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "liga inglesa",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "inglaterra - nueva zelanda",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "noche de los templos",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "clima mendoza",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "entradas boca vs platense",
-      "traffic": "500+",
+      "name": "clima mendoza",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
