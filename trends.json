@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-28T22:30:22Z",
+  "updated": "2026-11-28T23:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "vélez - independiente",
-      "traffic": "5000+",
+      "name": "deportivo madryn - gimnasia jujuy",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "wizards - magic",
+      "name": "brad pitt",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "radar",
+      "name": "selección de rugby de escocia",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "recopa sudamericana",
-      "traffic": "2000+",
+      "name": "mundial de clubes",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "finales de libertadores",
+      "name": "veron",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "posiciones de psg contra fc lorient",
-      "traffic": "1000+",
+      "name": "cotización dólar blue hoy",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "posiciones de inter milan contra genoa",
-      "traffic": "1000+",
+      "name": "vélez - independiente",
+      "traffic": "10000+",
       "rank": 7
     },
     {
-      "name": "la liga",
-      "traffic": "1000+",
+      "name": "wizards - magic",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "posiciones de macará contra liga de quito",
-      "traffic": "500+",
+      "name": "radar",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "joaquin correa",
-      "traffic": "500+",
+      "name": "recopa sudamericana",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
