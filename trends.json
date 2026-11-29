@@ -1,36 +1,36 @@
 {
-  "updated": "2026-11-29T06:30:17Z",
+  "updated": "2026-11-29T07:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "plantium s.a.",
+      "name": "sorteo loto plus",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "ministro de economía",
-      "traffic": "100+",
+      "name": "plantium s.a.",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "radio",
+      "name": "ministro de economía",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "los ángeles",
-      "traffic": "1000+",
+      "name": "radio",
+      "traffic": "100+",
       "rank": 4
-    },
-    {
-      "name": "loto plus",
-      "traffic": "200+",
-      "rank": 5
     },
     {
       "name": "ferrocarril",
       "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "terremoto",
+      "traffic": "1000+",
       "rank": 6
     },
     {
