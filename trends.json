@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-29T23:00:16Z",
+  "updated": "2026-11-29T23:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "boca juniors - gimnasia",
-      "traffic": "20000+",
+      "name": "ayuso",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "cuándo juega boca",
+      "name": "argentina vs alemania",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "estrella del sur",
+      "name": "lautaro rivero",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "posiciones de real sociedad contra sevilla fc",
+      "name": "olimpo",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "mark tuan",
+      "name": "darío benedetto",
       "traffic": "100+",
       "rank": 5
     },
     {
+      "name": "boca juniors - gimnasia",
+      "traffic": "100000+",
+      "rank": 6
+    },
+    {
+      "name": "posiciones de real sociedad contra sevilla fc",
+      "traffic": "500+",
+      "rank": 7
+    },
+    {
+      "name": "mark tuan",
+      "traffic": "100+",
+      "rank": 8
+    },
+    {
       "name": "superliga",
       "traffic": "500+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "primera c",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "telekino hoy",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "cañuelas fc",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "ada colau",
-      "traffic": "100+",
       "rank": 10
     }
   ]
