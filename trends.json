@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-29T11:00:16Z",
+  "updated": "2026-11-29T11:26:39Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "marte",
-      "traffic": "100+",
+      "name": "everton - liverpool",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "mendoza",
-      "traffic": "1000+",
+      "name": "2026",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "guillermo barros schelotto",
+      "name": "udinese - fiorentina",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "el niño",
-      "traffic": "2000+",
+      "name": "nicolás otamendi",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "mike love",
-      "traffic": "500+",
+      "name": "pumas seven",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "plantium s.a.",
-      "traffic": "5000+",
+      "name": "29 de noviembre",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "ministro de economía",
-      "traffic": "200+",
+      "name": "moto gp",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "radio",
-      "traffic": "100+",
+      "name": "marte",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "los ángeles",
+      "name": "mendoza",
       "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "loto plus",
-      "traffic": "500+",
+      "name": "guillermo barros schelotto",
+      "traffic": "200+",
       "rank": 10
     }
   ]
