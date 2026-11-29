@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T08:00:16Z",
+  "updated": "2026-11-29T08:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -10,7 +10,7 @@
     },
     {
       "name": "plantium s.a.",
-      "traffic": "500+",
+      "traffic": "1000+",
       "rank": 2
     },
     {
@@ -24,33 +24,33 @@
       "rank": 4
     },
     {
-      "name": "clasificación f1",
-      "traffic": "2000+",
-      "rank": 5
-    },
-    {
       "name": "loto plus",
       "traffic": "200+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "ferrocarril",
       "traffic": "500+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "terremoto",
       "traffic": "1000+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "américa - monterrey",
       "traffic": "500+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "boca mañana",
       "traffic": "200+",
+      "rank": 9
+    },
+    {
+      "name": "river id",
+      "traffic": "500+",
       "rank": 10
     }
   ]
