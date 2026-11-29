@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-29T20:00:18Z",
+  "updated": "2026-11-29T20:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "lyon - mónaco",
-      "traffic": "200+",
+      "name": "como",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "los ronisch",
+      "name": "sport huancayo - universitario",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "pp españa",
-      "traffic": "1000+",
+      "name": "flamengo vs",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "miniserie",
-      "traffic": "200+",
+      "name": "cerro - guaraní",
+      "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "china suárez",
+      "name": "como fc",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "real sociedad - sevilla",
+      "name": "posiciones de celta de vigo contra villarreal club de fútbol",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "rosario central - barracas central",
-      "traffic": "20000+",
+      "name": "agustín canapino",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "bundesliga",
+      "name": "los ronisch",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "como - juventus",
-      "traffic": "2000+",
+      "name": "lyon - mónaco",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "posiciones de arsenal contra manchester city",
-      "traffic": "5000+",
+      "name": "pp españa",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
