@@ -1,21 +1,21 @@
 {
-  "updated": "2026-11-29T04:30:16Z",
+  "updated": "2026-11-29T05:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
       "name": "los angeles",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 1
-    },
-    {
-      "name": "terremoto",
-      "traffic": "500+",
-      "rank": 2
     },
     {
       "name": "ferrocarril",
       "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "terremoto",
+      "traffic": "500+",
       "rank": 3
     },
     {
