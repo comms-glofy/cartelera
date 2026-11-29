@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-29T19:00:19Z",
+  "updated": "2026-11-29T19:28:52Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "protesta",
-      "traffic": "100+",
+      "name": "bundesliga",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "clima viedma",
+      "name": "erling haaland",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "francia sudafrica",
-      "traffic": "200+",
+      "name": "pedro sánchez",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "coritiba - flamengo",
+      "name": "como - juventus",
       "traffic": "2000+",
       "rank": 4
     },
     {
-      "name": "rosario central",
-      "traffic": "2000+",
+      "name": "protesta",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "vitória - santos",
-      "traffic": "500+",
+      "name": "clima viedma",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "julián santero",
-      "traffic": "200+",
+      "name": "canapino",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "elecciones",
-      "traffic": "200+",
+      "name": "coritiba - flamengo",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "manchester city football club",
-      "traffic": "100+",
+      "name": "rosario central",
+      "traffic": "5000+",
       "rank": 9
     },
     {
-      "name": "aerolíneas argentinas",
-      "traffic": "200+",
+      "name": "vitória - santos",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
