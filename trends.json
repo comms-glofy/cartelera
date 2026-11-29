@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-29T22:30:16Z",
+  "updated": "2026-11-29T23:00:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "superliga",
-      "traffic": "500+",
+      "name": "boca juniors - gimnasia",
+      "traffic": "20000+",
       "rank": 1
     },
     {
-      "name": "primera c",
-      "traffic": "100+",
+      "name": "cuándo juega boca",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "talleres de escalada",
+      "name": "estrella del sur",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "telekino hoy",
-      "traffic": "500+",
+      "name": "posiciones de real sociedad contra sevilla fc",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "ministro",
-      "traffic": "200+",
+      "name": "mark tuan",
+      "traffic": "100+",
       "rank": 5
+    },
+    {
+      "name": "superliga",
+      "traffic": "500+",
+      "rank": 6
+    },
+    {
+      "name": "primera c",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "telekino hoy",
+      "traffic": "500+",
+      "rank": 8
     },
     {
       "name": "cañuelas fc",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "anastasios douvikas",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "elecciones generales españa 2026",
-      "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "ada colau",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "ola de calor",
-      "traffic": "200+",
       "rank": 10
     }
   ]
