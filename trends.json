@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-29T06:00:17Z",
+  "updated": "2026-11-29T06:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "loto plus",
+      "name": "plantium s.a.",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "los ángeles",
-      "traffic": "1000+",
+      "name": "ministro de economía",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "los angeles",
-      "traffic": "200+",
+      "name": "radio",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "ferrocarril",
-      "traffic": "200+",
+      "name": "los ángeles",
+      "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "boca gimnasia",
+      "name": "loto plus",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "américa - monterrey",
-      "traffic": "500+",
+      "name": "ferrocarril",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "boca mañana",
+      "name": "boca gimnasia",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "river id",
+      "name": "américa - monterrey",
       "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "ph podemos hablar",
-      "traffic": "100+",
+      "name": "boca mañana",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "afganistan",
-      "traffic": "200+",
+      "name": "river id",
+      "traffic": "500+",
       "rank": 10
     }
   ]
