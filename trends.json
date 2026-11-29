@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-29T03:30:16Z",
+  "updated": "2026-11-29T04:00:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "américa - monterrey",
+      "name": "terremoto en los angeles",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "boca mañana",
+      "name": "boca gimnasia",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "river id",
+      "name": "américa - monterrey",
       "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "ph podemos hablar",
-      "traffic": "100+",
+      "name": "boca mañana",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "ole deportivo",
-      "traffic": "1000+",
+      "name": "river id",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "afganistan",
+      "name": "ph podemos hablar",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "alex luna",
-      "traffic": "100+",
+      "name": "afganistan",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "santiago caputo",
-      "traffic": "200+",
+      "name": "alex luna",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "lucas beltrán",
-      "traffic": "200+",
+      "name": "santiago caputo",
+      "traffic": "500+",
       "rank": 9
     },
     {
       "name": "california",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 10
     }
   ]
