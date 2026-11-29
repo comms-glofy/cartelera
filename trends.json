@@ -1,46 +1,46 @@
 {
-  "updated": "2026-11-29T11:30:17Z",
+  "updated": "2026-11-29T12:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "everton - liverpool",
-      "traffic": "200+",
+      "name": "lance stroll",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "everton - liverpool",
+      "traffic": "1000+",
+      "rank": 2
     },
     {
       "name": "2026",
       "traffic": "500+",
-      "rank": 2
-    },
-    {
-      "name": "udinese - fiorentina",
-      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "nicolás otamendi",
-      "traffic": "200+",
+      "name": "udinese - fiorentina",
+      "traffic": "500+",
       "rank": 4
+    },
+    {
+      "name": "nicolás otamendi",
+      "traffic": "500+",
+      "rank": 5
     },
     {
       "name": "pumas seven",
       "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "29 de noviembre",
-      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "moto gp",
-      "traffic": "100+",
+      "name": "29 de noviembre",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "marte",
-      "traffic": "200+",
+      "name": "automóvil",
+      "traffic": "100+",
       "rank": 8
     },
     {
@@ -49,7 +49,7 @@
       "rank": 9
     },
     {
-      "name": "guillermo barros schelotto",
+      "name": "marte",
       "traffic": "200+",
       "rank": 10
     }
