@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-29T15:00:18Z",
+  "updated": "2026-11-29T15:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "formula 1 horario",
-      "traffic": "500+",
+      "name": "carrera f1",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "felicidad",
+      "name": "hull city",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "copa davis 2026",
+      "name": "el pais",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "deportivo - barcelona",
-      "traffic": "20000+",
+      "name": "carlos bilardo",
+      "traffic": "100+",
       "rank": 4
+    },
+    {
+      "name": "selección de futbol sub-17 de méxico",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "brighton",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "felicidad",
+      "traffic": "100+",
+      "rank": 7
+    },
+    {
+      "name": "copa davis 2026",
+      "traffic": "100+",
+      "rank": 8
+    },
+    {
+      "name": "deportivo - barcelona",
+      "traffic": "10000+",
+      "rank": 9
     },
     {
       "name": "helicóptero",
       "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "liga inglesa",
-      "traffic": "1000+",
-      "rank": 6
-    },
-    {
-      "name": "scotland vs argentina",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "napoli",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "anses cuando cobro",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "fulham - bournemouth",
-      "traffic": "500+",
       "rank": 10
     }
   ]
