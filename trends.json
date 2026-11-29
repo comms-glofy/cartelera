@@ -1,55 +1,55 @@
 {
-  "updated": "2026-11-29T08:30:17Z",
+  "updated": "2026-11-29T09:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "mike love",
-      "traffic": "100+",
+      "name": "el niño",
+      "traffic": "500+",
       "rank": 1
+    },
+    {
+      "name": "mike love",
+      "traffic": "200+",
+      "rank": 2
     },
     {
       "name": "plantium s.a.",
       "traffic": "1000+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "ministro de economía",
       "traffic": "100+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "radio",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "name": "los ángeles",
+      "traffic": "1000+",
+      "rank": 6
     },
     {
       "name": "loto plus",
       "traffic": "200+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "ferrocarril",
       "traffic": "500+",
-      "rank": 6
-    },
-    {
-      "name": "terremoto",
-      "traffic": "1000+",
-      "rank": 7
-    },
-    {
-      "name": "américa - monterrey",
-      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "boca mañana",
+      "name": "boca gimnasia",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "river id",
+      "name": "américa - monterrey",
       "traffic": "500+",
       "rank": 10
     }
