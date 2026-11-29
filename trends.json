@@ -1,55 +1,55 @@
 {
-  "updated": "2026-11-29T04:00:15Z",
+  "updated": "2026-11-29T04:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "terremoto en los angeles",
-      "traffic": "200+",
+      "name": "los angeles",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "terremoto",
+      "traffic": "500+",
+      "rank": 2
+    },
+    {
+      "name": "ferrocarril",
+      "traffic": "200+",
+      "rank": 3
     },
     {
       "name": "boca gimnasia",
       "traffic": "200+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "américa - monterrey",
       "traffic": "500+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "boca mañana",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
+    },
+    {
+      "name": "posiciones de independiente santa fe contra atlético nacional",
+      "traffic": "2000+",
+      "rank": 7
     },
     {
       "name": "river id",
       "traffic": "500+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "ph podemos hablar",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "afganistan",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "alex luna",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "santiago caputo",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "california",
+      "name": "afganistan",
       "traffic": "200+",
       "rank": 10
     }
