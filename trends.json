@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-29T02:30:17Z",
+  "updated": "2026-11-29T02:33:08Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "posiciones de colo-colo contra club de deportes la serena",
+      "traffic": "1000+",
+      "rank": 1
+    },
+    {
       "name": "santiago beltrán",
       "traffic": "100+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "matias ale",
       "traffic": "200+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "whatsapp stickers",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "30 de noviembre",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "riber vs",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "argentine primera división",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "rodrigo rey",
       "traffic": "100+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "rockets - 76ers",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "promedios",
       "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "marchiori",
-      "traffic": "500+",
       "rank": 10
     }
   ]
