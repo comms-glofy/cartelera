@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-29T12:30:15Z",
+  "updated": "2026-11-29T13:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "escocia - argentina",
-      "traffic": "500+",
+      "name": "victoria villarruel",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "lance stroll",
+      "name": "generación z",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "la voz del interior",
+      "name": "ypf",
       "traffic": "100+",
       "rank": 3
     },
     {
+      "name": "escocia - argentina",
+      "traffic": "1000+",
+      "rank": 4
+    },
+    {
+      "name": "santiago espíndola",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "lance stroll",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "la voz del interior",
+      "traffic": "100+",
+      "rank": 7
+    },
+    {
       "name": "everton - liverpool",
       "traffic": "2000+",
-      "rank": 4
+      "rank": 8
     },
     {
       "name": "2026",
       "traffic": "1000+",
-      "rank": 5
-    },
-    {
-      "name": "udinese - fiorentina",
-      "traffic": "1000+",
-      "rank": 6
-    },
-    {
-      "name": "nicolás otamendi",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "pumas seven",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "29 de noviembre",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "automóvil",
-      "traffic": "100+",
+      "name": "udinese - fiorentina",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
