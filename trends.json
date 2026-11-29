@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-29T17:00:18Z",
+  "updated": "2026-11-29T17:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "como van las elecciones en españa",
-      "traffic": "100+",
+      "name": "roma fc",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "city",
-      "traffic": "2000+",
+      "name": "fenerbahçe",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "sudáfrica - francia",
-      "traffic": "500+",
+      "name": "city vs",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "roma - monza",
-      "traffic": "1000+",
+      "name": "antonelli",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "f1 en vivo",
-      "traffic": "1000+",
+      "name": "hamilton",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "arsenal - manchester city",
-      "traffic": "10000+",
+      "name": "celta de vigo - villarreal",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "karina milei",
-      "traffic": "100+",
+      "name": "arsenal",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "pierre emerick aubameyang",
+      "name": "city",
       "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "barca",
-      "traffic": "500+",
+      "name": "sudáfrica - francia",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "españa elecciones",
-      "traffic": "200+",
+      "name": "roma - monza",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
