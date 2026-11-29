@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-29T18:00:16Z",
+  "updated": "2026-11-29T18:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "dortmund - leverkusen",
-      "traffic": "200+",
+      "name": "coritiba - flamengo",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "piastri",
-      "traffic": "200+",
+      "name": "rosario central",
+      "traffic": "2000+",
       "rank": 2
     },
     {
-      "name": "leclerc",
-      "traffic": "100+",
+      "name": "vitória - santos",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "russell",
-      "traffic": "500+",
+      "name": "donnarumma",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "city vs arsenal",
+      "name": "julián santero",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "el pais españa",
-      "traffic": "100+",
+      "name": "elecciones",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "kimi antonelli",
-      "traffic": "500+",
+      "name": "aerolíneas argentinas",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "lamine yamal",
-      "traffic": "200+",
+      "name": "dortmund - leverkusen",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "central vs barracas",
+      "name": "piastri",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "rio ferdinand",
-      "traffic": "100+",
+      "name": "city vs arsenal",
+      "traffic": "200+",
       "rank": 10
     }
   ]
