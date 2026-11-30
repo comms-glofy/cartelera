@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-30T18:00:22Z",
+  "updated": "2026-11-30T18:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "beşiktaş - galatasaray",
+      "name": "rodrigo lussich",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "2024",
-      "traffic": "500+",
+      "name": "adrian pallares",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "atalanta",
-      "traffic": "200+",
+      "name": "beşiktaş - galatasaray",
+      "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "río paraná",
-      "traffic": "200+",
+      "name": "2024",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "river plate vs independiente",
-      "traffic": "100+",
+      "name": "atalanta",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "melina brizuela",
+      "name": "río paraná",
       "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "causa hotesur",
+      "name": "river plate vs independiente",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "lecce - atalanta",
-      "traffic": "1000+",
+      "name": "melina brizuela",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "ucrania",
-      "traffic": "100+",
+      "name": "causa hotesur",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "trabzonspor",
-      "traffic": "200+",
+      "name": "lecce - atalanta",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
