@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-30T20:30:16Z",
+  "updated": "2026-11-30T21:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "detención",
+      "name": "la página millonaria",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "banco de la nación argentina",
-      "traffic": "2000+",
+      "name": "ribair rodríguez",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "carlos bianchi",
-      "traffic": "100+",
+      "name": "club atlético rosario central",
+      "traffic": "20000+",
       "rank": 3
+    },
+    {
+      "name": "posiciones de us lecce contra atalanta",
+      "traffic": "200+",
+      "rank": 4
     },
     {
       "name": "ariel gustavo pereyra",
       "traffic": "500+",
-      "rank": 4
-    },
-    {
-      "name": "industria petrolera",
-      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "real oviedo",
+      "name": "carlos bianchi",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "ignacio piatti",
+      "name": "detención",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "benfica - famalicão",
-      "traffic": "500+",
+      "name": "banco de la nación argentina",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "alejandro garnacho",
-      "traffic": "100+",
+      "name": "industria petrolera",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "milan",
-      "traffic": "500+",
+      "name": "real oviedo",
+      "traffic": "100+",
       "rank": 10
     }
   ]
