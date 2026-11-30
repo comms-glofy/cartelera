@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-30T10:30:16Z",
+  "updated": "2026-11-30T10:58:42Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "c5n en vivo",
+      "name": "minuto uno",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "contexto tucuman",
+      "name": "el ancasti",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "feriados diciembre 2026",
+      "name": "copa libertadores 2027",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "el once",
+      "name": "el once digital",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "la capital",
+      "name": "la voz del interior",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "enrico preziosi",
+      "name": "radio sudamericana",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "contexto",
-      "traffic": "200+",
+      "name": "c5n en vivo",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "tn en vivo",
+      "name": "contexto tucuman",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "telekino 2456",
-      "traffic": "1000+",
+      "name": "feriados diciembre 2026",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "sorteo quini 6",
-      "traffic": "1000+",
+      "name": "la capital",
+      "traffic": "200+",
       "rank": 10
     }
   ]
