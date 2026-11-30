@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-30T14:00:17Z",
+  "updated": "2026-11-30T14:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "pareja",
-      "traffic": "200+",
+      "name": "méxico sub-17 - argentina sub-17",
+      "traffic": "2000+",
       "rank": 1
     },
     {
-      "name": "micaela garcia",
+      "name": "dólar blue",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "xuxa",
+      "name": "pareja",
       "traffic": "200+",
       "rank": 3
     },
     {
+      "name": "micaela garcia",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "xuxa",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
       "name": "epec",
       "traffic": "1000+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "recibo de sueldo",
       "traffic": "100+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "despliegue",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "calendario diciembre 2026",
       "traffic": "200+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "galicia",
       "traffic": "2000+",
-      "rank": 8
-    },
-    {
-      "name": "dia del hincha de san lorenzo",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "feriados 2027",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
