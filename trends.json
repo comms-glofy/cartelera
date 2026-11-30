@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-30T09:30:17Z",
+  "updated": "2026-11-30T10:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "tn en vivo",
-      "traffic": "200+",
+      "name": "enrico preziosi",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "sorteo quini 6",
-      "traffic": "500+",
+      "name": "contexto",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "tn en vivo",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "telekino 2456",
+      "traffic": "1000+",
+      "rank": 4
+    },
+    {
+      "name": "sorteo quini 6",
+      "traffic": "1000+",
+      "rank": 5
     },
     {
       "name": "wanda nara",
       "traffic": "2000+",
-      "rank": 3
-    },
-    {
-      "name": "dustin hoffman",
-      "traffic": "500+",
-      "rank": 4
-    },
-    {
-      "name": "mala fama",
-      "traffic": "500+",
-      "rank": 5
-    },
-    {
-      "name": "lissa vera",
-      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "clima san luis",
+      "name": "hola",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "clima salta",
-      "traffic": "100+",
+      "name": "dustin hoffman",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "telekino",
+      "name": "mala fama",
       "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "cruz azul - león",
-      "traffic": "1000+",
+      "name": "lissa vera",
+      "traffic": "200+",
       "rank": 10
     }
   ]
