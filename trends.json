@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-30T06:30:16Z",
+  "updated": "2026-11-30T07:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima san luis",
+      "name": "dustin hoffman",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "clima salta",
+      "name": "clima san luis",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "telekino",
-      "traffic": "1000+",
+      "name": "clima salta",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "cruz azul - león",
+      "name": "telekino",
       "traffic": "1000+",
       "rank": 4
     },
     {
+      "name": "cruz azul - león",
+      "traffic": "1000+",
+      "rank": 5
+    },
+    {
       "name": "loteria de santa fe",
       "traffic": "500+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "doctor doom",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "play-off",
       "traffic": "100+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "kings - timberwolves",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "claudio vidal",
       "traffic": "2000+",
-      "rank": 9
-    },
-    {
-      "name": "posiciones de deportivo independiente medellín contra once caldas",
-      "traffic": "500+",
       "rank": 10
     }
   ]
