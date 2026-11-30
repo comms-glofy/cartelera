@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-30T10:00:20Z",
+  "updated": "2026-11-30T10:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "enrico preziosi",
+      "name": "c5n en vivo",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "contexto",
+      "name": "contexto tucuman",
       "traffic": "100+",
       "rank": 2
     },
     {
+      "name": "feriados diciembre 2026",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "el once",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "la capital",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "enrico preziosi",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "contexto",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
       "name": "tn en vivo",
       "traffic": "200+",
-      "rank": 3
+      "rank": 8
     },
     {
       "name": "telekino 2456",
       "traffic": "1000+",
-      "rank": 4
+      "rank": 9
     },
     {
       "name": "sorteo quini 6",
       "traffic": "1000+",
-      "rank": 5
-    },
-    {
-      "name": "wanda nara",
-      "traffic": "2000+",
-      "rank": 6
-    },
-    {
-      "name": "hola",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "dustin hoffman",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "mala fama",
-      "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "lissa vera",
-      "traffic": "200+",
       "rank": 10
     }
   ]
