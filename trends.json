@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-30T03:00:19Z",
+  "updated": "2026-11-30T03:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "play-off",
-      "traffic": "100+",
+      "name": "cruz azul - león",
+      "traffic": "200+",
       "rank": 1
+    },
+    {
+      "name": "loteria de santa fe",
+      "traffic": "500+",
+      "rank": 2
     },
     {
       "name": "doctor doom",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
+    },
+    {
+      "name": "play-off",
+      "traffic": "100+",
+      "rank": 4
     },
     {
       "name": "kings - timberwolves",
       "traffic": "200+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "claudio vidal",
       "traffic": "500+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "posiciones de deportivo independiente medellín contra once caldas",
       "traffic": "500+",
-      "rank": 5
+      "rank": 7
+    },
+    {
+      "name": "boca central",
+      "traffic": "2000+",
+      "rank": 8
     },
     {
       "name": "trail blazers - pelicans",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "partido hoy",
-      "traffic": "500+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "argentine primera división",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "steimbach",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "bo",
-      "traffic": "100+",
       "rank": 10
     }
   ]
