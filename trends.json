@@ -1,55 +1,55 @@
 {
-  "updated": "2026-11-30T15:00:24Z",
+  "updated": "2026-11-30T15:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "frente frío",
+      "traffic": "500+",
+      "rank": 1
+    },
+    {
       "name": "marcelo gonzález",
       "traffic": "200+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "méxico sub-17 - argentina sub-17",
       "traffic": "5000+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "dólar blue",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "pareja",
       "traffic": "500+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "micaela garcia",
-      "traffic": "200+",
-      "rank": 5
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "xuxa",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "epec",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "recibo de sueldo",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "calendario diciembre 2026",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "despliegue",
+      "name": "calendario diciembre 2026",
       "traffic": "200+",
       "rank": 10
     }
