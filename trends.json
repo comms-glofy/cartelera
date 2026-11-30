@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-30T20:00:17Z",
+  "updated": "2026-11-30T20:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "benfica - famalicão",
-      "traffic": "200+",
+      "name": "detención",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "alejandro garnacho",
-      "traffic": "100+",
+      "name": "banco de la nación argentina",
+      "traffic": "2000+",
       "rank": 2
     },
     {
-      "name": "milan",
-      "traffic": "200+",
+      "name": "carlos bianchi",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "armada",
-      "traffic": "100+",
+      "name": "ariel gustavo pereyra",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "cagliari - milan",
-      "traffic": "2000+",
+      "name": "industria petrolera",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "rcd espanyol - getafe",
-      "traffic": "200+",
+      "name": "real oviedo",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "star wars starfighter",
+      "name": "ignacio piatti",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "cuenta dni",
-      "traffic": "1000+",
+      "name": "benfica - famalicão",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "agustín almendra",
-      "traffic": "200+",
+      "name": "alejandro garnacho",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "rodrigo lussich",
-      "traffic": "200+",
+      "name": "milan",
+      "traffic": "500+",
       "rank": 10
     }
   ]
