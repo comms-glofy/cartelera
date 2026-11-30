@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-30T16:30:16Z",
+  "updated": "2026-11-30T17:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "cotización",
-      "traffic": "1000+",
+      "name": "cristian castro",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "terremoto alaska",
+      "name": "trabzonspor",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "criptomoneda",
+      "name": "horacio marin",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "frente frío",
-      "traffic": "1000+",
+      "name": "villa luzuriaga",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "marcelo gonzalez",
-      "traffic": "200+",
+      "name": "cotización",
+      "traffic": "2000+",
       "rank": 5
     },
     {
-      "name": "méxico sub-17 - argentina sub-17",
-      "traffic": "20000+",
+      "name": "terremoto alaska",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "pareja",
-      "traffic": "500+",
+      "name": "criptomoneda",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "micaela garcia",
-      "traffic": "500+",
+      "name": "frente frío",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "xuxa",
+      "name": "marcelo gonzález",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "epec",
-      "traffic": "1000+",
+      "name": "méxico sub-17 - argentina sub-17",
+      "traffic": "20000+",
       "rank": 10
     }
   ]
