@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T04:00:17Z",
+  "updated": "2026-11-30T04:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -15,42 +15,42 @@
     },
     {
       "name": "cruz azul - león",
-      "traffic": "200+",
+      "traffic": "500+",
       "rank": 3
+    },
+    {
+      "name": "calor",
+      "traffic": "1000+",
+      "rank": 4
     },
     {
       "name": "loteria de santa fe",
       "traffic": "500+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "doctor doom",
       "traffic": "100+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "play-off",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "kings - timberwolves",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "claudio vidal",
       "traffic": "1000+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "posiciones de deportivo independiente medellín contra once caldas",
       "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "boca central",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
