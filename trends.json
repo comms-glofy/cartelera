@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-30T08:00:17Z",
+  "updated": "2026-11-30T08:30:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
       "name": "dustin hoffman",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 1
     },
     {
@@ -14,43 +14,43 @@
       "rank": 2
     },
     {
-      "name": "clima san luis",
+      "name": "lissa vera",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "clima salta",
+      "name": "clima san luis",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "telekino",
-      "traffic": "1000+",
+      "name": "clima salta",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "cruz azul - león",
+      "name": "telekino",
       "traffic": "1000+",
       "rank": 6
     },
     {
+      "name": "cruz azul - león",
+      "traffic": "1000+",
+      "rank": 7
+    },
+    {
       "name": "loteria de santa fe",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "doctor doom",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "play-off",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "kings - timberwolves",
-      "traffic": "200+",
       "rank": 10
     }
   ]
