@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-30T17:00:17Z",
+  "updated": "2026-11-30T17:30:13Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "cristian castro",
-      "traffic": "100+",
+      "name": "lecce - atalanta",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "trabzonspor",
+      "name": "ucrania",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "horacio marin",
+      "name": "trabzonspor",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "villa luzuriaga",
+      "name": "cristian castro",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "cotización",
-      "traffic": "2000+",
+      "name": "horacio marin",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "terremoto alaska",
+      "name": "villa luzuriaga",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "criptomoneda",
-      "traffic": "200+",
+      "name": "cotización",
+      "traffic": "2000+",
       "rank": 7
     },
     {
-      "name": "frente frío",
-      "traffic": "2000+",
+      "name": "terremoto alaska",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "marcelo gonzález",
+      "name": "criptomoneda",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "méxico sub-17 - argentina sub-17",
-      "traffic": "20000+",
+      "name": "frente frío",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
