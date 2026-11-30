@@ -1,56 +1,56 @@
 {
-  "updated": "2026-11-30T22:30:21Z",
+  "updated": "2026-11-30T23:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "marley",
-      "traffic": "100+",
+      "name": "punta arenas",
+      "traffic": "200+",
       "rank": 1
+    },
+    {
+      "name": "súper rugby américas",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "posiciones de rcd espanyol de barcelona contra getafe cf",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "marley",
+      "traffic": "200+",
+      "rank": 4
     },
     {
       "name": "paul mcguinness",
       "traffic": "200+",
-      "rank": 2
+      "rank": 5
+    },
+    {
+      "name": "posiciones de cagliari calcio contra ac milan",
+      "traffic": "2000+",
+      "rank": 6
     },
     {
       "name": "fuerza aerea de chile",
       "traffic": "500+",
-      "rank": 3
-    },
-    {
-      "name": "playa privada",
-      "traffic": "100+",
-      "rank": 4
-    },
-    {
-      "name": "precipitación",
-      "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "leonel flores",
-      "traffic": "500+",
-      "rank": 6
-    },
-    {
-      "name": "benfica vs",
-      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "la página millonaria",
+      "name": "playa privada",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "club atlético rosario central",
-      "traffic": "200+",
+      "name": "precipitación",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "ribair rodríguez",
-      "traffic": "200+",
+      "name": "leonel flores",
+      "traffic": "500+",
       "rank": 10
     }
   ]
