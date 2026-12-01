@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01T03:00:24Z",
+  "updated": "2026-12-01T03:30:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "la campora",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
+      "name": "federico sturzenegger",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
       "name": "vin diesel",
       "traffic": "100+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "clima viedma",
       "traffic": "100+",
-      "rank": 2
-    },
-    {
-      "name": "pablo migliore",
-      "traffic": "200+",
-      "rank": 3
-    },
-    {
-      "name": "automóvil",
-      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "río de la plata",
+      "name": "alex dunne",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "toto wolff",
-      "traffic": "100+",
+      "name": "pablo migliore",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "toos van der valk",
-      "traffic": "100+",
+      "name": "automóvil",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "minibús",
+      "name": "río de la plata",
       "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "rebeca grynspan",
+      "name": "toto wolff",
       "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "exequiel palacios",
-      "traffic": "1000+",
+      "name": "toos van der valk",
+      "traffic": "100+",
       "rank": 10
     }
   ]
