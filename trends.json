@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01T16:30:18Z",
+  "updated": "2026-12-01T17:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "david harbour",
+      "name": "administración nacional de medicamentos, alimentos y tecnología médica",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "elba marcovecchio",
+      "name": "heraldo",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "hugo curto",
-      "traffic": "500+",
+      "name": "administración nacional de la seguridad social",
+      "traffic": "1000+",
       "rank": 3
     },
     {
-      "name": "raul perrone",
-      "traffic": "500+",
+      "name": "venezuela sub-17 - selección de fútbol sub-17 de argelia",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "crisis cambiaria",
+      "name": "david harbour",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "ana paula dutil emanuel ortega",
+      "name": "elba marcovecchio",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "estadio",
-      "traffic": "200+",
+      "name": "hugo curto",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "diego maradona",
-      "traffic": "200+",
+      "name": "raul perrone",
+      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "gran premio de abu dabi",
-      "traffic": "1000+",
+      "name": "crisis cambiaria",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "fal",
-      "traffic": "200+",
+      "name": "ana paula dutil emanuel ortega",
+      "traffic": "100+",
       "rank": 10
     }
   ]
