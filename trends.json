@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01T21:30:17Z",
+  "updated": "2026-12-01T22:00:29Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "radar",
-      "traffic": "100+",
+      "name": "camión",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "belgrano cargas",
+      "name": "calendario anses",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "inter vs genoa",
-      "traffic": "200+",
+      "name": "elizabeth holmes",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "farmacia",
-      "traffic": "200+",
+      "name": "radar",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "borussia mönchengladbach",
+      "name": "belgrano cargas",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "florencia vigna",
+      "name": "borussia mönchengladbach",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "deportación",
+      "name": "inter vs genoa",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "girona fc",
-      "traffic": "100+",
+      "name": "farmacia",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "europa - rayo vallecano",
+      "name": "florencia vigna",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "leticia ocampos",
-      "traffic": "100+",
+      "name": "deportación",
+      "traffic": "200+",
       "rank": 10
     }
   ]
