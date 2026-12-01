@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01T10:00:25Z",
+  "updated": "2026-12-01T10:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "weather",
-      "traffic": "200+",
+      "name": "1 de diciembre",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "clima",
+      "traffic": "1000000+",
+      "rank": 2
+    },
+    {
+      "name": "weather",
+      "traffic": "500+",
+      "rank": 3
     },
     {
       "name": "clima caba",
       "traffic": "200+",
-      "rank": 2
-    },
-    {
-      "name": "canal de la ciudad",
-      "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "diego peretti",
-      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "lito cruz actor",
+      "name": "canal de la ciudad",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "granizo",
-      "traffic": "1000+",
+      "name": "lito cruz actor",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "moratoria",
-      "traffic": "100+",
+      "name": "diego peretti",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "bono",
+      "name": "granizo",
       "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "mercado cambiario",
-      "traffic": "10000+",
+      "name": "moratoria",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "masterchef",
-      "traffic": "500+",
+      "name": "azúcar",
+      "traffic": "100+",
       "rank": 10
     }
   ]
