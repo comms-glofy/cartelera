@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01T23:00:18Z",
+  "updated": "2026-12-01T23:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "medicamento",
-      "traffic": "500+",
+      "name": "bucaramanga - deportivo cali",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "neymar",
-      "traffic": "100+",
+      "name": "entrenador",
+      "traffic": "2000+",
       "rank": 2
     },
     {
-      "name": "roberto carnaghi",
-      "traffic": "100+",
+      "name": "xuxa",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "gonzalo belloso",
-      "traffic": "100+",
+      "name": "warren buffett",
+      "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "josé luis daza",
+      "name": "ariel lijo",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "rayo vallecano",
-      "traffic": "200+",
+      "name": "medicamento",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "servicio geológico de estados unidos",
+      "name": "neymar",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "rodolfo walsh",
+      "name": "roberto carnaghi",
       "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "copa argentina 2026",
-      "traffic": "100+",
+      "name": "gonzalo belloso",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "camión",
-      "traffic": "500+",
+      "name": "josé luis daza",
+      "traffic": "200+",
       "rank": 10
     }
   ]
