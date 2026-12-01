@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01T01:00:19Z",
+  "updated": "2026-12-01T01:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "página/12",
-      "traffic": "500+",
+      "name": "exequiel palacios",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "aeronave",
+      "name": "mavericks - celtics",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "peter lamelas",
+      "name": "nets - thunder",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "hornets - wizards",
-      "traffic": "100+",
+      "name": "bucks - spurs",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "domingo cavallo",
-      "traffic": "100+",
+      "name": "página/12",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "red bull tv",
+      "name": "aeronave",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "pistons - nuggets",
-      "traffic": "200+",
+      "name": "blangino",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "santiago salcedo",
+      "name": "peter lamelas",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "rockets - lakers",
-      "traffic": "500+",
+      "name": "domingo cavallo",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "tiempo de mañana",
-      "traffic": "500000+",
+      "name": "hornets - wizards",
+      "traffic": "100+",
       "rank": 10
     }
   ]
