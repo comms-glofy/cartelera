@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01T11:00:24Z",
+  "updated": "2026-12-01T11:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "pensión no contributiva",
-      "traffic": "200+",
+      "name": "bodega",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "pablo aimar",
+      "name": "enzo francescoli",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "starlink",
+      "name": "pensión no contributiva",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "río neuquén",
+      "name": "pablo aimar",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "1 de diciembre",
+      "name": "starlink",
       "traffic": "100+",
       "rank": 5
     },
     {
+      "name": "río neuquén",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "1 de diciembre",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
       "name": "clima",
       "traffic": "1000000+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "weather",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "clima caba",
       "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "canal de la ciudad",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "clima hoy",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
