@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-01T15:00:18Z",
+  "updated": "2026-12-01T15:13:02Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "spotify wrapped 2026",
+      "traffic": "500+",
+      "rank": 1
+    },
+    {
       "name": "diego maradona",
       "traffic": "200+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "estadio",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "gran premio de abu dabi",
-      "traffic": "500+",
-      "rank": 3
+      "traffic": "1000+",
+      "rank": 4
     },
     {
       "name": "fal",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "sorteo de viviendas ipv formosa 2026",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "san luis",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "aguas cordobesas",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "boletin oficial",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "bodega",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "enzo francescoli",
+      "name": "bodega",
       "traffic": "200+",
       "rank": 10
     }
