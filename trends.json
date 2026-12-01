@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01T12:00:20Z",
+  "updated": "2026-12-01T12:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "sorteo de viviendas ipv formosa 2026",
+      "name": "gran premio de abu dabi",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "aguas cordobesas",
+      "name": "sorteo de viviendas ipv formosa 2026",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "bodega",
-      "traffic": "100+",
+      "name": "aguas cordobesas",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "enzo francescoli",
-      "traffic": "100+",
+      "name": "calendario diciembre 2026",
+      "traffic": "1000+",
       "rank": 4
+    },
+    {
+      "name": "bodega",
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "pensión no contributiva",
       "traffic": "500+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "pablo aimar",
-      "traffic": "200+",
-      "rank": 6
+      "traffic": "500+",
+      "rank": 7
     },
     {
       "name": "starlink",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "río neuquén",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "clima",
-      "traffic": "1000000+",
       "rank": 9
     },
     {
       "name": "weather",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
