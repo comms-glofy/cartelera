@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01T20:30:19Z",
+  "updated": "2026-12-01T21:00:28Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "inter",
-      "traffic": "500+",
+      "name": "florencia vigna",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "kelly osbourne",
-      "traffic": "100+",
+      "name": "deportación",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "rihanna",
+      "name": "girona fc",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "albañil",
-      "traffic": "500+",
+      "name": "europa - rayo vallecano",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "numancia - athletic",
-      "traffic": "200+",
+      "name": "leticia ocampos",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "clima mendoza",
-      "traffic": "200+",
+      "name": "telescopio espacial james webb",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "cartagena - elche c. f.",
+      "name": "inter",
       "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "testaferro",
-      "traffic": "100+",
+      "name": "inter milan",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "clima formosa",
+      "name": "kelly osbourne",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "extremadura - real betis",
-      "traffic": "500+",
+      "name": "rihanna",
+      "traffic": "100+",
       "rank": 10
     }
   ]
