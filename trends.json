@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01T00:00:20Z",
+  "updated": "2026-12-01T00:30:26Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "pistons - nuggets",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
+      "name": "santiago salcedo",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "rockets - lakers",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
       "name": "tiempo de mañana",
       "traffic": "200000+",
-      "rank": 1
+      "rank": 4
     },
     {
       "name": "tiempo mañana",
       "traffic": "20000+",
-      "rank": 2
-    },
-    {
-      "name": "weather tomorrow",
-      "traffic": "500+",
-      "rank": 3
-    },
-    {
-      "name": "playa",
-      "traffic": "500+",
-      "rank": 4
-    },
-    {
-      "name": "selección de fútbol de croacia",
-      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "adoctrinamiento",
-      "traffic": "200+",
+      "name": "weather tomorrow",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "río limay",
-      "traffic": "100+",
+      "name": "selección de fútbol de croacia",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "eben etzebeth",
-      "traffic": "100+",
+      "name": "playa",
+      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "televisión",
+      "name": "adoctrinamiento",
       "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "índice dólar",
-      "traffic": "100+",
+      "name": "río limay",
+      "traffic": "200+",
       "rank": 10
     }
   ]
