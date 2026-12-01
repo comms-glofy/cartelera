@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01T18:00:25Z",
+  "updated": "2026-12-01T18:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "stuttgart vs",
+      "name": "alfred",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "roger federer",
+      "name": "haloti ngata",
       "traffic": "100+",
       "rank": 2
     },
     {
+      "name": "stuttgart vs",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "roger federer",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
       "name": "river id",
       "traffic": "500+",
-      "rank": 3
+      "rank": 5
+    },
+    {
+      "name": "youtube recap",
+      "traffic": "200+",
+      "rank": 6
     },
     {
       "name": "boca central",
       "traffic": "1000+",
-      "rank": 4
-    },
-    {
-      "name": "youtube recap",
-      "traffic": "100+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "nelida",
       "traffic": "100+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "fraternidad sacerdotal san pío x",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "michael caine",
-      "traffic": "10000+",
-      "rank": 8
-    },
-    {
-      "name": "ice",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "administración nacional de medicamentos, alimentos y tecnología médica",
-      "traffic": "200+",
+      "name": "michael caine",
+      "traffic": "20000+",
       "rank": 10
     }
   ]
