@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01T01:30:17Z",
+  "updated": "2026-12-01T02:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "exequiel palacios",
-      "traffic": "200+",
+      "name": "toto wolff",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "mavericks - celtics",
+      "name": "toos van der valk",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "nets - thunder",
+      "name": "minibús",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "bucks - spurs",
-      "traffic": "200+",
+      "name": "rebeca grynspan",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "página/12",
+      "name": "exequiel palacios",
       "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "aeronave",
-      "traffic": "100+",
+      "name": "mavericks - celtics",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "blangino",
+      "name": "nets - thunder",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "peter lamelas",
-      "traffic": "200+",
+      "name": "bucks - spurs",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "domingo cavallo",
-      "traffic": "100+",
+      "name": "página/12",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "hornets - wizards",
-      "traffic": "100+",
+      "name": "blangino",
+      "traffic": "200+",
       "rank": 10
     }
   ]
