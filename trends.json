@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-01T16:00:18Z",
+  "updated": "2026-12-01T16:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "hugo curto",
-      "traffic": "200+",
+      "name": "david harbour",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "raul perrone",
-      "traffic": "200+",
+      "name": "elba marcovecchio",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "hugo curto",
+      "traffic": "500+",
+      "rank": 3
+    },
+    {
+      "name": "raul perrone",
+      "traffic": "500+",
+      "rank": 4
     },
     {
       "name": "crisis cambiaria",
       "traffic": "100+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "ana paula dutil emanuel ortega",
       "traffic": "100+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "estadio",
       "traffic": "200+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "diego maradona",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "gran premio de abu dabi",
       "traffic": "1000+",
-      "rank": 7
-    },
-    {
-      "name": "fal",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "sorteo de viviendas ipv formosa 2026",
-      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "san luis",
+      "name": "fal",
       "traffic": "200+",
       "rank": 10
     }
