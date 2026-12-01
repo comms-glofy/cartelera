@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01T09:30:19Z",
+  "updated": "2026-12-01T10:00:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "granizo",
+      "name": "weather",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "bono",
-      "traffic": "2000+",
+      "name": "clima caba",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "mercado cambiario",
-      "traffic": "10000+",
+      "name": "canal de la ciudad",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "alerta meteorológica",
+      "name": "diego peretti",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "masterchef",
+      "name": "lito cruz actor",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "clima de hoy",
-      "traffic": "100+",
+      "name": "granizo",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "el tiempo",
-      "traffic": "200+",
+      "name": "moratoria",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "lluvia",
-      "traffic": "1000+",
+      "name": "bono",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "tiempo hoy",
-      "traffic": "1000+",
+      "name": "mercado cambiario",
+      "traffic": "10000+",
       "rank": 9
     },
     {
-      "name": "tiempo en rosario",
-      "traffic": "200+",
+      "name": "masterchef",
+      "traffic": "500+",
       "rank": 10
     }
   ]
