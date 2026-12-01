@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01T02:30:16Z",
+  "updated": "2026-12-01T03:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "pablo migliore",
-      "traffic": "200+",
+      "name": "vin diesel",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "río de la plata",
+      "name": "clima viedma",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "toto wolff",
-      "traffic": "100+",
+      "name": "pablo migliore",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "toos van der valk",
-      "traffic": "100+",
+      "name": "automóvil",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "minibús",
+      "name": "río de la plata",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "rebeca grynspan",
+      "name": "toto wolff",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "exequiel palacios",
-      "traffic": "1000+",
+      "name": "toos van der valk",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "mavericks - celtics",
-      "traffic": "200+",
+      "name": "minibús",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "nets - thunder",
-      "traffic": "200+",
+      "name": "rebeca grynspan",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "bucks - spurs",
-      "traffic": "500+",
+      "name": "exequiel palacios",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
