@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-01T19:00:21Z",
+  "updated": "2026-12-01T19:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "novak djokovic",
+      "name": "salario mínimo",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "alan leonardo díaz",
-      "traffic": "100+",
+      "name": "novak djokovic",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "copa del rey",
+      "name": "alan leonardo díaz",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "alfred",
+      "name": "copa del rey",
       "traffic": "200+",
       "rank": 4
     },
     {
       "name": "haloti ngata",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 5
     },
     {
@@ -34,22 +34,22 @@
       "rank": 6
     },
     {
+      "name": "michael caine películas",
+      "traffic": "1000+",
+      "rank": 7
+    },
+    {
       "name": "dfb pokal",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "river id",
       "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "roger federer",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "youtube recap",
+      "name": "roger federer",
       "traffic": "200+",
       "rank": 10
     }
