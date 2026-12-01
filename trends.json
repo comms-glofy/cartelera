@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01T11:30:18Z",
+  "updated": "2026-12-01T12:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "sorteo de viviendas ipv formosa 2026",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
+      "name": "aguas cordobesas",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
       "name": "bodega",
       "traffic": "100+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "enzo francescoli",
       "traffic": "100+",
-      "rank": 2
-    },
-    {
-      "name": "pensión no contributiva",
-      "traffic": "200+",
-      "rank": 3
-    },
-    {
-      "name": "pablo aimar",
-      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "starlink",
-      "traffic": "100+",
+      "name": "pensión no contributiva",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "río neuquén",
-      "traffic": "100+",
+      "name": "pablo aimar",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "1 de diciembre",
+      "name": "starlink",
       "traffic": "200+",
       "rank": 7
     },
     {
+      "name": "río neuquén",
+      "traffic": "200+",
+      "rank": 8
+    },
+    {
       "name": "clima",
       "traffic": "1000000+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "weather",
       "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "clima caba",
-      "traffic": "500+",
       "rank": 10
     }
   ]
