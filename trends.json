@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01T04:30:15Z",
+  "updated": "2026-12-01T05:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "china suárez",
+      "traffic": "500+",
+      "rank": 1
+    },
+    {
       "name": "kings - pelicans",
       "traffic": "100+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "matías biscay",
       "traffic": "1000+",
-      "rank": 2
-    },
-    {
-      "name": "transporte",
-      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "la campora",
+      "name": "transporte",
       "traffic": "500+",
       "rank": 4
     },
     {
+      "name": "la campora",
+      "traffic": "500+",
+      "rank": 5
+    },
+    {
       "name": "federico sturzenegger",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "vin diesel",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "clima viedma",
       "traffic": "100+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "alex dunne",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "pablo migliore",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "automóvil",
-      "traffic": "500+",
       "rank": 10
     }
   ]
