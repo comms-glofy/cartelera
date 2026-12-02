@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-02T09:30:19Z",
+  "updated": "2026-12-02T10:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "salario",
+      "name": "scuderia ferrari",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "quiniela",
-      "traffic": "1000+",
+      "name": "pronostico caba",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "gala de eliminación",
+      "name": "clima merlo",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "mi anses",
-      "traffic": "500+",
+      "name": "tiempo",
+      "traffic": "20000+",
       "rank": 4
     },
     {
-      "name": "radio mitre en vivo",
+      "name": "salario",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "temperatura",
-      "traffic": "200+",
+      "name": "quiniela",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "clima de hoy",
-      "traffic": "200+",
+      "name": "mi anses",
+      "traffic": "10000+",
       "rank": 7
     },
     {
-      "name": "betano",
-      "traffic": "200+",
+      "name": "radio mitre en vivo",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "seguro",
+      "name": "tiempo de hoy",
       "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "roberto pompei",
-      "traffic": "200+",
+      "name": "temperatura",
+      "traffic": "500+",
       "rank": 10
     }
   ]
