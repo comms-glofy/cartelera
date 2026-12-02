@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-02T17:30:23Z",
+  "updated": "2026-12-02T18:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "real sociedad - real madrid",
-      "traffic": "500+",
+      "name": "1. fck - friburgo",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "empresa",
+      "name": "fiesta",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "susana gimenez",
-      "traffic": "100+",
+      "name": "real sociedad - real madrid",
+      "traffic": "10000+",
       "rank": 3
     },
     {
-      "name": "leverkusen - rb leipzig",
-      "traffic": "1000+",
+      "name": "revista gente",
+      "traffic": "100+",
       "rank": 4
+    },
+    {
+      "name": "empresa",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "susana gimenez",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "leverkusen - rb leipzig",
+      "traffic": "2000+",
+      "rank": 7
     },
     {
       "name": "maceo parker",
       "traffic": "200+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "fiscalía anticorrupción",
       "traffic": "1000+",
-      "rank": 6
-    },
-    {
-      "name": "guillermo barros schelotto",
-      "traffic": "1000+",
-      "rank": 7
-    },
-    {
-      "name": "barcelona vs atlético madrid",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "selección de fútbol sub-17 de croacia",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "vehículo policial",
-      "traffic": "200+",
+      "name": "barcelona vs atlético madrid",
+      "traffic": "500+",
       "rank": 10
     }
   ]
