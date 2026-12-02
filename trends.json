@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-02T17:00:21Z",
+  "updated": "2026-12-02T17:30:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "leverkusen - rb leipzig",
+      "name": "real sociedad - real madrid",
       "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "maceo parker",
+      "name": "empresa",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "fiscalía anticorrupción",
-      "traffic": "200+",
+      "name": "susana gimenez",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "guillermo barros schelotto",
-      "traffic": "500+",
+      "name": "leverkusen - rb leipzig",
+      "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "barcelona vs atlético madrid",
-      "traffic": "100+",
+      "name": "maceo parker",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "selección de fútbol sub-17 de croacia",
-      "traffic": "200+",
+      "name": "fiscalía anticorrupción",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "vehículo policial",
-      "traffic": "200+",
+      "name": "guillermo barros schelotto",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "matías galarza",
-      "traffic": "500+",
+      "name": "barcelona vs atlético madrid",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "eduardo duhalde",
+      "name": "selección de fútbol sub-17 de croacia",
       "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "ramiro de bonis",
-      "traffic": "2000+",
+      "name": "vehículo policial",
+      "traffic": "200+",
       "rank": 10
     }
   ]
