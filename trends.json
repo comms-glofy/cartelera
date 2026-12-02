@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:00:19Z",
+  "updated": "2026-12-02T13:10:50Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -19,38 +19,38 @@
       "rank": 3
     },
     {
-      "name": "river id",
-      "traffic": "2000+",
+      "name": "subte linea d",
+      "traffic": "1000+",
       "rank": 4
+    },
+    {
+      "name": "river id",
+      "traffic": "5000+",
+      "rank": 5
     },
     {
       "name": "sueldos chubut",
       "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "misiones",
-      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "valeria mazza",
+      "name": "misiones",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "pádel",
-      "traffic": "100+",
+      "name": "valeria mazza",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "pronostico salta",
+      "name": "pádel",
       "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "clima salta",
-      "traffic": "1000+",
+      "name": "pronostico salta",
+      "traffic": "100+",
       "rank": 10
     }
   ]
