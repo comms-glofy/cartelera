@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-02T12:00:21Z",
+  "updated": "2026-12-02T12:30:26Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "subte linea d",
+      "traffic": "1000+",
+      "rank": 1
+    },
+    {
+      "name": "river id",
+      "traffic": "2000+",
+      "rank": 2
+    },
+    {
+      "name": "sueldos chubut",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "misiones",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
       "name": "valeria mazza",
       "traffic": "100+",
-      "rank": 1
+      "rank": 5
     },
     {
       "name": "pádel",
       "traffic": "100+",
-      "rank": 2
+      "rank": 6
     },
     {
       "name": "clima salta",
       "traffic": "1000+",
-      "rank": 3
-    },
-    {
-      "name": "subte d",
-      "traffic": "1000+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "la niña",
       "traffic": "200+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "clima tucuman",
       "traffic": "200+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "clima san juan",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "ypf",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "catalina, princesa de gales",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "lisandro martínez",
-      "traffic": "200+",
       "rank": 10
     }
   ]
