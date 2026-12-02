@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-02T10:30:17Z",
+  "updated": "2026-12-02T11:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "subte d",
-      "traffic": "200+",
+      "name": "clima salta",
+      "traffic": "500+",
       "rank": 1
+    },
+    {
+      "name": "jujuy al momento",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "subte d",
+      "traffic": "500+",
+      "rank": 3
     },
     {
       "name": "la niña",
       "traffic": "100+",
-      "rank": 2
+      "rank": 4
+    },
+    {
+      "name": "clima tucuman",
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "clima san juan",
       "traffic": "100+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "ypf",
       "traffic": "200+",
-      "rank": 4
-    },
-    {
-      "name": "lisandro martínez",
-      "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "scuderia ferrari",
-      "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "clima merlo",
-      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "agua",
-      "traffic": "100+",
+      "name": "lisandro martínez",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "quiniela",
-      "traffic": "1000+",
+      "name": "catalina, princesa de gales",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "radio mitre en vivo",
-      "traffic": "100+",
+      "name": "scuderia ferrari",
+      "traffic": "200+",
       "rank": 10
     }
   ]
