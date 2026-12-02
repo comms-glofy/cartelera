@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-02T23:00:23Z",
+  "updated": "2026-12-02T23:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "posiciones de fc barcelona contra atlético de madrid",
-      "traffic": "10000+",
+      "name": "futbol para todos",
+      "traffic": "5000+",
       "rank": 1
     },
     {
-      "name": "colón - tristán suárez",
+      "name": "deportivo madryn - atlanta",
       "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "tunuyán",
+      "name": "jonathan david",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "tyc sport",
-      "traffic": "200+",
+      "name": "posiciones de fc barcelona contra atlético de madrid",
+      "traffic": "20000+",
       "rank": 4
     },
     {
-      "name": "tyc sports en vivo",
-      "traffic": "1000+",
+      "name": "colón - tristán suárez",
+      "traffic": "2000+",
       "rank": 5
+    },
+    {
+      "name": "dgo",
+      "traffic": "2000+",
+      "rank": 6
+    },
+    {
+      "name": "tunuyán",
+      "traffic": "500+",
+      "rank": 7
+    },
+    {
+      "name": "julián alvarez",
+      "traffic": "500+",
+      "rank": 8
+    },
+    {
+      "name": "donde juega boca hoy",
+      "traffic": "200+",
+      "rank": 9
     },
     {
       "name": "la reini",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "boca juniors - platense",
-      "traffic": "50000+",
-      "rank": 7
-    },
-    {
-      "name": "o'higgins - colo-colo",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "liga inglesa",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "como vs",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
