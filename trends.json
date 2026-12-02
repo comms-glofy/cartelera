@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-02T11:00:20Z",
+  "updated": "2026-12-02T11:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
       "name": "clima salta",
-      "traffic": "500+",
+      "traffic": "1000+",
       "rank": 1
-    },
-    {
-      "name": "jujuy al momento",
-      "traffic": "200+",
-      "rank": 2
     },
     {
       "name": "subte d",
       "traffic": "500+",
-      "rank": 3
+      "rank": 2
     },
     {
       "name": "la niña",
-      "traffic": "100+",
-      "rank": 4
+      "traffic": "200+",
+      "rank": 3
     },
     {
       "name": "clima tucuman",
       "traffic": "200+",
-      "rank": 5
+      "rank": 4
     },
     {
       "name": "clima san juan",
       "traffic": "100+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "ypf",
-      "traffic": "200+",
-      "rank": 7
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "lisandro martínez",
       "traffic": "200+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "catalina, princesa de gales",
       "traffic": "100+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "scuderia ferrari",
       "traffic": "200+",
+      "rank": 9
+    },
+    {
+      "name": "pronostico caba",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
