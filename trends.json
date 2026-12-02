@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-02T15:30:18Z",
+  "updated": "2026-12-02T16:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "matías galarza",
-      "traffic": "200+",
+      "name": "selección de fútbol sub-17 de croacia",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "ramiro de bonis",
-      "traffic": "1000+",
+      "name": "vehículo policial",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "britney spears",
-      "traffic": "100+",
+      "name": "matías galarza",
+      "traffic": "200+",
       "rank": 3
+    },
+    {
+      "name": "ramiro de bonis",
+      "traffic": "2000+",
+      "rank": 4
+    },
+    {
+      "name": "britney spears",
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "agostina hein",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "asociación de trabajadores del estado",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "wrapped",
       "traffic": "2000+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "ximena santaolalla",
       "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "platense",
-      "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "2 de diciembre",
-      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "river id",
-      "traffic": "5000+",
+      "name": "platense",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
