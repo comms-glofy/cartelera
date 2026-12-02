@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-02T10:00:21Z",
+  "updated": "2026-12-02T10:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "scuderia ferrari",
-      "traffic": "100+",
+      "name": "subte d",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "pronostico caba",
-      "traffic": "200+",
+      "name": "la niña",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "clima merlo",
+      "name": "clima san juan",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "tiempo",
-      "traffic": "20000+",
+      "name": "ypf",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "salario",
+      "name": "lisandro martínez",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "quiniela",
-      "traffic": "1000+",
+      "name": "scuderia ferrari",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "mi anses",
-      "traffic": "10000+",
+      "name": "clima merlo",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "radio mitre en vivo",
+      "name": "agua",
       "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "tiempo de hoy",
-      "traffic": "100+",
+      "name": "quiniela",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "temperatura",
-      "traffic": "500+",
+      "name": "radio mitre en vivo",
+      "traffic": "100+",
       "rank": 10
     }
   ]
