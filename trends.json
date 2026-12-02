@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T18:00:17Z",
+  "updated": "2026-12-02T18:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -15,7 +15,7 @@
     },
     {
       "name": "real sociedad - real madrid",
-      "traffic": "10000+",
+      "traffic": "20000+",
       "rank": 3
     },
     {
@@ -25,32 +25,32 @@
     },
     {
       "name": "empresa",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 5
-    },
-    {
-      "name": "susana gimenez",
-      "traffic": "100+",
-      "rank": 6
     },
     {
       "name": "leverkusen - rb leipzig",
       "traffic": "2000+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "maceo parker",
       "traffic": "200+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "fiscalía anticorrupción",
       "traffic": "1000+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "barcelona vs atlético madrid",
       "traffic": "500+",
+      "rank": 9
+    },
+    {
+      "name": "guillermo barros schelotto",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
