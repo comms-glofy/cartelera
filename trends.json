@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-02T14:30:19Z",
+  "updated": "2026-12-02T15:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
       "name": "ramiro de bonis",
-      "traffic": "500+",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "agostina hein",
+      "name": "britney spears",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "britney spears",
+      "name": "agostina hein",
       "traffic": "100+",
       "rank": 3
     },
@@ -24,33 +24,33 @@
       "rank": 4
     },
     {
-      "name": "línea d",
-      "traffic": "1000+",
-      "rank": 5
-    },
-    {
       "name": "ximena santaolalla",
       "traffic": "500+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "platense",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "2 de diciembre",
-      "traffic": "1000+",
-      "rank": 8
+      "traffic": "2000+",
+      "rank": 7
     },
     {
       "name": "river id",
       "traffic": "5000+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "sueldos chubut",
       "traffic": "500+",
+      "rank": 9
+    },
+    {
+      "name": "misiones",
+      "traffic": "200+",
       "rank": 10
     }
   ]
