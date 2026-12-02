@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-02T02:30:28Z",
+  "updated": "2026-12-02T03:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "jorginho",
+      "name": "suns - clippers",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "rockets - raptors",
+      "name": "río de la plata",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "clima junin",
-      "traffic": "100+",
+      "name": "warriors - jazz",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "steve nielsen",
-      "traffic": "2000+",
+      "name": "clima villa maria",
+      "traffic": "100+",
       "rank": 4
+    },
+    {
+      "name": "jorginho",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "rockets - raptors",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "clima junin",
+      "traffic": "200+",
+      "rank": 7
     },
     {
       "name": "facundo herrera",
       "traffic": "500+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "adrián ravier",
-      "traffic": "200+",
-      "rank": 6
+      "traffic": "500+",
+      "rank": 9
     },
     {
       "name": "ester exposito",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "tevez",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "fenómeno astronómico",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "américa - millonarios",
-      "traffic": "500+",
       "rank": 10
     }
   ]
