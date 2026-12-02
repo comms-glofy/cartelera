@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-02T06:30:20Z",
+  "updated": "2026-12-02T07:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "el tiempo",
+      "traffic": "2000+",
+      "rank": 1
+    },
+    {
       "name": "trail blazers - timberwolves",
       "traffic": "200+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "charly garcia",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "masterchef celebrity argentina",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "blanco",
-      "traffic": "100+",
-      "rank": 4
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "clima cordoba",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "clima cordoba capital",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "only murders in the building",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "dolores teuly",
-      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "suns - clippers",
-      "traffic": "100+",
+      "name": "pablo giralt",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "río de la plata",
+      "name": "dolores teuly",
       "traffic": "100+",
       "rank": 10
     }
