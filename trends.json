@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-03T11:30:20Z",
+  "updated": "2026-12-03T12:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "agustín canapino",
+      "name": "estonia",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "3 de diciembre que se celebra",
+      "name": "cueva",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "btc usd",
+      "name": "agustín canapino",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "efemerides de hoy",
+      "name": "3 de diciembre que se celebra",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "3 de diciembre",
+      "name": "efemerides de hoy",
       "traffic": "200+",
       "rank": 5
     },
     {
       "name": "bitcoin",
-      "traffic": "100+",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "minería",
+      "name": "3 de diciembre",
       "traffic": "200+",
       "rank": 7
     },
     {
+      "name": "minería",
+      "traffic": "200+",
+      "rank": 8
+    },
+    {
       "name": "aviación",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "oeste outlet",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "brad pitt",
-      "traffic": "500+",
       "rank": 10
     }
   ]
