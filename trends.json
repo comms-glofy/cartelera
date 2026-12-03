@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-03T09:00:19Z",
+  "updated": "2026-12-03T09:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "ypf",
+      "name": "radio mitre en vivo",
       "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "claudio tapia",
-      "traffic": "2000+",
+      "name": "brad pitt",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "ypf",
+      "traffic": "500+",
+      "rank": 3
+    },
+    {
+      "name": "claudio tapia",
+      "traffic": "500+",
+      "rank": 4
+    },
+    {
+      "name": "recopa de campeones",
+      "traffic": "100+",
+      "rank": 5
     },
     {
       "name": "beneficios cuenta dni diciembre 2026",
       "traffic": "200+",
-      "rank": 3
-    },
-    {
-      "name": "todo noticias",
-      "traffic": "10000+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "pecom comodoro rivadavia",
       "traffic": "500+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "clippers - timberwolves",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "city center",
       "traffic": "100+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "s",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "camión",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "funcionario público",
-      "traffic": "200+",
       "rank": 10
     }
   ]
