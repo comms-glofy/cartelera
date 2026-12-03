@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-03T12:00:24Z",
+  "updated": "2026-12-03T12:30:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "estonia",
-      "traffic": "100+",
+      "name": "administración nacional de la seguridad social",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "cueva",
-      "traffic": "100+",
+      "name": "amaia montero",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "agustín canapino",
+      "name": "estonia",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "3 de diciembre que se celebra",
+      "name": "cueva",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "efemerides de hoy",
+      "name": "agustín canapino",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "bitcoin",
-      "traffic": "500+",
+      "name": "3 de diciembre que se celebra",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "3 de diciembre",
+      "name": "efemerides de hoy",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "minería",
-      "traffic": "200+",
+      "name": "bitcoin",
+      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "aviación",
-      "traffic": "100+",
+      "name": "3 de diciembre",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "oeste outlet",
-      "traffic": "200+",
+      "name": "minería",
+      "traffic": "500+",
       "rank": 10
     }
   ]
