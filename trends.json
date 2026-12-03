@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-03T22:00:17Z",
+  "updated": "2026-12-03T22:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "rubio ñu - cerro",
-      "traffic": "500+",
+      "name": "promedio industrial dow jones",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "multa",
+      "name": "cgt",
       "traffic": "100+",
       "rank": 2
     },
     {
+      "name": "rubio ñu - cerro",
+      "traffic": "2000+",
+      "rank": 3
+    },
+    {
+      "name": "multa",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
       "name": "osasuna",
       "traffic": "100+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "onda kelvin",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "antonio banderas",
       "traffic": "200+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "coquimbo unido - u. de chile",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "diane rehm",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "sociedad anónima deportiva",
-      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "juan pablo valdés",
-      "traffic": "100+",
+      "name": "farmacéutica",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "gran premio de abu dabi",
-      "traffic": "100+",
+      "name": "diane rehm",
+      "traffic": "500+",
       "rank": 10
     }
   ]
