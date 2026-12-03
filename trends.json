@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-03T10:00:25Z",
+  "updated": "2026-12-03T10:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "oeste outlet",
+      "name": "minería",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "brad pitt",
+      "name": "oeste outlet",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "ypf",
+      "name": "brad pitt",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "indio solari",
-      "traffic": "100+",
+      "name": "ypf",
+      "traffic": "200+",
       "rank": 4
+    },
+    {
+      "name": "indio solari",
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "claudio tapia",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "recopa de campeones",
-      "traffic": "100+",
-      "rank": 6
+      "traffic": "200+",
+      "rank": 7
     },
     {
       "name": "beneficios cuenta dni diciembre 2026",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "pecom comodoro rivadavia",
-      "traffic": "500+",
-      "rank": 8
+      "traffic": "1000+",
+      "rank": 9
     },
     {
       "name": "clippers - timberwolves",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "city center",
-      "traffic": "100+",
       "rank": 10
     }
   ]
