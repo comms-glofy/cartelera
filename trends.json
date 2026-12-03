@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-03T00:00:20Z",
+  "updated": "2026-12-03T00:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "palmeiras - coritiba",
-      "traffic": "500+",
+      "name": "atlanta",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "flamengo - chapecoense",
+      "name": "bragantino - fluminense",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "club ferro carril oeste",
+      "name": "cruzeiro - internacional",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "aranda",
+      "name": "paranaense - são paulo",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "naufragio",
+      "name": "76ers - nuggets",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "boc",
-      "traffic": "500+",
+      "name": "bahía - atlético mineiro",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "colon",
-      "traffic": "10000+",
+      "name": "vasco da gama - vitória",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "jorge ferreira da silva",
+      "name": "santos - botafogo",
       "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "once caldas - medellín",
+      "name": "grêmio - mirassol",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "find my audio twin",
-      "traffic": "5000+",
+      "name": "chi mcbride",
+      "traffic": "200+",
       "rank": 10
     }
   ]
