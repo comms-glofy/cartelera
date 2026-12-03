@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-03T18:30:25Z",
+  "updated": "2026-12-03T19:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "gta vi pc",
+      "name": "fundamentalistas del aire acondicionado",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "los fundamentalistas del aire acondicionado",
-      "traffic": "100+",
+      "name": "federico beligoy",
+      "traffic": "200+",
       "rank": 2
+    },
+    {
+      "name": "copa del rey",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "dinamo zagreb",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "gta vi pc",
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "enrique shaw",
       "traffic": "100+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "atlético paso - sevilla",
-      "traffic": "500+",
-      "rank": 4
+      "traffic": "1000+",
+      "rank": 7
     },
     {
       "name": "real ávila - getafe",
       "traffic": "500+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "ambulancia",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "tottenham",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "makro giga",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "al hilal",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "ice",
-      "traffic": "100+",
+      "name": "tottenham",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
