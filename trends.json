@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-03T12:30:25Z",
+  "updated": "2026-12-03T13:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "estatua",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
       "name": "administración nacional de la seguridad social",
       "traffic": "1000+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "amaia montero",
       "traffic": "500+",
-      "rank": 2
-    },
-    {
-      "name": "estonia",
-      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "cueva",
-      "traffic": "100+",
+      "name": "estonia",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "agustín canapino",
+      "name": "cueva",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "3 de diciembre que se celebra",
+      "name": "agustín canapino",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "efemerides de hoy",
+      "name": "3 de diciembre que se celebra",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "bitcoin",
-      "traffic": "1000+",
+      "name": "efemerides de hoy",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "3 de diciembre",
-      "traffic": "200+",
+      "name": "bitcoin",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "minería",
+      "name": "3 de diciembre",
       "traffic": "500+",
       "rank": 10
     }
