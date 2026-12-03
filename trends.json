@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-03T23:00:19Z",
+  "updated": "2026-12-03T23:30:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "ignacio ovando",
-      "traffic": "100+",
+      "name": "guillermo barros schelotto",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "como 1907",
-      "traffic": "100+",
+      "name": "josé coronado",
+      "traffic": "200+",
       "rank": 2
+    },
+    {
+      "name": "chess",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "como 1907",
+      "traffic": "200+",
+      "rank": 4
     },
     {
       "name": "lilia lemoine",
       "traffic": "100+",
-      "rank": 3
+      "rank": 5
+    },
+    {
+      "name": "ignacio ovando",
+      "traffic": "100+",
+      "rank": 6
     },
     {
       "name": "meme bouquet",
       "traffic": "100+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "liverpool - peñarol",
-      "traffic": "500+",
-      "rank": 5
+      "traffic": "1000+",
+      "rank": 8
     },
     {
       "name": "dinero",
-      "traffic": "200+",
-      "rank": 6
+      "traffic": "5000+",
+      "rank": 9
     },
     {
       "name": "islas malvinas (falkland islands)",
       "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "ruta nacional 34",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "aryna sabalenka",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "promedio industrial dow jones",
-      "traffic": "100+",
       "rank": 10
     }
   ]
