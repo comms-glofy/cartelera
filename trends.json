@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-03T20:00:23Z",
+  "updated": "2026-12-03T20:30:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "getafe vs",
-      "traffic": "100+",
+      "name": "sandra pettovello",
+      "traffic": "2000+",
       "rank": 1
     },
     {
-      "name": "cecilia milone",
-      "traffic": "100+",
+      "name": "karina mazzocco",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "chad lowe",
-      "traffic": "100+",
+      "name": "cecilia milone",
+      "traffic": "200+",
       "rank": 3
     },
     {
       "name": "meta muse charm",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "juventus - sassuolo",
-      "traffic": "1000+",
+      "name": "chad lowe",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "tottenham - fulham",
+      "name": "juventus - sassuolo",
       "traffic": "2000+",
       "rank": 6
     },
     {
-      "name": "federico beligoy",
-      "traffic": "200+",
+      "name": "tottenham - fulham",
+      "traffic": "2000+",
       "rank": 7
+    },
+    {
+      "name": "federico beligoy",
+      "traffic": "5000+",
+      "rank": 8
     },
     {
       "name": "fundamentalistas del aire acondicionado",
       "traffic": "500+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "dinamo zagreb",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "gta vi pc",
-      "traffic": "200+",
       "rank": 10
     }
   ]
