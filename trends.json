@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T08:00:17Z",
+  "updated": "2026-12-03T08:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -9,48 +9,48 @@
       "rank": 1
     },
     {
+      "name": "todo noticias",
+      "traffic": "10000+",
+      "rank": 2
+    },
+    {
       "name": "pecom comodoro rivadavia",
       "traffic": "500+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "clippers - timberwolves",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "city center",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "s",
       "traffic": "100+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "camión",
       "traffic": "500+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "funcionario público",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "detención",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "cerro unita",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "neymar",
-      "traffic": "200+",
+      "name": "brasilerao",
+      "traffic": "100+",
       "rank": 10
     }
   ]
