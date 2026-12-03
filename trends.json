@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-03T16:00:18Z",
+  "updated": "2026-12-03T16:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "la reini",
-      "traffic": "200+",
+      "name": "muse charm meta",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "feriados diciembre",
+      "name": "la reini",
       "traffic": "200+",
       "rank": 2
     },
     {
+      "name": "feriados diciembre",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
       "name": "grupo relajate - relajate viajes | punto fans",
       "traffic": "500+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "bitcoin a dolar",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "calle",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "selena grande",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "limpieza",
       "traffic": "2000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "cobertura",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "croacia sub-17 - argentina sub-17",
       "traffic": "20000+",
-      "rank": 9
-    },
-    {
-      "name": "zanja",
-      "traffic": "200+",
       "rank": 10
     }
   ]
