@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-04T10:00:21Z",
+  "updated": "2026-12-04T10:30:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
       "name": "alcantarilla",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "grúa",
+      "name": "aguinaldo",
       "traffic": "500+",
       "rank": 2
     },
     {
+      "name": "grúa",
+      "traffic": "1000+",
+      "rank": 3
+    },
+    {
       "name": "radio",
       "traffic": "100+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "cristian medina",
       "traffic": "500+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "diego simeone",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "rockstar games gta vi",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
+    },
+    {
+      "name": "liga mx",
+      "traffic": "100+",
+      "rank": 8
     },
     {
       "name": "nueva toyota hilux 2027",
       "traffic": "200+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "trail blazers - jazz",
       "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "monterrey - guadalajara",
-      "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "opus dei",
-      "traffic": "100+",
       "rank": 10
     }
   ]
