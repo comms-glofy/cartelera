@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-04T23:00:18Z",
+  "updated": "2026-12-04T23:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "rockstar gta vi pc",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
+      "name": "misil",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
       "name": "wanda nara",
       "traffic": "200+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "hatchback",
       "traffic": "100+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "s&p 500",
       "traffic": "100+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "posiciones de alavés contra rcd espanyol de barcelona",
       "traffic": "500+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "vix index",
       "traffic": "100+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "alexis mac allister",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "quiniela vespertina",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "inmigración",
-      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "rata blanca",
+      "name": "roma vs bologna",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "bayern vs. paderborn",
-      "traffic": "100+",
+      "name": "inmigración",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
