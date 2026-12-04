@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-03T23:30:24Z",
+  "updated": "2026-12-04T00:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "guillermo barros schelotto",
-      "traffic": "1000+",
+      "name": "torneo proyección",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "josé coronado",
+      "name": "ricardo darín",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "chess",
-      "traffic": "200+",
+      "name": "7 de diciembre",
+      "traffic": "1000+",
       "rank": 3
     },
     {
-      "name": "como 1907",
-      "traffic": "200+",
+      "name": "corralito",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "lilia lemoine",
+      "name": "cerro porteño",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "ignacio ovando",
-      "traffic": "100+",
+      "name": "poder judicial",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "meme bouquet",
+      "name": "teófilo gutiérrez",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "liverpool - peñarol",
-      "traffic": "1000+",
+      "name": "caballo",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "dinero",
-      "traffic": "5000+",
+      "name": "guillermo barros schelotto",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "islas malvinas (falkland islands)",
-      "traffic": "500+",
+      "name": "josé coronado",
+      "traffic": "200+",
       "rank": 10
     }
   ]
