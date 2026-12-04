@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-04T14:00:22Z",
+  "updated": "2026-12-04T14:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "mar del plata",
-      "traffic": "100+",
+      "name": "javier milei",
+      "traffic": "500+",
       "rank": 1
+    },
+    {
+      "name": "mar del plata",
+      "traffic": "200+",
+      "rank": 2
     },
     {
       "name": "malí sub-17 - venezuela sub-17",
       "traffic": "100+",
-      "rank": 2
-    },
-    {
-      "name": "faecys",
-      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "asunción",
+      "name": "chris columbus",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "4 de diciembre",
-      "traffic": "500+",
+      "name": "faecys",
+      "traffic": "100+",
       "rank": 5
+    },
+    {
+      "name": "asunción",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "4 de diciembre",
+      "traffic": "1000+",
+      "rank": 7
     },
     {
       "name": "jumbo",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "hernán coronel",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "viernes",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "martín redrado",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "vivienda",
+      "name": "viernes",
       "traffic": "100+",
       "rank": 10
     }
