@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-04T18:30:20Z",
+  "updated": "2026-12-04T19:00:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "cande ruggeri",
+      "name": "mattia colnaghi",
       "traffic": "100+",
       "rank": 1
     },
     {
+      "name": "tim cunningham",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "lil wayne",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "cande ruggeri",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
       "name": "al nassr",
       "traffic": "500+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "osint",
       "traffic": "200+",
-      "rank": 3
-    },
-    {
-      "name": "cotización dólar blue hoy",
-      "traffic": "1000+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "gp f1 horarios",
       "traffic": "200+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "ribair rodríguez",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "galatasaray - rizespor",
-      "traffic": "1000+",
-      "rank": 7
+      "traffic": "2000+",
+      "rank": 9
     },
     {
       "name": "embarcación",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "trabajo",
-      "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "reglamento",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
