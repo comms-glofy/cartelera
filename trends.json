@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-04T12:30:15Z",
+  "updated": "2026-12-04T13:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "4 de diciembre",
-      "traffic": "200+",
+      "name": "asunción",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "jumbo",
-      "traffic": "200+",
+      "name": "4 de diciembre",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "hernán coronel",
-      "traffic": "100+",
+      "name": "jumbo",
+      "traffic": "500+",
       "rank": 3
+    },
+    {
+      "name": "hernán coronel",
+      "traffic": "200+",
+      "rank": 4
     },
     {
       "name": "viernes",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "martín redrado",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "vivienda",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "emergencia",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "última hora",
       "traffic": "1000+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "carlos matheu",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "juez",
-      "traffic": "200+",
       "rank": 10
     }
   ]
