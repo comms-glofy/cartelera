@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-04T08:30:17Z",
+  "updated": "2026-12-04T08:54:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "cristian medina",
-      "traffic": "100+",
+      "name": "grúa",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "rockstar games gta vi",
+      "name": "radio",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "nueva toyota hilux 2027",
+      "name": "cristian medina",
       "traffic": "200+",
       "rank": 3
     },
     {
+      "name": "rockstar games gta vi",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "nueva toyota hilux 2027",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
       "name": "trail blazers - jazz",
       "traffic": "500+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "monterrey - guadalajara",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "opus dei",
       "traffic": "100+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "andy kusnetzoff",
       "traffic": "200+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "adrian suar",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "repartidor",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "animal",
-      "traffic": "200+",
       "rank": 10
     }
   ]
