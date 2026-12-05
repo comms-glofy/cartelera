@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-05T02:30:17Z",
+  "updated": "2026-12-05T03:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "alud",
-      "traffic": "200+",
+      "name": "nueva variante covid",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "mavericks - spurs",
-      "traffic": "500+",
+      "name": "lockheed martin f-16 fighting falcon",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "universitario - sport huancayo",
+      "name": "anses fecha de cobro",
       "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "torneo de reserva",
-      "traffic": "1000+",
+      "name": "haedo",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "beca progresar",
-      "traffic": "100+",
+      "name": "alud",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "test",
-      "traffic": "200+",
+      "name": "mavericks - spurs",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "santa clara del mar",
-      "traffic": "200+",
+      "name": "universitario - sport huancayo",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "yanina latorre",
+      "name": "torneo de reserva",
       "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "prejubilación",
-      "traffic": "1000+",
+      "name": "beca progresar",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "oscar félix gonzález",
-      "traffic": "500+",
+      "name": "test",
+      "traffic": "200+",
       "rank": 10
     }
   ]
