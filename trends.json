@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-05T13:30:25Z",
+  "updated": "2026-12-05T14:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "racing de santander - deportivo",
-      "traffic": "100+",
+      "name": "clasificacion f1",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "javier milei",
-      "traffic": "1000+",
+      "name": "liverpool fc",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "qualy f1",
+      "name": "epic games",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "playstation plus",
+      "name": "actc",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "verano",
+      "name": "monza - como",
       "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "chelsea - liverpool",
-      "traffic": "10000+",
+      "name": "basura",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "la pampa",
-      "traffic": "100+",
+      "name": "racing de santander - deportivo",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "rodolfo arruabarrena",
+      "name": "javier milei",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "el tiempo en rosario",
-      "traffic": "100+",
+      "name": "chelsea",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "caza",
-      "traffic": "2000+",
+      "name": "qualy f1",
+      "traffic": "200+",
       "rank": 10
     }
   ]
