@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-05T18:00:17Z",
+  "updated": "2026-12-05T18:30:14Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "mirtha legrand",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
+      "name": "clima villa maria",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
       "name": "aston villa contra crystal palace",
       "traffic": "100+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "club atlético independiente",
       "traffic": "200+",
-      "rank": 2
+      "rank": 4
+    },
+    {
+      "name": "carburando",
+      "traffic": "2000+",
+      "rank": 5
     },
     {
       "name": "inter",
-      "traffic": "500+",
-      "rank": 3
-    },
-    {
-      "name": "haas f1 team",
-      "traffic": "200+",
-      "rank": 4
+      "traffic": "1000+",
+      "rank": 6
     },
     {
       "name": "justicia",
       "traffic": "500+",
-      "rank": 5
+      "rank": 7
+    },
+    {
+      "name": "haas f1 team",
+      "traffic": "200+",
+      "rank": 8
     },
     {
       "name": "lille",
       "traffic": "100+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "inter milan",
       "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "ice",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "nueva variante covid síntomas",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "epicgames",
-      "traffic": "100+",
       "rank": 10
     }
   ]
