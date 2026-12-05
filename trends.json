@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-05T14:30:17Z",
+  "updated": "2026-12-05T15:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "manchester united - coventry city",
-      "traffic": "1000+",
+      "name": "como vs",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "aston villa - crystal palace",
-      "traffic": "200+",
+      "name": "manchester united",
+      "traffic": "1000+",
       "rank": 2
     },
     {
-      "name": "clima neuquen",
-      "traffic": "100+",
+      "name": "leverkusen - mönchengladbach",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "clima parana",
+      "name": "rb leipzig - mainz 05",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "abu dhabi",
-      "traffic": "100+",
+      "name": "leeds - ipswich",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "epic games",
+      "name": "twitch",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "liverpool fc",
-      "traffic": "200+",
+      "name": "pronostico parana",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "actc",
-      "traffic": "100+",
+      "name": "manchester united - coventry city",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "criptomoneda",
-      "traffic": "100+",
+      "name": "aston villa - crystal palace",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "monza - como",
-      "traffic": "1000+",
+      "name": "clima neuquen",
+      "traffic": "200+",
       "rank": 10
     }
   ]
