@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-05T14:00:22Z",
+  "updated": "2026-12-05T14:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clasificacion f1",
-      "traffic": "500+",
+      "name": "manchester united - coventry city",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "liverpool fc",
+      "name": "aston villa - crystal palace",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "epic games",
-      "traffic": "200+",
+      "name": "clima neuquen",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "actc",
-      "traffic": "100+",
+      "name": "clima parana",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "monza - como",
-      "traffic": "500+",
+      "name": "abu dhabi",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "basura",
-      "traffic": "100+",
+      "name": "epic games",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "racing de santander - deportivo",
+      "name": "liverpool fc",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "javier milei",
-      "traffic": "200+",
+      "name": "actc",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "chelsea",
-      "traffic": "1000+",
+      "name": "criptomoneda",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "qualy f1",
-      "traffic": "200+",
+      "name": "monza - como",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
