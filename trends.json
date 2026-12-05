@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T09:30:15Z",
+  "updated": "2026-12-05T10:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -9,48 +9,48 @@
       "rank": 1
     },
     {
-      "name": "horarios f1",
-      "traffic": "1000+",
+      "name": "abc",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "abc",
-      "traffic": "100+",
-      "rank": 3
-    },
-    {
       "name": "ruth empoderada video",
-      "traffic": "200+",
-      "rank": 4
+      "traffic": "500+",
+      "rank": 3
     },
     {
       "name": "maxi lópez",
       "traffic": "200+",
-      "rank": 5
+      "rank": 4
     },
     {
       "name": "nueva variante covid",
       "traffic": "100+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "lockheed martin f-16 fighting falcon",
       "traffic": "500+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "lg boca",
       "traffic": "100+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "haedo",
       "traffic": "100+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "marcelo palacios",
       "traffic": "500+",
+      "rank": 9
+    },
+    {
+      "name": "alud",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
