@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-05T15:00:23Z",
+  "updated": "2026-12-05T15:30:14Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "como vs",
+      "name": "hadjar",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "manchester united",
-      "traffic": "1000+",
+      "name": "fortnite",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "leverkusen - mönchengladbach",
+      "name": "rayo vallecano - levante",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "rb leipzig - mainz 05",
+      "name": "monza fc",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "leeds - ipswich",
-      "traffic": "500+",
+      "name": "zonda",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "twitch",
+      "name": "nacional - benfica",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "pronostico parana",
-      "traffic": "100+",
+      "name": "como fc",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "manchester united - coventry city",
-      "traffic": "2000+",
+      "name": "como vs",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "aston villa - crystal palace",
-      "traffic": "1000+",
+      "name": "manchester united",
+      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "clima neuquen",
-      "traffic": "200+",
+      "name": "leverkusen - mönchengladbach",
+      "traffic": "500+",
       "rank": 10
     }
   ]
