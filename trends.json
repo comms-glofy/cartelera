@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-05T11:30:15Z",
+  "updated": "2026-12-05T12:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "club estudiantes de la plata",
-      "traffic": "100+",
+      "name": "caza",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "boca lg",
-      "traffic": "200+",
+      "name": "club estudiantes de la plata",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "quiniela nocturna",
+      "traffic": "500+",
+      "rank": 3
+    },
+    {
+      "name": "boca lg",
+      "traffic": "500+",
+      "rank": 4
     },
     {
       "name": "crecimiento económico",
       "traffic": "200+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "diego leuco",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "temperatura",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "abc",
       "traffic": "500+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "ruth empoderada video",
       "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "nueva variante covid",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "lockheed martin f-16 fighting falcon",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "haedo",
-      "traffic": "100+",
+      "name": "maxi lópez",
+      "traffic": "500+",
       "rank": 10
     }
   ]
