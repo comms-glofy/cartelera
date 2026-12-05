@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-05T01:00:18Z",
+  "updated": "2026-12-05T01:30:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "quiniela nacional",
-      "traffic": "2000+",
+      "name": "torneo de reserva",
+      "traffic": "5000+",
       "rank": 1
     },
     {
-      "name": "prejubilación",
-      "traffic": "200+",
+      "name": "beca progresar",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "oscar félix gonzález",
-      "traffic": "200+",
+      "name": "test",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "partidos de mundial sub 17",
+      "name": "santa clara del mar",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "álvaro montoro",
-      "traffic": "100+",
+      "name": "quiniela nacional",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "tiempo de mañana",
-      "traffic": "100000+",
+      "name": "prejubilación",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "hawks - 76ers",
+      "name": "oscar félix gonzález",
       "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "pablo giralt",
-      "traffic": "500+",
+      "name": "partidos de mundial sub 17",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "fecha de cobro anses",
-      "traffic": "500+",
+      "name": "álvaro montoro",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "bitcoin usd",
-      "traffic": "200+",
+      "name": "tiempo de mañana",
+      "traffic": "200000+",
       "rank": 10
     }
   ]
