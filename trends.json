@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-05T12:30:20Z",
+  "updated": "2026-12-05T13:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "verano",
-      "traffic": "200+",
+      "name": "a que hora es la clasificacion de f1",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "chelsea - liverpool",
-      "traffic": "2000+",
+      "name": "playstation plus",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "rodolfo arruabarrena",
-      "traffic": "100+",
+      "name": "verano",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "caza",
-      "traffic": "1000+",
+      "name": "chelsea - liverpool",
+      "traffic": "5000+",
       "rank": 4
     },
     {
-      "name": "club estudiantes de la plata",
-      "traffic": "100+",
+      "name": "rodolfo arruabarrena",
+      "traffic": "200+",
       "rank": 5
+    },
+    {
+      "name": "caza",
+      "traffic": "2000+",
+      "rank": 6
+    },
+    {
+      "name": "club estudiantes de la plata",
+      "traffic": "200+",
+      "rank": 7
     },
     {
       "name": "quiniela nocturna",
       "traffic": "500+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "crecimiento económico",
       "traffic": "500+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "boca lg",
       "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "diego leuco",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "temperatura",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
