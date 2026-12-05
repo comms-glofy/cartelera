@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-05T00:35:04Z",
+  "updated": "2026-12-05T01:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "prejubilación",
-      "traffic": "200+",
+      "name": "quiniela nacional",
+      "traffic": "2000+",
       "rank": 1
     },
     {
-      "name": "oscar félix gonzález",
+      "name": "prejubilación",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "partidos de mundial sub 17",
-      "traffic": "100+",
+      "name": "oscar félix gonzález",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "álvaro montoro",
+      "name": "partidos de mundial sub 17",
       "traffic": "100+",
       "rank": 4
     },
     {
+      "name": "álvaro montoro",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
       "name": "tiempo de mañana",
       "traffic": "100000+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "hawks - 76ers",
       "traffic": "500+",
-      "rank": 6
-    },
-    {
-      "name": "pablo giralt",
-      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "fecha de cobro anses",
+      "name": "pablo giralt",
       "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "caf",
-      "traffic": "200+",
+      "name": "fecha de cobro anses",
+      "traffic": "500+",
       "rank": 9
     },
     {
       "name": "bitcoin usd",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 10
     }
   ]
