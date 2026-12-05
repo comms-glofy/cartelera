@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-05T17:30:14Z",
+  "updated": "2026-12-05T17:43:01Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "inter milan",
+      "name": "haas f1 team",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "epicgames",
-      "traffic": "100+",
+      "name": "inter",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "nueva variante covid síntomas",
+      "name": "justicia",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "ice",
+      "name": "lille",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "franco colapinto f1",
-      "traffic": "2000+",
+      "name": "inter milan",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "villarreal - real sociedad",
-      "traffic": "500+",
+      "name": "ice",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "nottingham forest - brighton",
-      "traffic": "500+",
+      "name": "nueva variante covid síntomas",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "gabe newell",
+      "name": "epicgames",
       "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "supermercado",
-      "traffic": "200+",
+      "name": "franco colapinto f1",
+      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "losc - auxerre",
-      "traffic": "100+",
+      "name": "villarreal - real sociedad",
+      "traffic": "500+",
       "rank": 10
     }
   ]
