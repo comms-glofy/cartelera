@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-05T17:43:01Z",
+  "updated": "2026-12-05T18:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "haas f1 team",
-      "traffic": "200+",
+      "name": "aston villa contra crystal palace",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "inter",
+      "name": "club atlético independiente",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "justicia",
-      "traffic": "200+",
+      "name": "inter",
+      "traffic": "500+",
       "rank": 3
+    },
+    {
+      "name": "haas f1 team",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "justicia",
+      "traffic": "500+",
+      "rank": 5
     },
     {
       "name": "lille",
       "traffic": "100+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "inter milan",
-      "traffic": "200+",
-      "rank": 5
+      "traffic": "500+",
+      "rank": 7
     },
     {
       "name": "ice",
       "traffic": "100+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "nueva variante covid síntomas",
       "traffic": "200+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "epicgames",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "franco colapinto f1",
-      "traffic": "2000+",
-      "rank": 9
-    },
-    {
-      "name": "villarreal - real sociedad",
-      "traffic": "500+",
       "rank": 10
     }
   ]
