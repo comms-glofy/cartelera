@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-05T08:44:32Z",
+  "updated": "2026-12-05T09:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "ruth empoderada",
-      "traffic": "200+",
+      "name": "abc",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "maxi lópez",
+      "name": "ruth empoderada",
       "traffic": "200+",
       "rank": 2
     },
     {
+      "name": "maxi lópez",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
       "name": "nueva variante covid",
       "traffic": "100+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "lockheed martin f-16 fighting falcon",
       "traffic": "500+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "lg boca",
       "traffic": "100+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "haedo",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "marcelo palacios",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "alud",
       "traffic": "1000+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "mavericks - spurs",
       "traffic": "2000+",
-      "rank": 9
-    },
-    {
-      "name": "universitario - sport huancayo",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
