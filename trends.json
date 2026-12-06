@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-06T22:00:17Z",
+  "updated": "2026-12-06T22:26:01Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "atlanta - deportivo madryn",
-      "traffic": "500+",
+      "name": "santiago mele",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "perro",
-      "traffic": "200+",
+      "name": "santiago beltrán",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "espn premium",
-      "traffic": "100+",
+      "name": "tobías andrada",
+      "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "alineaciones de atlético de madrid contra betis",
+      "name": "espn",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "peñarol - liverpool",
+      "name": "club atlético platense",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "clima mar del plata",
-      "traffic": "1000+",
+      "name": "eisenkot",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "milan vs. parma",
-      "traffic": "200+",
+      "name": "futbol para todos",
+      "traffic": "5000+",
       "rank": 7
     },
     {
-      "name": "rusia",
+      "name": "jadson viera",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "estrella del sur",
-      "traffic": "100+",
+      "name": "la churreria",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "final clausura 2026",
-      "traffic": "100+",
+      "name": "atlanta - deportivo madryn",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
