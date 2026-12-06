@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-06T10:00:17Z",
+  "updated": "2026-12-06T10:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "grilla de partida f1",
-      "traffic": "500+",
+      "name": "colisión",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "marlon",
-      "traffic": "100+",
+      "name": "grilla de partida f1",
+      "traffic": "1000+",
       "rank": 2
     },
     {
-      "name": "loto plus hoy",
+      "name": "a",
       "traffic": "100+",
       "rank": 3
     },
     {
+      "name": "marlon",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "loto plus hoy",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
       "name": "cruz azul - toluca",
       "traffic": "1000+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "trail blazers - grizzlies",
       "traffic": "500+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "terapia intensiva rodrigo tapari",
       "traffic": "100+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "terremoto",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "dune",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "máximo kirchner",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "clima san luis",
-      "traffic": "200+",
       "rank": 10
     }
   ]
