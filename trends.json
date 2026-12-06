@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-06T00:00:18Z",
+  "updated": "2026-12-06T00:30:14Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "tiempo de mañana",
-      "traffic": "100000+",
+      "name": "pistons - celtics",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "villa urquiza",
-      "traffic": "100+",
+      "name": "new england - columbus crew",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "clima para amanhã",
-      "traffic": "100+",
+      "name": "deportivo cali - américa",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "weather tomorrow",
+      "name": "bucaramanga - millonarios",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "álvaro montoro",
-      "traffic": "200+",
+      "name": "tiempo de mañana",
+      "traffic": "200000+",
       "rank": 5
     },
     {
-      "name": "clima concordia",
+      "name": "clima para amanhã",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "cuando juega river",
-      "traffic": "1000+",
+      "name": "villa urquiza",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "marlyne barrett",
-      "traffic": "1000+",
+      "name": "weather tomorrow",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "boca rosario central",
-      "traffic": "1000+",
+      "name": "álvaro montoro",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "cadena de supermercados",
-      "traffic": "1000+",
+      "name": "clima concordia",
+      "traffic": "100+",
       "rank": 10
     }
   ]
