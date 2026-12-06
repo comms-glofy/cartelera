@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-06T03:00:20Z",
+  "updated": "2026-12-06T03:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "terremoto",
+      "name": "cruz azul - toluca",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "dune",
-      "traffic": "100+",
+      "name": "trail blazers - grizzlies",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "máximo kirchner",
-      "traffic": "200+",
+      "name": "terapia intensiva rodrigo tapari",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "clima san luis",
-      "traffic": "200+",
+      "name": "terremoto",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "cloud gaming",
+      "name": "dune",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "talleres vs river plate",
-      "traffic": "100+",
+      "name": "máximo kirchner",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "nacional",
+      "name": "clima san luis",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "chicago med",
+      "name": "cloud gaming",
       "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "excursión",
-      "traffic": "2000+",
+      "name": "talleres vs river plate",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "plottier",
+      "name": "nacional",
       "traffic": "200+",
       "rank": 10
     }
