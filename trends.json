@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-06T11:30:17Z",
+  "updated": "2026-12-06T12:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima",
-      "traffic": "50000+",
+      "name": "genoa - torino",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "weather",
-      "traffic": "1000+",
+      "name": "choque frontal",
+      "traffic": "200+",
       "rank": 2
+    },
+    {
+      "name": "a que hora corre colapinto",
+      "traffic": "2000+",
+      "rank": 3
+    },
+    {
+      "name": "pumas seven",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "clima",
+      "traffic": "100000+",
+      "rank": 5
+    },
+    {
+      "name": "weather",
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "colisión",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 7
     },
     {
       "name": "grilla de partida f1",
       "traffic": "2000+",
-      "rank": 4
+      "rank": 8
     },
     {
       "name": "dolar hoy binance",
       "traffic": "500+",
-      "rank": 5
+      "rank": 9
     },
     {
       "name": "a",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "marlon",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "ucrania",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "loto plus hoy",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "cruz azul - toluca",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
