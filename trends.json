@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-05T23:47:04Z",
+  "updated": "2026-12-06T00:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "weather tomorrow",
-      "traffic": "200+",
+      "name": "tiempo de mañana",
+      "traffic": "100000+",
       "rank": 1
     },
     {
-      "name": "álvaro montoro",
-      "traffic": "200+",
+      "name": "villa urquiza",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "clima concordia",
+      "name": "clima para amanhã",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "cuando juega river",
-      "traffic": "1000+",
+      "name": "weather tomorrow",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "marlyne barrett",
-      "traffic": "1000+",
+      "name": "álvaro montoro",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "primera b",
-      "traffic": "500+",
+      "name": "clima concordia",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "cadena de supermercados",
+      "name": "cuando juega river",
       "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "pronostico corrientes",
-      "traffic": "100+",
+      "name": "marlyne barrett",
+      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "roberto salvarezza",
-      "traffic": "5000+",
+      "name": "boca rosario central",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "pronostico la plata",
-      "traffic": "100+",
+      "name": "cadena de supermercados",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
