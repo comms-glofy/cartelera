@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-06T07:30:16Z",
+  "updated": "2026-12-06T08:00:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "a",
+      "name": "marlon",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "marlon",
+      "name": "loto plus hoy",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "loto plus hoy",
-      "traffic": "100+",
-      "rank": 3
-    },
-    {
       "name": "cruz azul - toluca",
       "traffic": "1000+",
-      "rank": 4
+      "rank": 3
     },
     {
       "name": "trail blazers - grizzlies",
       "traffic": "500+",
-      "rank": 5
+      "rank": 4
     },
     {
       "name": "terapia intensiva rodrigo tapari",
       "traffic": "100+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "terremoto",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "dune",
       "traffic": "100+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "máximo kirchner",
       "traffic": "200+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "clima san luis",
       "traffic": "200+",
+      "rank": 9
+    },
+    {
+      "name": "cloud gaming",
+      "traffic": "100+",
       "rank": 10
     }
   ]
