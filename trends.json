@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-06T01:00:19Z",
+  "updated": "2026-12-06T01:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "boca central",
-      "traffic": "1000+",
+      "name": "nazarena vélez",
+      "traffic": "200+",
       "rank": 1
+    },
+    {
+      "name": "xbox",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "enrique shaw",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "test",
+      "traffic": "200+",
+      "rank": 4
     },
     {
       "name": "dubái",
       "traffic": "100+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "pistons - celtics",
-      "traffic": "500+",
-      "rank": 3
+      "traffic": "1000+",
+      "rank": 6
     },
     {
       "name": "viedma",
-      "traffic": "1000+",
-      "rank": 4
+      "traffic": "2000+",
+      "rank": 7
     },
     {
       "name": "new england - columbus crew",
       "traffic": "1000+",
-      "rank": 5
-    },
-    {
-      "name": "deportivo cali - américa",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "bucaramanga - millonarios",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "tiempo de mañana",
-      "traffic": "200000+",
       "rank": 8
     },
     {
-      "name": "villa urquiza",
-      "traffic": "200+",
+      "name": "deportivo cali - américa",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "clima para amanhã",
-      "traffic": "200+",
+      "name": "bucaramanga - millonarios",
+      "traffic": "500+",
       "rank": 10
     }
   ]
