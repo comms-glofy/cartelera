@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-06T14:30:20Z",
+  "updated": "2026-12-06T15:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "ajax",
-      "traffic": "100+",
+      "name": "il volo",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "schalke 04 - dortmund",
-      "traffic": "500+",
+      "name": "kelly piquet",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "camioneta",
-      "traffic": "100+",
+      "name": "gianpiero lambiase",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "lazio - atalanta",
-      "traffic": "500+",
+      "name": "canal 9",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "everton - fulham",
-      "traffic": "500+",
+      "name": "max verstappen",
+      "traffic": "5000+",
       "rank": 5
     },
     {
-      "name": "newcastle - sunderland afc",
-      "traffic": "500+",
+      "name": "piastri",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "gp de abu dabi 2026",
-      "traffic": "2000+",
+      "name": "antonelli",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "etihad",
+      "name": "driver of the day",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "tiempo de hoy",
+      "name": "rayo",
       "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "disney",
-      "traffic": "500+",
+      "name": "athletic - real madrid",
+      "traffic": "5000+",
       "rank": 10
     }
   ]
