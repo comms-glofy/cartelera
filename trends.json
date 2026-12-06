@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-06T10:30:16Z",
+  "updated": "2026-12-06T11:00:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "clima",
+      "traffic": "50000+",
+      "rank": 1
+    },
+    {
+      "name": "weather",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
       "name": "colisión",
       "traffic": "200+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "grilla de partida f1",
       "traffic": "1000+",
-      "rank": 2
+      "rank": 4
+    },
+    {
+      "name": "dolar hoy binance",
+      "traffic": "500+",
+      "rank": 5
     },
     {
       "name": "a",
       "traffic": "100+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "marlon",
       "traffic": "100+",
-      "rank": 4
-    },
-    {
-      "name": "loto plus hoy",
-      "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "cruz azul - toluca",
-      "traffic": "1000+",
-      "rank": 6
-    },
-    {
-      "name": "trail blazers - grizzlies",
-      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "terapia intensiva rodrigo tapari",
+      "name": "ucrania",
       "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "terremoto",
-      "traffic": "1000+",
+      "name": "loto plus hoy",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "dune",
-      "traffic": "100+",
+      "name": "cruz azul - toluca",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
