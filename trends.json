@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-06T18:30:20Z",
+  "updated": "2026-12-06T19:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "grêmio - palmeiras",
-      "traffic": "2000+",
+      "name": "clima necochea",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "grêmio - palmeiras",
+      "traffic": "5000+",
+      "rank": 2
     },
     {
       "name": "guillermina valdés",
       "traffic": "100+",
-      "rank": 2
-    },
-    {
-      "name": "posiciones de club deportivo universidad de concepción contra u. católica",
-      "traffic": "500+",
       "rank": 3
     },
     {
@@ -34,23 +34,23 @@
       "rank": 6
     },
     {
-      "name": "madrid",
-      "traffic": "100+",
+      "name": "kim kardashian",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "kim kardashian",
-      "traffic": "200+",
+      "name": "madrid",
+      "traffic": "100+",
       "rank": 8
+    },
+    {
+      "name": "tottenham contra arsenal",
+      "traffic": "500+",
+      "rank": 9
     },
     {
       "name": "supremo tribunal federal de brasil",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "san martín de los andes",
-      "traffic": "500+",
       "rank": 10
     }
   ]
