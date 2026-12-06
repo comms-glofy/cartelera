@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-06T12:30:15Z",
+  "updated": "2026-12-06T13:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "genoa - torino",
+      "name": "alain prost",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "choque frontal",
-      "traffic": "200+",
+      "name": "el cronista",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "pumas seven",
+      "name": "osasuna - elche c. f.",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "f1 abu dhabi",
-      "traffic": "100+",
+      "name": "clima moreno",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "rodrigo de paul",
+      "name": "bbc news mundo",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "clima",
-      "traffic": "100000+",
+      "name": "contrabando",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "weather",
-      "traffic": "500+",
+      "name": "flequillo",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "a qué hora es la carrera de fórmula 1",
-      "traffic": "2000+",
+      "name": "genoa - torino",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "colisión",
-      "traffic": "2000+",
+      "name": "choque frontal",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "grilla de partida f1",
-      "traffic": "2000+",
+      "name": "pumas seven",
+      "traffic": "200+",
       "rank": 10
     }
   ]
