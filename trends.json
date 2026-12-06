@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-06T15:00:18Z",
+  "updated": "2026-12-06T15:10:05Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "il volo",
-      "traffic": "200+",
+      "name": "beşiktaş - samsunspor",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "troyes - lyon",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "los pumas seven",
+      "traffic": "500+",
+      "rank": 3
     },
     {
       "name": "kelly piquet",
       "traffic": "200+",
-      "rank": 2
+      "rank": 4
+    },
+    {
+      "name": "il volo",
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "gianpiero lambiase",
       "traffic": "200+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "canal 9",
       "traffic": "100+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "max verstappen",
       "traffic": "5000+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "piastri",
       "traffic": "200+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "antonelli",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "driver of the day",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "rayo",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "athletic - real madrid",
-      "traffic": "5000+",
       "rank": 10
     }
   ]
