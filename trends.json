@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-06T17:30:15Z",
+  "updated": "2026-12-06T18:00:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "laliga",
-      "traffic": "500+",
+      "name": "madrid",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "kim kardashian",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "kylian mbappé",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "supremo tribunal federal de brasil",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "getafe - valencia c. f.",
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "sv elversberg - stuttgart",
       "traffic": "100+",
-      "rank": 2
+      "rank": 6
     },
     {
       "name": "copa mundial de fútbol",
       "traffic": "100+",
-      "rank": 3
+      "rank": 7
     },
     {
       "name": "giancarlo esposito",
       "traffic": "100+",
-      "rank": 4
+      "rank": 8
     },
     {
       "name": "ushuaia",
       "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "elijah wood",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "aurélien tchouaméni",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "posiciones de schalke 04 contra borussia dortmund",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "finanzas",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "athletic club",
-      "traffic": "100+",
+      "name": "elijah wood",
+      "traffic": "500+",
       "rank": 10
     }
   ]
