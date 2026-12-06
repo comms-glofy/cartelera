@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-06T23:00:17Z",
+  "updated": "2026-12-06T23:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "marcone",
+      "name": "tristán suárez - colón",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "la red",
+      "name": "estadio unico de la plata",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "terapia intensiva rodrigo tapari",
-      "traffic": "200+",
+      "name": "boca river",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "martín palermo",
-      "traffic": "500+",
+      "name": "última vuelta",
+      "traffic": "2000+",
       "rank": 4
     },
     {
-      "name": "atlanta",
-      "traffic": "2000+",
+      "name": "once caldas - santa fe",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "maximiliano meza",
-      "traffic": "200+",
+      "name": "deportes",
+      "traffic": "2000+",
       "rank": 6
     },
     {
-      "name": "partidos de hoy",
-      "traffic": "1000+",
+      "name": "cipolletti vs olimpo",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "santiago beltrán",
+      "name": "marcone",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "santiago mele",
+      "name": "terapia intensiva rodrigo tapari",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "santiago montiel",
-      "traffic": "1000+",
+      "name": "la red",
+      "traffic": "100+",
       "rank": 10
     }
   ]
