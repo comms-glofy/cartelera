@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-06T20:30:16Z",
+  "updated": "2026-12-06T21:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "rockets - suns",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
       "name": "arsenal de sarandi",
       "traffic": "1000+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "posiciones de getafe cf contra valencia c. f.",
       "traffic": "200+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "el polaco",
       "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "milan",
-      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "pinamar",
-      "traffic": "200+",
+      "name": "milan",
+      "traffic": "1000+",
       "rank": 5
     },
     {
-      "name": "gremio vs palmeiras",
-      "traffic": "100+",
+      "name": "pinamar",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "lando norris",
+      "name": "gremio vs palmeiras",
       "traffic": "200+",
       "rank": 7
     },
     {
+      "name": "lando norris",
+      "traffic": "500+",
+      "rank": 8
+    },
+    {
       "name": "atlético madrid - real betis",
       "traffic": "20000+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "milan - parma",
       "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "clima necochea",
-      "traffic": "200+",
       "rank": 10
     }
   ]
