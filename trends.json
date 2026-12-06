@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-06T22:30:15Z",
+  "updated": "2026-12-06T23:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "santiago mele",
+      "name": "marcone",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "santiago beltrán",
+      "name": "la red",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "tobías andrada",
-      "traffic": "500+",
+      "name": "terapia intensiva rodrigo tapari",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "espn",
-      "traffic": "200+",
+      "name": "martín palermo",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "club atlético platense",
-      "traffic": "200+",
+      "name": "atlanta",
+      "traffic": "2000+",
       "rank": 5
     },
     {
-      "name": "eisenkot",
-      "traffic": "100+",
+      "name": "maximiliano meza",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "futbol para todos",
-      "traffic": "5000+",
+      "name": "partidos de hoy",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "jadson viera",
+      "name": "santiago beltrán",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "la churreria",
+      "name": "santiago mele",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "atlanta - deportivo madryn",
-      "traffic": "2000+",
+      "name": "santiago montiel",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
