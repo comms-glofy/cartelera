@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-07T18:00:24Z",
+  "updated": "2026-12-07T18:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "avenida brasil 2",
+      "name": "club atlético talleres",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "elijah wood",
+      "name": "banksy",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "ebrima tunkara",
+      "name": "elijah wood",
       "traffic": "100+",
       "rank": 3
     },
     {
+      "name": "avenida brasil 2",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "ebrima tunkara",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
       "name": "accidente",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "malí sub-17 vs. selección de fútbol sub-17 de senegal",
       "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "temperatura",
-      "traffic": "1000+",
-      "rank": 6
-    },
-    {
-      "name": "venezia - sassuolo",
-      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "arbol de navidad",
-      "traffic": "100+",
+      "name": "temperatura",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "gustavo yankelevich",
-      "traffic": "200+",
+      "name": "venezia - sassuolo",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "computación cuántica",
+      "name": "arbol de navidad",
       "traffic": "100+",
       "rank": 10
     }
