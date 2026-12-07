@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-07T01:00:17Z",
+  "updated": "2026-12-07T01:30:14Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "di maria",
-      "traffic": "100+",
+      "name": "ángel di maría",
+      "traffic": "1000+",
       "rank": 1
+    },
+    {
+      "name": "benjamín netanyahu",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "lautaro blanco",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "di maria",
+      "traffic": "500+",
+      "rank": 4
     },
     {
       "name": "david corenswet",
       "traffic": "100+",
-      "rank": 2
+      "rank": 5
+    },
+    {
+      "name": "alineaciones de rosario central contra boca juniors",
+      "traffic": "1000+",
+      "rank": 6
     },
     {
       "name": "timberwolves - clippers",
       "traffic": "100+",
-      "rank": 3
+      "rank": 7
     },
     {
       "name": "luiz inácio lula da silva",
       "traffic": "200+",
-      "rank": 4
+      "rank": 8
     },
     {
       "name": "dengue",
       "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "cipolletti",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "telekino 2457",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "multa",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "fuegos artificiales",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "avión de caza",
-      "traffic": "100+",
+      "name": "telekino 2457",
+      "traffic": "200+",
       "rank": 10
     }
   ]
