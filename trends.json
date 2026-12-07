@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-07T03:30:14Z",
+  "updated": "2026-12-07T03:42:32Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "boca tricampeon",
-      "traffic": "200+",
-      "rank": 1
-    },
-    {
       "name": "taylor swift",
       "traffic": "100+",
-      "rank": 2
+      "rank": 1
     },
     {
       "name": "pol fernández",
       "traffic": "100+",
-      "rank": 3
+      "rank": 2
     },
     {
       "name": "tello arbitro",
       "traffic": "100+",
-      "rank": 4
+      "rank": 3
     },
     {
       "name": "almiron",
       "traffic": "100+",
-      "rank": 5
+      "rank": 4
     },
     {
       "name": "boca racing",
       "traffic": "200+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "diario ole",
       "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "enner valencia",
+      "traffic": "1000+",
       "rank": 7
     },
     {
