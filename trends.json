@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:00:18Z",
+  "updated": "2026-12-07T04:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -14,43 +14,43 @@
       "rank": 2
     },
     {
-      "name": "taylor swift",
-      "traffic": "100+",
+      "name": "kick",
+      "traffic": "1000+",
       "rank": 3
     },
     {
-      "name": "pol fernández",
-      "traffic": "100+",
+      "name": "lunes 7 de diciembre es feriado",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "tello arbitro",
+      "name": "taylor swift",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "almiron",
+      "name": "pol fernández",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "diario ole",
-      "traffic": "500+",
+      "name": "tello arbitro",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "boca racing",
-      "traffic": "200+",
+      "name": "almiron",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "enner valencia",
-      "traffic": "1000+",
+      "name": "chivas",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "voca",
-      "traffic": "100+",
+      "name": "diario ole",
+      "traffic": "500+",
       "rank": 10
     }
   ]
