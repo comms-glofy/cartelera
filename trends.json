@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-07T00:00:19Z",
+  "updated": "2026-12-07T00:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "promedios",
-      "traffic": "1000+",
+      "name": "fuegos artificiales",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "lucas martínez quarta",
-      "traffic": "500+",
+      "name": "multa",
+      "traffic": "200+",
       "rank": 2
+    },
+    {
+      "name": "avión de caza",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "rosario central - boca juniors",
+      "traffic": "10000+",
+      "rank": 4
+    },
+    {
+      "name": "lpf",
+      "traffic": "1000+",
+      "rank": 5
+    },
+    {
+      "name": "posiciones de cobresal contra colo-colo",
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "necochea",
       "traffic": "100000+",
-      "rank": 3
-    },
-    {
-      "name": "borre",
-      "traffic": "200+",
-      "rank": 4
-    },
-    {
-      "name": "ignacio ovando",
-      "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "olimpo",
-      "traffic": "1000+",
-      "rank": 6
-    },
-    {
-      "name": "medellín - atlético nacional",
-      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "thunder - lakers",
-      "traffic": "200+",
+      "name": "lucas martínez quarta",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "boca vs river",
-      "traffic": "200+",
+      "name": "promedios",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "knicks - wizards",
+      "name": "borre",
       "traffic": "200+",
       "rank": 10
     }
