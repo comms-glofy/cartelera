@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-07T10:00:17Z",
+  "updated": "2026-12-07T10:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
       "name": "administración nacional de la seguridad social",
-      "traffic": "200+",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "clima plata",
+      "name": "feriado",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "noticia",
+      "name": "charlene de mónaco",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "rodrigo tapari terapia intensiva",
-      "traffic": "200+",
+      "name": "clima plata",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "tuqui 10",
+      "name": "noticia",
       "traffic": "100+",
       "rank": 5
     },
     {
+      "name": "rodrigo tapari terapia intensiva",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "tuqui 10",
+      "traffic": "100+",
+      "rank": 7
+    },
+    {
       "name": "lunes 7 de diciembre es feriado",
       "traffic": "500+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "kick",
       "traffic": "1000+",
-      "rank": 7
-    },
-    {
-      "name": "taylor swift",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "pol fernández",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "que pasa si boca pierde hoy",
+      "name": "taylor swift",
       "traffic": "200+",
       "rank": 10
     }
