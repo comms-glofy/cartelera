@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-07T16:30:20Z",
+  "updated": "2026-12-07T17:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "gustavo yankelevich",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
+      "name": "darío benedetto",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
       "name": "meteorología",
       "traffic": "1000+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "steven mylrea",
       "traffic": "200+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "observatorio de la deuda social argentina - uca",
       "traffic": "500+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "al qadisiya - al-shamal",
-      "traffic": "200+",
-      "rank": 4
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "marcelo tinelli",
       "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "kun agüero",
-      "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "selección de fútbol sub-17 de españa - argentina sub-17",
-      "traffic": "20000+",
       "rank": 7
     },
     {
-      "name": "ayrton senna",
+      "name": "kun agüero",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "terremoto",
-      "traffic": "500+",
+      "name": "selección de fútbol sub-17 de españa - argentina sub-17",
+      "traffic": "20000+",
       "rank": 9
     },
     {
-      "name": "periodista",
+      "name": "terremoto",
       "traffic": "500+",
       "rank": 10
     }
