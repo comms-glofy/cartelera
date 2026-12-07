@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-07T13:30:25Z",
+  "updated": "2026-12-07T14:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "ultimátum",
-      "traffic": "200+",
+      "name": "cocaína",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "aeronave",
-      "traffic": "100+",
+      "name": "cerro calafate",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "lotería",
+      "name": "control de alcoholemia",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "gaël monfils",
-      "traffic": "200+",
+      "name": "ignacio lago",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "broma",
-      "traffic": "5000+",
+      "name": "javier milei",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "loto",
-      "traffic": "100+",
+      "name": "ultimátum",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "mariano werner",
-      "traffic": "500+",
+      "name": "aeronave",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "uca",
+      "name": "lotería",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "administración nacional de la seguridad social",
-      "traffic": "5000+",
+      "name": "gaël monfils",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "charlene de mónaco",
-      "traffic": "100+",
+      "name": "broma",
+      "traffic": "5000+",
       "rank": 10
     }
   ]
