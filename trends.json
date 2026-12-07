@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-07T20:00:22Z",
+  "updated": "2026-12-07T20:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima rosario",
-      "traffic": "2000+",
+      "name": "vivienda",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "covid 19",
+      "name": "clima villa maria",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "boca vs. talleres",
-      "traffic": "500+",
+      "name": "clima san rafael",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "sevilla",
-      "traffic": "100+",
+      "name": "clima rosario",
+      "traffic": "2000+",
       "rank": 4
     },
     {
-      "name": "radar",
-      "traffic": "200+",
+      "name": "covid 19",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "asociación trabajadores del estado",
-      "traffic": "200+",
+      "name": "boca vs. talleres",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "mercedes ninci",
-      "traffic": "100+",
+      "name": "sevilla",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "reino unido",
+      "name": "asociación trabajadores del estado",
       "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "rugby",
+      "name": "radar",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "fiorentina - cagliari",
-      "traffic": "2000+",
+      "name": "mercedes ninci",
+      "traffic": "200+",
       "rank": 10
     }
   ]
