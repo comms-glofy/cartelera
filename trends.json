@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-07T14:37:53Z",
+  "updated": "2026-12-07T15:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "la bola negra",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
       "name": "epec",
       "traffic": "500+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "flavio mendoza",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "accenture",
       "traffic": "200+",
-      "rank": 3
-    },
-    {
-      "name": "leandro paredes",
-      "traffic": "1000+",
       "rank": 4
     },
     {
@@ -29,18 +29,18 @@
       "rank": 5
     },
     {
-      "name": "quiniela hoy",
-      "traffic": "200+",
+      "name": "leandro paredes",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "quiniela de hoy",
-      "traffic": "500+",
+      "name": "quiniela hoy",
+      "traffic": "200+",
       "rank": 7
     },
     {
       "name": "cocaína",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 8
     },
     {
@@ -49,8 +49,8 @@
       "rank": 9
     },
     {
-      "name": "quiniela en vivo",
-      "traffic": "200+",
+      "name": "quiniela de hoy",
+      "traffic": "500+",
       "rank": 10
     }
   ]
