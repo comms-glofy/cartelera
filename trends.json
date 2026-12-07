@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-07T14:30:21Z",
+  "updated": "2026-12-07T14:37:53Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "epec",
+      "traffic": "500+",
+      "rank": 1
+    },
+    {
       "name": "flavio mendoza",
       "traffic": "100+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "accenture",
       "traffic": "200+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "leandro paredes",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "argentina vs españa sub 17",
       "traffic": "2000+",
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "name": "quiniela hoy",
+      "traffic": "200+",
+      "rank": 6
     },
     {
       "name": "quiniela de hoy",
       "traffic": "500+",
-      "rank": 5
-    },
-    {
-      "name": "quiniela en vivo",
-      "traffic": "500+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "cocaína",
       "traffic": "100+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "cerro calafate",
       "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "control de alcoholemia",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "ignacio lago",
-      "traffic": "1000+",
+      "name": "quiniela en vivo",
+      "traffic": "200+",
       "rank": 10
     }
   ]
