@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-07T19:34:13Z",
+  "updated": "2026-12-07T20:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "pronostico rosario",
-      "traffic": "500+",
+      "name": "clima rosario",
+      "traffic": "2000+",
       "rank": 1
     },
     {
-      "name": "sevilla",
+      "name": "covid 19",
       "traffic": "100+",
       "rank": 2
     },
     {
+      "name": "boca vs. talleres",
+      "traffic": "500+",
+      "rank": 3
+    },
+    {
+      "name": "sevilla",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
       "name": "radar",
       "traffic": "200+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "asociación trabajadores del estado",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "mercedes ninci",
       "traffic": "100+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "reino unido",
       "traffic": "500+",
-      "rank": 6
-    },
-    {
-      "name": "rugby",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "fiorentina - cagliari",
-      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "graciela alfano",
+      "name": "rugby",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "reglamento",
-      "traffic": "1000+",
+      "name": "fiorentina - cagliari",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
