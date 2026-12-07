@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-06T23:30:15Z",
+  "updated": "2026-12-07T00:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "tristán suárez - colón",
-      "traffic": "200+",
+      "name": "promedios",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "estadio unico de la plata",
-      "traffic": "100+",
+      "name": "lucas martínez quarta",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "boca river",
-      "traffic": "100+",
+      "name": "necochea",
+      "traffic": "100000+",
       "rank": 3
     },
     {
-      "name": "última vuelta",
-      "traffic": "2000+",
+      "name": "borre",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "once caldas - santa fe",
-      "traffic": "200+",
+      "name": "ignacio ovando",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "deportes",
-      "traffic": "2000+",
+      "name": "olimpo",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "cipolletti vs olimpo",
-      "traffic": "100+",
+      "name": "medellín - atlético nacional",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "marcone",
+      "name": "thunder - lakers",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "terapia intensiva rodrigo tapari",
+      "name": "boca vs river",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "la red",
-      "traffic": "100+",
+      "name": "knicks - wizards",
+      "traffic": "200+",
       "rank": 10
     }
   ]
