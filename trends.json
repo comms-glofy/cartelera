@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-07T03:00:21Z",
+  "updated": "2026-12-07T03:30:14Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "boca racing",
+      "name": "boca tricampeon",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "diario ole",
-      "traffic": "200+",
+      "name": "taylor swift",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "enner valencia",
-      "traffic": "1000+",
+      "name": "pol fernández",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "voca",
+      "name": "tello arbitro",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "7 de diciembre",
-      "traffic": "500+",
+      "name": "almiron",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "billie holiday",
-      "traffic": "100+",
+      "name": "boca racing",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "posiciones de deportivo independiente medellín contra atlético nacional",
-      "traffic": "500+",
+      "name": "diario ole",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "nuggets - kings",
-      "traffic": "200+",
+      "name": "posiciones de once caldas contra independiente santa fe",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "bill gates",
-      "traffic": "200+",
+      "name": "voca",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "aire de santa fe",
-      "traffic": "200+",
+      "name": "7 de diciembre",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
