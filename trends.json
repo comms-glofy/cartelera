@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-07T18:30:18Z",
+  "updated": "2026-12-07T19:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "club atlético talleres",
-      "traffic": "100+",
+      "name": "fiesta",
+      "traffic": "2000+",
       "rank": 1
     },
     {
-      "name": "banksy",
-      "traffic": "100+",
+      "name": "reglamento",
+      "traffic": "1000+",
       "rank": 2
     },
     {
-      "name": "elijah wood",
+      "name": "al hilal",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "avenida brasil 2",
-      "traffic": "100+",
+      "name": "club atlético talleres",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "ebrima tunkara",
+      "name": "banksy",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "accidente",
+      "name": "elijah wood",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "malí sub-17 vs. selección de fútbol sub-17 de senegal",
-      "traffic": "200+",
+      "name": "avenida brasil 2",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "temperatura",
-      "traffic": "2000+",
+      "name": "alan alcaraz",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "venezia - sassuolo",
-      "traffic": "500+",
+      "name": "ebrima tunkara",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "arbol de navidad",
-      "traffic": "100+",
+      "name": "accidente",
+      "traffic": "200+",
       "rank": 10
     }
   ]
