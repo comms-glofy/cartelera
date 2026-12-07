@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-07T10:30:17Z",
+  "updated": "2026-12-07T11:00:26Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
       "name": "administración nacional de la seguridad social",
-      "traffic": "500+",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "feriado",
-      "traffic": "100+",
+      "name": "hoy es feriado?",
+      "traffic": "1000+",
       "rank": 2
     },
     {
@@ -19,38 +19,38 @@
       "rank": 3
     },
     {
-      "name": "clima plata",
-      "traffic": "100+",
+      "name": "rodolfo arruabarrena",
+      "traffic": "2000+",
       "rank": 4
     },
     {
-      "name": "noticia",
+      "name": "clima plata",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "rodrigo tapari terapia intensiva",
+      "name": "noticia",
       "traffic": "200+",
       "rank": 6
     },
     {
+      "name": "rodrigo tapari terapia intensiva",
+      "traffic": "500+",
+      "rank": 7
+    },
+    {
       "name": "tuqui 10",
       "traffic": "100+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "lunes 7 de diciembre es feriado",
       "traffic": "500+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "kick",
       "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "taylor swift",
-      "traffic": "200+",
       "rank": 10
     }
   ]
