@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-07T22:30:24Z",
+  "updated": "2026-12-07T23:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "cáncer",
-      "traffic": "500+",
+      "name": "2027",
+      "traffic": "2000+",
       "rank": 1
+    },
+    {
+      "name": "leonardo gil",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "club atlético atlanta",
+      "traffic": "20000+",
+      "rank": 3
+    },
+    {
+      "name": "milton casco",
+      "traffic": "500+",
+      "rank": 4
+    },
+    {
+      "name": "vagón",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "posiciones de sevilla fc contra málaga cf",
+      "traffic": "2000+",
+      "rank": 6
+    },
+    {
+      "name": "cáncer",
+      "traffic": "1000+",
+      "rank": 7
+    },
+    {
+      "name": "carlitos roman",
+      "traffic": "100+",
+      "rank": 8
     },
     {
       "name": "clima santiago del estero",
       "traffic": "100+",
-      "rank": 2
+      "rank": 9
     },
     {
       "name": "posiciones de fiorentina contra cagliari calcio",
       "traffic": "2000+",
-      "rank": 3
-    },
-    {
-      "name": "gendarmería",
-      "traffic": "200+",
-      "rank": 4
-    },
-    {
-      "name": "precio dolar hoy",
-      "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "franco mastantuono",
-      "traffic": "500+",
-      "rank": 6
-    },
-    {
-      "name": "balón de oro",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "playa",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "alexis mac allister",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "barco pirata brasil",
-      "traffic": "200+",
       "rank": 10
     }
   ]
