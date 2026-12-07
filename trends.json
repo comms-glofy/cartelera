@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-07T05:30:21Z",
+  "updated": "2026-12-07T06:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "noticia",
+      "name": "clima plata",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "rodrigo tapari terapia intensiva",
-      "traffic": "200+",
+      "name": "noticia",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "tuqui 10",
-      "traffic": "100+",
+      "name": "liga mx",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "lunes 7 de diciembre es feriado",
+      "name": "rodrigo tapari terapia intensiva",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "kick",
-      "traffic": "1000+",
+      "name": "tuqui 10",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "taylor swift",
-      "traffic": "100+",
+      "name": "lunes 7 de diciembre es feriado",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "pol fernández",
-      "traffic": "100+",
+      "name": "kick",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "que pasa si pierde boca hoy",
+      "name": "taylor swift",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "tello arbitro",
+      "name": "pol fernández",
       "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "almiron",
-      "traffic": "100+",
+      "name": "que pasa si pierde boca hoy",
+      "traffic": "200+",
       "rank": 10
     }
   ]
