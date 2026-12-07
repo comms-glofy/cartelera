@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-07T09:30:15Z",
+  "updated": "2026-12-07T10:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima plata",
-      "traffic": "100+",
+      "name": "administración nacional de la seguridad social",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "noticia",
+      "name": "clima plata",
       "traffic": "100+",
       "rank": 2
     },
     {
+      "name": "noticia",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
       "name": "rodrigo tapari terapia intensiva",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "tuqui 10",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "lunes 7 de diciembre es feriado",
       "traffic": "500+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "kick",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "taylor swift",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "pol fernández",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "que pasa si boca pierde hoy",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "tello arbitro",
-      "traffic": "100+",
       "rank": 10
     }
   ]
