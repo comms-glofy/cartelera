@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-07T15:30:18Z",
+  "updated": "2026-12-07T16:00:28Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "selección de fútbol sub-17 de españa - argentina sub-17",
-      "traffic": "5000+",
+      "name": "marcelo tinelli",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "terremoto",
-      "traffic": "200+",
+      "name": "kun agüero",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "selección de fútbol sub-17 de españa - argentina sub-17",
+      "traffic": "20000+",
+      "rank": 3
     },
     {
       "name": "ayrton senna",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
+    },
+    {
+      "name": "terremoto",
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "periodista",
-      "traffic": "200+",
-      "rank": 4
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "italia sub-17 - brasil sub-17",
       "traffic": "100+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "la bola negra",
       "traffic": "100+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "epec",
       "traffic": "500+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "flavio mendoza",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "accenture",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "leandro paredes",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
