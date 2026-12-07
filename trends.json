@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-07T11:30:21Z",
+  "updated": "2026-12-07T12:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "broma",
-      "traffic": "200+",
+      "name": "gaël monfils",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "mariano werner",
-      "traffic": "100+",
+      "name": "broma",
+      "traffic": "2000+",
       "rank": 2
     },
     {
-      "name": "uca",
+      "name": "loto",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "administración nacional de la seguridad social",
-      "traffic": "2000+",
+      "name": "mariano werner",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "hoy es feriado?",
-      "traffic": "1000+",
+      "name": "uca",
+      "traffic": "200+",
       "rank": 5
+    },
+    {
+      "name": "administración nacional de la seguridad social",
+      "traffic": "2000+",
+      "rank": 6
     },
     {
       "name": "charlene de mónaco",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "rodolfo arruabarrena",
-      "traffic": "2000+",
       "rank": 7
     },
     {
-      "name": "clima plata",
-      "traffic": "100+",
+      "name": "quini 6",
+      "traffic": "5000+",
       "rank": 8
     },
     {
-      "name": "noticia",
-      "traffic": "200+",
+      "name": "hoy es feriado",
+      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "rodrigo tapari terapia intensiva",
-      "traffic": "500+",
+      "name": "rodolfo arruabarrena",
+      "traffic": "5000+",
       "rank": 10
     }
   ]
