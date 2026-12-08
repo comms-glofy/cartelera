@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-08T15:16:16Z",
+  "updated": "2026-12-08T15:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "luna nueva",
-      "traffic": "100+",
+      "name": "leandro paredes",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "clima jujuy",
+      "name": "luna nueva",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "rosario central river plate",
-      "traffic": "500+",
+      "name": "clima jujuy",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "elon musk",
+      "name": "ahorro",
       "traffic": "200+",
       "rank": 4
     },
@@ -29,28 +29,28 @@
       "rank": 5
     },
     {
-      "name": "arnold schwarzenegger",
+      "name": "elon musk",
       "traffic": "200+",
       "rank": 6
     },
     {
+      "name": "arnold schwarzenegger",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
       "name": "clima salta",
       "traffic": "100+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "dique de la viña",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "ucrania",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "soledad alma misionera",
-      "traffic": "500+",
       "rank": 10
     }
   ]
