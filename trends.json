@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-08T10:00:22Z",
+  "updated": "2026-12-08T10:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "diario panorama",
+      "name": "weather",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "cindy crawford",
+      "name": "diario panorama",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "8 de diciembre que se celebra",
-      "traffic": "500+",
+      "name": "cindy crawford",
+      "traffic": "200+",
       "rank": 3
+    },
+    {
+      "name": "8 de diciembre que se celebra",
+      "traffic": "1000+",
+      "rank": 4
     },
     {
       "name": "messi",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "isack hadjar",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "cascadia",
       "traffic": "500+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "nazareno casero",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "gran mendoza",
       "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "envejecimiento humano",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "rocio robles",
+      "name": "envejecimiento humano",
       "traffic": "500+",
       "rank": 10
     }
