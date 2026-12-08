@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-08T01:00:21Z",
+  "updated": "2026-12-08T01:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "pelicans - warriors",
+      "name": "seahawks - cowboys",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "citigroup",
-      "traffic": "200+",
+      "name": "bulls - nets",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "hugo tocalli",
-      "traffic": "200+",
+      "name": "raptors - hornets",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "tiempo de mañana",
-      "traffic": "200000+",
+      "name": "río de la plata",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "hacker",
-      "traffic": "200+",
+      "name": "corrientes",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "pacers - heat",
-      "traffic": "500+",
+      "name": "club atlético tucumán",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "federico coria",
-      "traffic": "200+",
+      "name": "pelicans - warriors",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "la churreria de funes",
+      "name": "citigroup",
       "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "clima tucuman",
-      "traffic": "500+",
+      "name": "hugo tocalli",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "fenómeno",
-      "traffic": "2000+",
+      "name": "tiempo de mañana",
+      "traffic": "200000+",
       "rank": 10
     }
   ]
