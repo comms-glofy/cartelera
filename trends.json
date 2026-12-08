@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-08T19:00:20Z",
+  "updated": "2026-12-08T19:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "real madrid - madrid",
-      "traffic": "200+",
+      "name": "la nacion",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "hbo max",
-      "traffic": "200+",
+      "name": "benjamín vicuña",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "maria susini",
-      "traffic": "500+",
+      "name": "barcelona - manchester city",
+      "traffic": "5000+",
       "rank": 3
     },
     {
-      "name": "gta vi pc",
-      "traffic": "100+",
+      "name": "primera división",
+      "traffic": "5000+",
       "rank": 4
     },
     {
-      "name": "justicia",
+      "name": "aston villa - psg",
       "traffic": "1000+",
       "rank": 5
     },
     {
-      "name": "sabah",
+      "name": "al-ahli saudi - shabab al-ahli",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "ucl",
-      "traffic": "100+",
+      "name": "entradas river rosario central",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "villarreal",
-      "traffic": "500+",
+      "name": "hbo max",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "champions",
-      "traffic": "5000+",
+      "name": "real madrid - madrid",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "selección de rugby de argentina",
-      "traffic": "100+",
+      "name": "maria susini",
+      "traffic": "500+",
       "rank": 10
     }
   ]
