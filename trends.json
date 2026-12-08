@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-08T02:30:18Z",
+  "updated": "2026-12-08T03:00:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "nazareno casero",
+      "name": "isack hadjar",
       "traffic": "200+",
       "rank": 1
     },
     {
+      "name": "nazareno casero",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
       "name": "gran mendoza",
       "traffic": "500+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "rocio robles",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "envejecimiento humano",
       "traffic": "200+",
-      "rank": 4
-    },
-    {
-      "name": "sergio berni",
-      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "buque de guerra",
-      "traffic": "100+",
+      "name": "sergio berni",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "dibu martinez",
+      "name": "presley gerber",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "seahawks - cowboys",
-      "traffic": "500+",
+      "name": "buque de guerra",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "bulls - nets",
+      "name": "dibu martinez",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "raptors - hornets",
-      "traffic": "100+",
+      "name": "seahawks - cowboys",
+      "traffic": "500+",
       "rank": 10
     }
   ]
