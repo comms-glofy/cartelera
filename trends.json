@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-08T18:00:19Z",
+  "updated": "2026-12-08T18:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "ucl",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
+      "name": "villarreal",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
       "name": "champions",
       "traffic": "2000+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "selección de rugby de argentina",
       "traffic": "100+",
-      "rank": 2
-    },
-    {
-      "name": "viking - feyenoord",
-      "traffic": "200+",
-      "rank": 3
-    },
-    {
-      "name": "viking fk",
-      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "agua",
-      "traffic": "200+",
+      "name": "viking - feyenoord",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "frank miller",
-      "traffic": "2000+",
+      "name": "viking fk",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "barcelona - espanyol",
+      "name": "agua",
       "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "liga de campeones de la afc",
-      "traffic": "200+",
+      "name": "frank miller",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "champions hoy",
+      "name": "barcelona - espanyol",
       "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "cerro calafate",
+      "name": "liga de campeones de la afc",
       "traffic": "200+",
       "rank": 10
     }
