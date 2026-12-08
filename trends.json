@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-08T15:30:18Z",
+  "updated": "2026-12-08T16:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "harry potter",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
+      "name": "al gharafa - al-nassr",
+      "traffic": "1000+",
+      "rank": 2
+    },
+    {
+      "name": "lavado de dinero",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
       "name": "leandro paredes",
       "traffic": "500+",
-      "rank": 1
+      "rank": 4
     },
     {
       "name": "luna nueva",
       "traffic": "100+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "clima jujuy",
       "traffic": "100+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "ahorro",
       "traffic": "200+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "roberto cachanosky",
       "traffic": "200+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "elon musk",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "arnold schwarzenegger",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "clima salta",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "dique de la viña",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "ucrania",
+      "name": "arnold schwarzenegger",
       "traffic": "200+",
       "rank": 10
     }
