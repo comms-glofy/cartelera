@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-08T16:30:18Z",
+  "updated": "2026-12-08T17:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "cerro calafate",
-      "traffic": "200+",
+      "name": "frank miller",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "clima concordia",
-      "traffic": "100+",
+      "name": "barcelona - espanyol",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "barcelona vs manchester city",
+      "name": "liga de campeones de la afc",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "harry potter",
-      "traffic": "100+",
+      "name": "champions hoy",
+      "traffic": "200+",
       "rank": 4
+    },
+    {
+      "name": "cerro calafate",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "clima concordia",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "barcelona vs manchester city",
+      "traffic": "100+",
+      "rank": 7
+    },
+    {
+      "name": "harry potter",
+      "traffic": "200+",
+      "rank": 8
     },
     {
       "name": "al gharafa - al-nassr",
       "traffic": "2000+",
-      "rank": 5
-    },
-    {
-      "name": "lavado de dinero",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "duki",
-      "traffic": "1000+",
-      "rank": 7
-    },
-    {
-      "name": "leandro paredes",
-      "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "clima jujuy",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "ahorro",
-      "traffic": "200+",
+      "name": "lavado de dinero",
+      "traffic": "500+",
       "rank": 10
     }
   ]
