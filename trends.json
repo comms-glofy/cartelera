@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-08T14:30:22Z",
+  "updated": "2026-12-08T15:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "luna nueva",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
       "name": "rosario central river plate",
       "traffic": "500+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "elon musk",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "roberto cachanosky",
       "traffic": "100+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "arnold schwarzenegger",
-      "traffic": "100+",
-      "rank": 4
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "clima salta",
       "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "ruta 226",
-      "traffic": "1000+",
       "rank": 6
     },
     {
       "name": "dique de la viña",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 7
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "name": "aerolíneas argentinas",
-      "traffic": "200+",
+      "traffic": "500+",
       "rank": 10
     }
   ]
