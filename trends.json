@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-08T22:00:19Z",
+  "updated": "2026-12-08T22:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "williams racing",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
+      "name": "gta 6 pc",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "yael falcón pérez",
+      "traffic": "500+",
+      "rank": 3
+    },
+    {
+      "name": "cherki",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "boca vs talleres reserva",
+      "traffic": "1000+",
+      "rank": 5
+    },
+    {
+      "name": "erling haaland",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "boca socios",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
       "name": "paredes",
       "traffic": "2000+",
-      "rank": 1
+      "rank": 8
     },
     {
       "name": "ricardo fort",
       "traffic": "200+",
-      "rank": 2
+      "rank": 9
     },
     {
       "name": "bayer vs",
       "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "uca",
-      "traffic": "200+",
-      "rank": 4
-    },
-    {
-      "name": "pep guardiola",
-      "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "guardiola",
-      "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "championship",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "roma f. c. contra sporting lisboa",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "posiciones de champions league",
-      "traffic": "2000+",
-      "rank": 9
-    },
-    {
-      "name": "raphinha",
-      "traffic": "200+",
       "rank": 10
     }
   ]
