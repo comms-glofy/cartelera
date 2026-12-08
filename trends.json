@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-08T00:00:18Z",
+  "updated": "2026-12-08T00:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "pacers - heat",
+      "name": "citigroup",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "federico coria",
+      "name": "hugo tocalli",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "clima tucuman",
-      "traffic": "500+",
+      "name": "tiempo de mañana",
+      "traffic": "200000+",
       "rank": 3
+    },
+    {
+      "name": "hacker",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "pacers - heat",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "federico coria",
+      "traffic": "200+",
+      "rank": 6
     },
     {
       "name": "la churreria de funes",
       "traffic": "500+",
-      "rank": 4
+      "rank": 7
+    },
+    {
+      "name": "clima tucuman",
+      "traffic": "500+",
+      "rank": 8
     },
     {
       "name": "fenómeno",
-      "traffic": "1000+",
-      "rank": 5
+      "traffic": "2000+",
+      "rank": 9
     },
     {
       "name": "2027",
       "traffic": "2000+",
-      "rank": 6
-    },
-    {
-      "name": "leonardo gil",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "club atlético atlanta",
-      "traffic": "20000+",
-      "rank": 8
-    },
-    {
-      "name": "milton casco",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "vagón",
-      "traffic": "200+",
       "rank": 10
     }
   ]
