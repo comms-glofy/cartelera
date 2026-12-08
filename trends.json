@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-08T11:30:18Z",
+  "updated": "2026-12-08T12:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "pensión",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
+      "name": "accidente",
+      "traffic": "500+",
+      "rank": 2
+    },
+    {
       "name": "neyen rivarola",
       "traffic": "500+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "luciano castro",
       "traffic": "100+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "clima",
       "traffic": "200000+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "weather",
       "traffic": "500+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "clima tandil",
       "traffic": "200+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "diario panorama",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "cindy crawford",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "messi",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "isack hadjar",
-      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "cascadia",
-      "traffic": "1000+",
+      "name": "dia de la virgen",
+      "traffic": "5000+",
       "rank": 10
     }
   ]
