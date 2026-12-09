@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-09T20:00:29Z",
+  "updated": "2026-12-09T20:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "psv",
+      "name": "stuttgart - losc",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "palermo - cremonese",
-      "traffic": "100+",
+      "name": "psv",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "maria susini",
-      "traffic": "200+",
+      "name": "palermo - cremonese",
+      "traffic": "100+",
       "rank": 3
     },
     {
       "name": "amalia granata",
-      "traffic": "200+",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "liverpool - porto",
-      "traffic": "1000+",
+      "name": "maria susini",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "dortmund - inter",
-      "traffic": "1000+",
+      "name": "liverpool - porto",
+      "traffic": "2000+",
       "rank": 6
     },
     {
-      "name": "arsenal - real madrid",
-      "traffic": "10000+",
+      "name": "dortmund - inter",
+      "traffic": "2000+",
       "rank": 7
     },
     {
-      "name": "psv - atlético madrid",
-      "traffic": "5000+",
+      "name": "arsenal - real madrid",
+      "traffic": "50000+",
       "rank": 8
     },
     {
-      "name": "champions hoy",
-      "traffic": "500+",
+      "name": "psv - atlético madrid",
+      "traffic": "10000+",
       "rank": 9
     },
     {
-      "name": "injustice 3",
-      "traffic": "200+",
+      "name": "champions hoy",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
