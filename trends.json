@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-09T15:00:25Z",
+  "updated": "2026-12-09T15:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "copa intercontinental de la fifa",
-      "traffic": "100+",
+      "name": "dani alves",
+      "traffic": "5000+",
       "rank": 1
     },
     {
-      "name": "ministro de defensa de chile",
-      "traffic": "200+",
+      "name": "sonic 4",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "quiniela de mendoza",
+      "name": "copa intercontinental de la fifa",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "quiniela",
-      "traffic": "1000+",
+      "name": "ministro de defensa de chile",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "quiniela de hoy",
-      "traffic": "1000+",
+      "name": "quiniela de mendoza",
+      "traffic": "100+",
       "rank": 5
+    },
+    {
+      "name": "quiniela",
+      "traffic": "2000+",
+      "rank": 6
     },
     {
       "name": "jujuy al momento",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "somos jujuy",
       "traffic": "100+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "susana giménez",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "gm",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "entradas luis miguel 2027",
+      "name": "gm",
       "traffic": "200+",
       "rank": 10
     }
