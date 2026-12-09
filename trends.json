@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-08T23:30:16Z",
+  "updated": "2026-12-09T00:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima posadas",
+      "name": "weather tomorrow",
       "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "posiciones de aek atenas contra galatasaray",
+      "name": "hawks - celtics",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "calcio como 1907",
+      "name": "mercado de fichajes",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "universitario - alianza lima",
-      "traffic": "1000+",
+      "name": "rafael correa",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "nelson castro",
-      "traffic": "200+",
+      "name": "clima posadas",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "williams racing",
-      "traffic": "1000+",
+      "name": "posiciones de aek atenas contra galatasaray",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "posiciones de roma f. c. contra sporting lisboa",
-      "traffic": "2000+",
+      "name": "calcio como 1907",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "united manchester",
-      "traffic": "100+",
+      "name": "universitario - alianza lima",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "cherki",
-      "traffic": "100+",
+      "name": "nelson castro",
+      "traffic": "5000+",
       "rank": 9
     },
     {
-      "name": "boca vs talleres reserva",
-      "traffic": "5000+",
+      "name": "williams racing",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
