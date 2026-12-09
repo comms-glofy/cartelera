@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-09T21:00:20Z",
+  "updated": "2026-12-09T21:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "kylian mbappé",
+      "name": "rayo vallecano - athletic",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "yan diomandé",
-      "traffic": "200+",
+      "name": "lask - fenerbahçe",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "stuttgart vs",
+      "name": "borussia dortmund",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "arsenal contra real madrid",
-      "traffic": "20000+",
+      "name": "inter milan",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "stuttgart - losc",
+      "name": "yan diomandé",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "psv",
-      "traffic": "500+",
+      "name": "real",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "palermo - cremonese",
+      "name": "stuttgart vs",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "calcio como 1907",
-      "traffic": "100+",
+      "name": "stuttgart - losc",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "amalia granata",
+      "name": "uefa champions",
       "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "maria susini",
-      "traffic": "200+",
+      "name": "psv",
+      "traffic": "500+",
       "rank": 10
     }
   ]
