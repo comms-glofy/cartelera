@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-09T11:30:19Z",
+  "updated": "2026-12-09T12:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "abc",
-      "traffic": "500+",
+      "name": "cenat",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "pronostico rosario",
-      "traffic": "1000+",
+      "name": "cole palmer",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "clima santa fe",
-      "traffic": "200+",
+      "name": "what",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "clima",
-      "traffic": "200000+",
+      "name": "abc",
+      "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "weather",
-      "traffic": "1000+",
+      "name": "septiembre jardinar",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "clima bahia blanca",
+      "name": "pronostico rosario",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "clima cordoba",
+      "name": "clima santa fe",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "pronostico cordoba",
-      "traffic": "100+",
+      "name": "clima rosario",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "9 de diciembre",
-      "traffic": "500+",
+      "name": "clima",
+      "traffic": "200000+",
       "rank": 9
     },
     {
-      "name": "meteorología",
-      "traffic": "2000+",
+      "name": "weather",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
