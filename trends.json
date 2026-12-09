@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-09T01:00:18Z",
+  "updated": "2026-12-09T01:22:48Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "américa - bucaramanga",
+      "name": "millonarios - deportivo cali",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "emiliano martínez",
-      "traffic": "100+",
+      "name": "américa - bucaramanga",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "jamie lee curtis",
+      "name": "emiliano martínez",
       "traffic": "200+",
       "rank": 3
     },
     {
+      "name": "jamie lee curtis",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
       "name": "fósil",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "premio",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "clima para amanhã",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "vitico",
-      "traffic": "2000+",
       "rank": 7
     },
     {
-      "name": "entrenador",
-      "traffic": "200+",
+      "name": "vitico",
+      "traffic": "5000+",
       "rank": 8
     },
     {
-      "name": "hawks - celtics",
-      "traffic": "1000+",
+      "name": "entrenador",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "weather tomorrow",
+      "name": "hawks - celtics",
       "traffic": "1000+",
       "rank": 10
     }
