@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-09T16:00:28Z",
+  "updated": "2026-12-09T16:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "viudez",
-      "traffic": "200+",
+      "name": "anses fecha de cobro",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "river id",
+      "name": "palmeiras - toluca",
       "traffic": "2000+",
       "rank": 2
     },
     {
-      "name": "dani alves",
-      "traffic": "100+",
+      "name": "viudez",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "sonic 4",
-      "traffic": "100+",
+      "name": "river id",
+      "traffic": "2000+",
       "rank": 4
     },
     {
-      "name": "copa intercontinental de la fifa",
+      "name": "dani alves",
       "traffic": "200+",
       "rank": 5
     },
     {
+      "name": "sonic 4",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "copa intercontinental de la fifa",
+      "traffic": "500+",
+      "rank": 7
+    },
+    {
       "name": "ministro de defensa de chile",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "quiniela de mendoza",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "quiniela",
-      "traffic": "2000+",
-      "rank": 8
-    },
-    {
-      "name": "jujuy al momento",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "somos jujuy",
-      "traffic": "100+",
+      "name": "quiniela de hoy",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
