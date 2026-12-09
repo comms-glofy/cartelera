@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-09T03:00:18Z",
+  "updated": "2026-12-09T03:30:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "liga dimayor",
-      "traffic": "100+",
+      "name": "mi anses",
+      "traffic": "10000+",
       "rank": 1
     },
     {
-      "name": "karina mazzocco",
+      "name": "9/12",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "emilia mernes",
+      "name": "karina mazzocco",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "grizzlies - spurs",
-      "traffic": "500+",
+      "name": "liga dimayor",
+      "traffic": "100+",
       "rank": 4
+    },
+    {
+      "name": "grizzlies - spurs",
+      "traffic": "1000+",
+      "rank": 5
     },
     {
       "name": "otro dia perdido",
       "traffic": "100+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "fiesta",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "millonarios - deportivo cali",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "américa - bucaramanga",
       "traffic": "1000+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "jamie lee curtis",
       "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "emiliano martínez",
-      "traffic": "200+",
       "rank": 10
     }
   ]
