@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-09T17:30:17Z",
+  "updated": "2026-12-09T18:00:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "real betis - como",
-      "traffic": "2000+",
+      "name": "arsenal vs real madrid",
+      "traffic": "5000+",
       "rank": 1
+    },
+    {
+      "name": "real betis - como",
+      "traffic": "5000+",
+      "rank": 2
     },
     {
       "name": "messi harry potter",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "lockheed martin f-35 lightning ii",
       "traffic": "100+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "mariah carey",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "palmeiras - toluca",
-      "traffic": "10000+",
-      "rank": 5
+      "traffic": "20000+",
+      "rank": 6
     },
     {
       "name": "viudez",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "river id",
       "traffic": "2000+",
-      "rank": 7
-    },
-    {
-      "name": "sonic 4",
-      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "quiniela de tucuman",
-      "traffic": "1000+",
+      "name": "dani alves",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "dani alves",
+      "name": "sonic 4",
       "traffic": "200+",
       "rank": 10
     }
