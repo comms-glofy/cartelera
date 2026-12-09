@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T07:00:20Z",
+  "updated": "2026-12-09T07:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -24,33 +24,33 @@
       "rank": 4
     },
     {
+      "name": "liga dimayor",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
       "name": "emilia mernes",
       "traffic": "500+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "grizzlies - spurs",
       "traffic": "2000+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "despido laboral",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "otro dia perdido",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "fiesta",
       "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "millonarios - deportivo cali",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
