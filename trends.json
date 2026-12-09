@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-09T10:30:19Z",
+  "updated": "2026-12-09T11:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima rosario",
+      "name": "pronostico rosario",
       "traffic": "1000+",
       "rank": 1
     },
     {
       "name": "clima santa fe",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "pronostico caba",
-      "traffic": "100+",
-      "rank": 3
-    },
-    {
       "name": "clima",
-      "traffic": "100000+",
-      "rank": 4
+      "traffic": "200000+",
+      "rank": 3
     },
     {
       "name": "weather",
       "traffic": "500+",
-      "rank": 5
+      "rank": 4
     },
     {
       "name": "clima bahia blanca",
       "traffic": "200+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "clima cordoba",
       "traffic": "200+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "pronostico cordoba",
+      "traffic": "100+",
+      "rank": 7
+    },
+    {
+      "name": "radio",
       "traffic": "100+",
       "rank": 8
     },
