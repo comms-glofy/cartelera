@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-09T09:00:21Z",
+  "updated": "2026-12-09T09:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "clima bahia blanca",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
+      "name": "pronostico cordoba",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
       "name": "clima cordoba",
       "traffic": "200+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "9 de diciembre",
       "traffic": "200+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "meteorología",
       "traffic": "500000+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "mi anses",
-      "traffic": "10000+",
-      "rank": 4
+      "traffic": "20000+",
+      "rank": 6
     },
     {
       "name": "9/12",
       "traffic": "500+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "karina mazzocco",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "emilia mernes",
       "traffic": "500+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "grizzlies - spurs",
       "traffic": "2000+",
-      "rank": 8
-    },
-    {
-      "name": "despido laboral",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "otro dia perdido",
-      "traffic": "100+",
       "rank": 10
     }
   ]
