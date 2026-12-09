@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-09T12:00:20Z",
+  "updated": "2026-12-09T12:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "cenat",
-      "traffic": "100+",
+      "name": "paraguay",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "cole palmer",
+      "name": "cenat",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "what",
+      "name": "cole palmer",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "abc",
-      "traffic": "1000+",
+      "name": "what",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "septiembre jardinar",
-      "traffic": "100+",
+      "name": "abc",
+      "traffic": "2000+",
       "rank": 5
     },
     {
-      "name": "pronostico rosario",
+      "name": "septiembre jardinar",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "clima santa fe",
+      "name": "pronostico rosario",
       "traffic": "200+",
       "rank": 7
     },
@@ -44,13 +44,13 @@
       "rank": 8
     },
     {
-      "name": "clima",
-      "traffic": "200000+",
+      "name": "clima santa fe",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "weather",
-      "traffic": "1000+",
+      "name": "clima",
+      "traffic": "200000+",
       "rank": 10
     }
   ]
