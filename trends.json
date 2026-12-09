@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-09T00:00:18Z",
+  "updated": "2026-12-09T00:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "weather tomorrow",
-      "traffic": "500+",
+      "name": "premio",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "hawks - celtics",
+      "name": "clima para amanhã",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "mercado de fichajes",
-      "traffic": "100+",
+      "name": "entrenador",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "rafael correa",
-      "traffic": "100+",
+      "name": "hawks - celtics",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "clima posadas",
-      "traffic": "500+",
+      "name": "weather tomorrow",
+      "traffic": "1000+",
       "rank": 5
     },
     {
-      "name": "posiciones de aek atenas contra galatasaray",
-      "traffic": "200+",
+      "name": "universitario",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "calcio como 1907",
+      "name": "mercado de fichajes",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "universitario - alianza lima",
-      "traffic": "2000+",
+      "name": "rafael correa",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "nelson castro",
-      "traffic": "5000+",
+      "name": "pronostico posadas",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "williams racing",
-      "traffic": "2000+",
+      "name": "posiciones de aek atenas contra galatasaray",
+      "traffic": "200+",
       "rank": 10
     }
   ]
