@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-09T23:00:21Z",
+  "updated": "2026-12-09T23:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "julieta prandi",
+      "name": "fuerza aérea paraguaya",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "reconquista hoy",
-      "traffic": "100+",
+      "name": "julieta prandi",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "enzo pérez",
+      "name": "reconquista hoy",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "milei",
+      "name": "enzo pérez",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "pepê",
+      "name": "milei",
       "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "posiciones de champions league",
-      "traffic": "200+",
+      "name": "pepê",
+      "traffic": "500+",
       "rank": 6
     },
     {
       "name": "hotel",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 7
+    },
+    {
+      "name": "posiciones de champions league",
+      "traffic": "200+",
+      "rank": 8
     },
     {
       "name": "fenerbahçe",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "gta 6 pc",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "rayo vallecano - athletic",
-      "traffic": "500+",
       "rank": 10
     }
   ]
