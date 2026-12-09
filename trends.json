@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-09T09:30:19Z",
+  "updated": "2026-12-09T10:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima bahia blanca",
-      "traffic": "100+",
+      "name": "clima rosario",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "pronostico cordoba",
+      "name": "pronostico caba",
       "traffic": "100+",
       "rank": 2
     },
     {
+      "name": "clima santa fe",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "clima",
+      "traffic": "100000+",
+      "rank": 4
+    },
+    {
+      "name": "weather",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "clima bahia blanca",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
       "name": "clima cordoba",
       "traffic": "200+",
-      "rank": 3
+      "rank": 7
+    },
+    {
+      "name": "pronostico cordoba",
+      "traffic": "100+",
+      "rank": 8
+    },
+    {
+      "name": "radio",
+      "traffic": "100+",
+      "rank": 9
     },
     {
       "name": "9 de diciembre",
       "traffic": "200+",
-      "rank": 4
-    },
-    {
-      "name": "meteorología",
-      "traffic": "500000+",
-      "rank": 5
-    },
-    {
-      "name": "mi anses",
-      "traffic": "20000+",
-      "rank": 6
-    },
-    {
-      "name": "9/12",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "karina mazzocco",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "emilia mernes",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "grizzlies - spurs",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
