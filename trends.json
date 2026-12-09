@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-09T17:00:21Z",
+  "updated": "2026-12-09T17:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "lockheed martin f-35 lightning ii",
-      "traffic": "100+",
+      "name": "real betis - como",
+      "traffic": "2000+",
       "rank": 1
     },
     {
-      "name": "mariah carey",
+      "name": "messi harry potter",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "palmeiras - toluca",
-      "traffic": "5000+",
+      "name": "lockheed martin f-35 lightning ii",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "viudez",
-      "traffic": "500+",
+      "name": "mariah carey",
+      "traffic": "100+",
       "rank": 4
+    },
+    {
+      "name": "palmeiras - toluca",
+      "traffic": "10000+",
+      "rank": 5
+    },
+    {
+      "name": "viudez",
+      "traffic": "1000+",
+      "rank": 6
     },
     {
       "name": "river id",
       "traffic": "2000+",
-      "rank": 5
-    },
-    {
-      "name": "dani alves",
-      "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "sonic 4",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "quiniela de tucuman",
       "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "copa intercontinental de la fifa",
-      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "ministro de defensa de chile",
-      "traffic": "1000+",
+      "name": "dani alves",
+      "traffic": "200+",
       "rank": 10
     }
   ]
