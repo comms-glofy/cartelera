@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-09T16:30:21Z",
+  "updated": "2026-12-09T17:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "anses fecha de cobro",
-      "traffic": "1000+",
+      "name": "lockheed martin f-35 lightning ii",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "palmeiras - toluca",
-      "traffic": "2000+",
+      "name": "mariah carey",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "viudez",
-      "traffic": "200+",
+      "name": "palmeiras - toluca",
+      "traffic": "5000+",
       "rank": 3
+    },
+    {
+      "name": "viudez",
+      "traffic": "500+",
+      "rank": 4
     },
     {
       "name": "river id",
       "traffic": "2000+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "dani alves",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "sonic 4",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "copa intercontinental de la fifa",
-      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "ministro de defensa de chile",
+      "name": "quiniela de tucuman",
       "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "quiniela de mendoza",
-      "traffic": "100+",
+      "name": "copa intercontinental de la fifa",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "quiniela de hoy",
-      "traffic": "2000+",
+      "name": "ministro de defensa de chile",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
