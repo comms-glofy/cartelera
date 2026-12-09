@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-09T14:30:16Z",
+  "updated": "2026-12-09T15:00:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "copa intercontinental de la fifa",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
       "name": "ministro de defensa de chile",
       "traffic": "200+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "quiniela de mendoza",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "quiniela",
-      "traffic": "2000+",
-      "rank": 3
+      "traffic": "1000+",
+      "rank": 4
+    },
+    {
+      "name": "quiniela de hoy",
+      "traffic": "1000+",
+      "rank": 5
     },
     {
       "name": "jujuy al momento",
       "traffic": "100+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "somos jujuy",
       "traffic": "100+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "susana giménez",
       "traffic": "100+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "gm",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "entradas luis miguel 2027",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "cristian jaime",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "club atlético banfield",
+      "name": "entradas luis miguel 2027",
       "traffic": "200+",
       "rank": 10
     }
