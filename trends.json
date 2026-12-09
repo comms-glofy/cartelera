@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-09T00:30:19Z",
+  "updated": "2026-12-09T01:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "premio",
-      "traffic": "100+",
+      "name": "américa - bucaramanga",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "clima para amanhã",
-      "traffic": "200+",
+      "name": "emiliano martínez",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "entrenador",
+      "name": "jamie lee curtis",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "hawks - celtics",
-      "traffic": "500+",
+      "name": "fósil",
+      "traffic": "100+",
       "rank": 4
+    },
+    {
+      "name": "premio",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "clima para amanhã",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "vitico",
+      "traffic": "2000+",
+      "rank": 7
+    },
+    {
+      "name": "entrenador",
+      "traffic": "200+",
+      "rank": 8
+    },
+    {
+      "name": "hawks - celtics",
+      "traffic": "1000+",
+      "rank": 9
     },
     {
       "name": "weather tomorrow",
       "traffic": "1000+",
-      "rank": 5
-    },
-    {
-      "name": "universitario",
-      "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "mercado de fichajes",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "rafael correa",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "pronostico posadas",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "posiciones de aek atenas contra galatasaray",
-      "traffic": "200+",
       "rank": 10
     }
   ]
