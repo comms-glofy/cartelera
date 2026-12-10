@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-10T13:00:21Z",
+  "updated": "2026-12-10T13:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "veterano",
+      "name": "salario minimo vital y movil diciembre 2026",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "copa mundial de fútbol sub-17",
+      "name": "gaël monfils",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "sorteo quini seis",
+      "name": "anisacate",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "diario el dia",
+      "name": "plus ultra líneas aéreas",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "clima salta",
-      "traffic": "100+",
+      "name": "veterano",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "gobierno",
-      "traffic": "500+",
+      "name": "10 de diciembre",
+      "traffic": "5000+",
       "rank": 6
     },
     {
-      "name": "clima tucuman",
-      "traffic": "200+",
+      "name": "copa mundial de fútbol sub-17",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "pronóstico del tiempo",
+      "name": "sorteo quini seis",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "clima santiago del estero",
+      "name": "diario el dia",
       "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "clima caba",
-      "traffic": "1000+",
+      "name": "clima salta",
+      "traffic": "100+",
       "rank": 10
     }
   ]
