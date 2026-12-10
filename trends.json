@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-10T06:00:20Z",
+  "updated": "2026-12-10T06:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
       "name": "clima caba",
-      "traffic": "200+",
-      "rank": 1
-    },
-    {
-      "name": "smn",
       "traffic": "500+",
-      "rank": 2
+      "rank": 1
     },
     {
       "name": "viento",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 2
     },
     {
       "name": "windy",
       "traffic": "200+",
-      "rank": 4
+      "rank": 3
     },
     {
       "name": "quien se fue de masterchef",
       "traffic": "500+",
-      "rank": 5
+      "rank": 4
     },
     {
       "name": "gonzalo plata",
       "traffic": "200+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "beto cesar",
       "traffic": "200+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "lucas blondel",
       "traffic": "100+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "otro dia perdido",
       "traffic": "100+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "mike amigorena",
+      "traffic": "200+",
+      "rank": 9
+    },
+    {
+      "name": "maru botana",
       "traffic": "200+",
       "rank": 10
     }
