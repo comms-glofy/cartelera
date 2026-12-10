@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10T12:30:18Z",
+  "updated": "2026-12-10T13:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "neuralese",
-      "traffic": "2000+",
+      "name": "veterano",
+      "traffic": "100+",
       "rank": 1
     },
     {
@@ -14,43 +14,43 @@
       "rank": 2
     },
     {
-      "name": "10 de diciembre",
-      "traffic": "5000+",
-      "rank": 3
-    },
-    {
-      "name": "veterano",
-      "traffic": "100+",
-      "rank": 4
-    },
-    {
       "name": "sorteo quini seis",
       "traffic": "100+",
-      "rank": 5
+      "rank": 3
     },
     {
       "name": "diario el dia",
       "traffic": "100+",
-      "rank": 6
+      "rank": 4
     },
     {
       "name": "clima salta",
       "traffic": "100+",
-      "rank": 7
+      "rank": 5
     },
     {
       "name": "gobierno",
       "traffic": "500+",
-      "rank": 8
+      "rank": 6
     },
     {
       "name": "clima tucuman",
       "traffic": "200+",
-      "rank": 9
+      "rank": 7
     },
     {
       "name": "pronóstico del tiempo",
       "traffic": "200+",
+      "rank": 8
+    },
+    {
+      "name": "clima santiago del estero",
+      "traffic": "100+",
+      "rank": 9
+    },
+    {
+      "name": "clima caba",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
