@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-10T03:00:18Z",
+  "updated": "2026-12-10T03:30:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "lucas blondel",
+      "name": "gonzalo plata",
       "traffic": "100+",
       "rank": 1
     },
     {
+      "name": "posiciones de independiente santa fe contra deportivo independiente medellín",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "beto cesar",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "lucas blondel",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
       "name": "quien se va de masterchef hoy",
       "traffic": "100+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "otro dia perdido",
       "traffic": "100+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "maru botana",
       "traffic": "200+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "agustín canapino",
       "traffic": "200+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "two strangers",
       "traffic": "200+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "florencia kirchner",
       "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "las leonas",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "idioma",
-      "traffic": "2000+",
-      "rank": 9
-    },
-    {
-      "name": "la cámpora",
-      "traffic": "200+",
       "rank": 10
     }
   ]
