@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-10T19:00:27Z",
+  "updated": "2026-12-10T19:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "frío",
+      "name": "influencer",
       "traffic": "200+",
       "rank": 1
     },
     {
+      "name": "crystal palace",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "az alkmaar",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "sorteo extraordinario de navidad",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "frío",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
       "name": "gemma triay",
       "traffic": "100+",
-      "rank": 2
+      "rank": 6
     },
     {
       "name": "romina uhrig",
       "traffic": "200+",
-      "rank": 3
+      "rank": 7
     },
     {
       "name": "duki entradas",
-      "traffic": "100+",
-      "rank": 4
+      "traffic": "200+",
+      "rank": 8
     },
     {
       "name": "gaston gaudio",
       "traffic": "100+",
-      "rank": 5
+      "rank": 9
     },
     {
       "name": "plaza mitre",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "europa league",
-      "traffic": "1000+",
-      "rank": 7
-    },
-    {
-      "name": "conference league",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "goty",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "jagiellonia białystok - crystal palace",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
