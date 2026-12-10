@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-10T11:00:22Z",
+  "updated": "2026-12-10T11:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima salta",
+      "name": "diario el dia",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "gobierno",
-      "traffic": "200+",
+      "name": "clima salta",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "gobierno",
+      "traffic": "500+",
+      "rank": 3
     },
     {
       "name": "radio mitre en vivo",
       "traffic": "5000+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "clima tucuman",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "pronóstico del tiempo",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "clima santiago del estero",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "clima caba",
-      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "viento",
-      "traffic": "1000+",
+      "name": "clima buenos aires",
+      "traffic": "200+",
       "rank": 8
+    },
+    {
+      "name": "clima caba",
+      "traffic": "500+",
+      "rank": 9
     },
     {
       "name": "windy",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "quien se fue de masterchef",
-      "traffic": "500+",
       "rank": 10
     }
   ]
