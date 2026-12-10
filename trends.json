@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-10T01:00:20Z",
+  "updated": "2026-12-10T01:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "máximo kirchner",
-      "traffic": "100+",
+      "name": "jonas gutierrez",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "ricardo bochini",
-      "traffic": "200+",
+      "name": "la cámpora",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "peru vs",
-      "traffic": "200+",
+      "name": "jubilación",
+      "traffic": "50000+",
       "rank": 3
     },
     {
-      "name": "milei banco central",
+      "name": "quiniela nocturna",
       "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "santa fe - medellín",
-      "traffic": "500+",
+      "name": "máximo kirchner",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "ciclón extratropical",
-      "traffic": "200+",
+      "name": "ricardo bochini",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "jugador",
-      "traffic": "100+",
+      "name": "peru vs",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "atlético nacional - once caldas",
-      "traffic": "500+",
+      "name": "milei banco central",
+      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "exportación",
-      "traffic": "100+",
+      "name": "santa fe - medellín",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "cristian medina",
-      "traffic": "1000+",
+      "name": "jugador",
+      "traffic": "200+",
       "rank": 10
     }
   ]
