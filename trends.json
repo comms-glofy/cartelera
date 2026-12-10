@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-10T22:00:20Z",
+  "updated": "2026-12-10T22:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "u. de chile - coquimbo unido",
-      "traffic": "100+",
+      "name": "posiciones de brighton & hove albion football club contra as mónaco",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "rubén darío insúa",
-      "traffic": "100+",
+      "name": "posiciones de benfica contra ofi creta",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "jagiellonia białystok contra crystal palace",
+      "name": "cerro calafate",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "luisa miguens",
-      "traffic": "1000+",
+      "name": "u. de chile - coquimbo unido",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "colo-colo - o'higgins",
+      "name": "rubén darío insúa",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "benfica vs",
-      "traffic": "100+",
+      "name": "jagiellonia białystok contra crystal palace",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "uefa europa league",
-      "traffic": "100+",
+      "name": "luisa miguens",
+      "traffic": "1000+",
       "rank": 7
+    },
+    {
+      "name": "colo-colo - o'higgins",
+      "traffic": "500+",
+      "rank": 8
+    },
+    {
+      "name": "milan vs",
+      "traffic": "100+",
+      "rank": 9
     },
     {
       "name": "benfica contra ofi creta",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "leverkusen",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "real sociedad",
-      "traffic": "500+",
       "rank": 10
     }
   ]
