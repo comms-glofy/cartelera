@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-10T08:30:20Z",
+  "updated": "2026-12-10T09:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima caba",
+      "name": "pronóstico del tiempo",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "viento",
-      "traffic": "2000+",
+      "name": "clima buenos aires",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "windy",
+      "name": "clima caba",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "quien se fue de masterchef",
-      "traffic": "500+",
+      "name": "viento",
+      "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "gonzalo plata",
+      "name": "windy",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "beto cesar",
-      "traffic": "200+",
+      "name": "quien se fue de masterchef",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "lucas blondel",
-      "traffic": "100+",
+      "name": "gonzalo plata",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "quien se va de masterchef hoy",
+      "name": "beto cesar",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "otro dia perdido",
+      "name": "lucas blondel",
       "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "mike amigorena",
-      "traffic": "200+",
+      "name": "otro dia perdido",
+      "traffic": "100+",
       "rank": 10
     }
   ]
