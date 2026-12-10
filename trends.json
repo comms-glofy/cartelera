@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-10T02:30:18Z",
+  "updated": "2026-12-10T03:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "maru botana",
-      "traffic": "200+",
+      "name": "lucas blondel",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "agustín canapino",
-      "traffic": "200+",
+      "name": "quien se va de masterchef hoy",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "two strangers",
+      "name": "otro dia perdido",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "florencia kirchner",
+      "name": "maru botana",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "las leonas",
-      "traffic": "100+",
+      "name": "agustín canapino",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "la cámpora",
+      "name": "two strangers",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "jonas gutierrez",
-      "traffic": "200+",
+      "name": "florencia kirchner",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "jubilación",
-      "traffic": "5000+",
+      "name": "las leonas",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "quiniela nocturna",
-      "traffic": "500+",
+      "name": "idioma",
+      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "ricardo bochini",
-      "traffic": "1000+",
+      "name": "la cámpora",
+      "traffic": "200+",
       "rank": 10
     }
   ]
