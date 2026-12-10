@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-10T12:00:20Z",
+  "updated": "2026-12-10T12:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "diario el dia",
-      "traffic": "100+",
+      "name": "neuralese",
+      "traffic": "2000+",
       "rank": 1
     },
     {
-      "name": "clima salta",
+      "name": "copa mundial de fútbol sub-17",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "gobierno",
-      "traffic": "500+",
+      "name": "10 de diciembre",
+      "traffic": "5000+",
       "rank": 3
     },
     {
-      "name": "radio mitre en vivo",
-      "traffic": "5000+",
+      "name": "veterano",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "clima tucuman",
-      "traffic": "200+",
+      "name": "sorteo quini seis",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "pronóstico del tiempo",
-      "traffic": "200+",
+      "name": "diario el dia",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "clima santiago del estero",
+      "name": "clima salta",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "clima buenos aires",
-      "traffic": "200+",
+      "name": "gobierno",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "clima caba",
-      "traffic": "500+",
+      "name": "clima tucuman",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "viento",
-      "traffic": "1000+",
+      "name": "pronóstico del tiempo",
+      "traffic": "200+",
       "rank": 10
     }
   ]
