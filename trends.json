@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-10T09:30:27Z",
+  "updated": "2026-12-10T10:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "pronóstico del tiempo",
-      "traffic": "200+",
+      "name": "gobierno",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "clima caba",
-      "traffic": "500+",
+      "name": "clima tucuman",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "viento",
+      "name": "pronóstico del tiempo",
       "traffic": "1000+",
       "rank": 3
     },
     {
+      "name": "clima caba",
+      "traffic": "500+",
+      "rank": 4
+    },
+    {
       "name": "windy",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "quien se fue de masterchef",
       "traffic": "500+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "gonzalo plata",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "posiciones de independiente santa fe contra deportivo independiente medellín",
       "traffic": "2000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "beto cesar",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "lucas blondel",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "quien se va de masterchef hoy",
+      "name": "lucas blondel",
       "traffic": "200+",
       "rank": 10
     }
