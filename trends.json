@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-10T04:30:18Z",
+  "updated": "2026-12-10T05:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "smn",
+      "traffic": "500+",
+      "rank": 1
+    },
+    {
+      "name": "clima caba",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "servicio meteorológico nacional",
+      "traffic": "1000+",
+      "rank": 3
+    },
+    {
       "name": "windy",
       "traffic": "100+",
-      "rank": 1
+      "rank": 4
     },
     {
       "name": "quien se fue de masterchef",
       "traffic": "500+",
-      "rank": 2
-    },
-    {
-      "name": "sebastian presta",
-      "traffic": "200+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "gonzalo plata",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "posiciones de independiente santa fe contra deportivo independiente medellín",
       "traffic": "2000+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "beto cesar",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "lucas blondel",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "mike amigorena",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "maru botana",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "agustín canapino",
-      "traffic": "200+",
+      "name": "otro dia perdido",
+      "traffic": "100+",
       "rank": 10
     }
   ]
