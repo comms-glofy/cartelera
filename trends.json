@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-10T23:00:18Z",
+  "updated": "2026-12-10T23:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "posiciones de bayer leverkusen contra beşiktaş",
+      "name": "don mclean",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "federico beligoy",
-      "traffic": "100+",
+      "name": "uca",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "posiciones de brighton & hove albion football club contra as mónaco",
-      "traffic": "500+",
+      "name": "faustino oro",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "posiciones de benfica contra ofi creta",
-      "traffic": "500+",
+      "name": "quiniela de tucuman",
+      "traffic": "1000+",
       "rank": 4
+    },
+    {
+      "name": "cotizacion dolar blue hoy",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "real sociedad contra torreense",
+      "traffic": "1000+",
+      "rank": 6
+    },
+    {
+      "name": "federico beligoy",
+      "traffic": "100+",
+      "rank": 7
+    },
+    {
+      "name": "posiciones de brighton & hove albion football club contra as mónaco",
+      "traffic": "1000+",
+      "rank": 8
+    },
+    {
+      "name": "posiciones de benfica contra ofi creta",
+      "traffic": "1000+",
+      "rank": 9
     },
     {
       "name": "cerro calafate",
       "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "u. de chile - coquimbo unido",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "rubén darío insúa",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "jagiellonia białystok contra crystal palace",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "luisa miguens",
-      "traffic": "2000+",
-      "rank": 9
-    },
-    {
-      "name": "colo-colo - o'higgins",
-      "traffic": "500+",
       "rank": 10
     }
   ]
