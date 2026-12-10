@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10T15:00:21Z",
+  "updated": "2026-12-10T15:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "bcra",
-      "traffic": "5000+",
+      "name": "game awards 2026",
+      "traffic": "100+",
       "rank": 1
     },
     {
@@ -24,33 +24,33 @@
       "rank": 4
     },
     {
-      "name": "lotería",
-      "traffic": "200+",
-      "rank": 5
-    },
-    {
       "name": "salario minimo vital y movil diciembre 2026",
       "traffic": "100+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "gaël monfils",
       "traffic": "200+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "anisacate",
       "traffic": "200+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "plus ultra líneas aéreas",
       "traffic": "200+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "veterano",
-      "traffic": "200+",
+      "traffic": "500+",
+      "rank": 9
+    },
+    {
+      "name": "10 de diciembre",
+      "traffic": "5000+",
       "rank": 10
     }
   ]
