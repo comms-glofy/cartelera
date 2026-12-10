@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-10T17:30:16Z",
+  "updated": "2026-12-10T18:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "balcón",
+      "name": "goty",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "tromba marina",
-      "traffic": "100+",
+      "name": "pami",
+      "traffic": "1000+",
       "rank": 2
     },
     {
-      "name": "cfmoto",
+      "name": "balcón",
       "traffic": "100+",
       "rank": 3
     },
     {
       "name": "mana en river",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "josé luis moreno",
-      "traffic": "200+",
+      "name": "cfmoto",
+      "traffic": "100+",
       "rank": 5
+    },
+    {
+      "name": "tromba marina",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "josé luis moreno",
+      "traffic": "500+",
+      "rank": 7
     },
     {
       "name": "agustín marchesín",
       "traffic": "500+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "quevedo argentina",
       "traffic": "200+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "ley de memoria democrática",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "deportick",
-      "traffic": "10000+",
-      "rank": 9
-    },
-    {
-      "name": "game awards 2026",
-      "traffic": "500+",
       "rank": 10
     }
   ]
