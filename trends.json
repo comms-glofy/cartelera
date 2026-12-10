@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-10T10:00:21Z",
+  "updated": "2026-12-10T10:30:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "gobierno",
+      "name": "clima salta",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "clima tucuman",
-      "traffic": "100+",
+      "name": "gobierno",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "pronóstico del tiempo",
-      "traffic": "1000+",
+      "name": "radio mitre en vivo",
+      "traffic": "5000+",
       "rank": 3
     },
     {
-      "name": "clima caba",
-      "traffic": "500+",
+      "name": "clima tucuman",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "windy",
+      "name": "pronóstico del tiempo",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "quien se fue de masterchef",
-      "traffic": "500+",
+      "name": "clima santiago del estero",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "gonzalo plata",
-      "traffic": "200+",
+      "name": "clima caba",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "posiciones de independiente santa fe contra deportivo independiente medellín",
-      "traffic": "2000+",
+      "name": "viento",
+      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "beto cesar",
+      "name": "windy",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "lucas blondel",
-      "traffic": "200+",
+      "name": "quien se fue de masterchef",
+      "traffic": "500+",
       "rank": 10
     }
   ]
