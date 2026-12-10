@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:00:18Z",
+  "updated": "2026-12-10T07:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -19,37 +19,37 @@
       "rank": 3
     },
     {
-      "name": "javier milei banco central",
-      "traffic": "5000+",
-      "rank": 4
-    },
-    {
       "name": "quien se fue de masterchef",
       "traffic": "500+",
-      "rank": 5
+      "rank": 4
     },
     {
       "name": "gonzalo plata",
       "traffic": "200+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "beto cesar",
       "traffic": "200+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "lucas blondel",
       "traffic": "100+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "otro dia perdido",
       "traffic": "100+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "mike amigorena",
+      "traffic": "200+",
+      "rank": 9
+    },
+    {
+      "name": "maru botana",
       "traffic": "200+",
       "rank": 10
     }
