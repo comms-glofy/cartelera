@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-09T23:30:20Z",
+  "updated": "2026-12-10T00:00:26Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "cristian medina",
+      "traffic": "500+",
+      "rank": 1
+    },
+    {
+      "name": "la joaqui",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "bochini",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "utn",
+      "traffic": "500+",
+      "rank": 4
+    },
+    {
       "name": "fuerza aérea paraguaya",
       "traffic": "200+",
-      "rank": 1
+      "rank": 5
     },
     {
       "name": "julieta prandi",
       "traffic": "500+",
-      "rank": 2
+      "rank": 6
     },
     {
       "name": "reconquista hoy",
-      "traffic": "200+",
-      "rank": 3
+      "traffic": "500+",
+      "rank": 7
     },
     {
       "name": "enzo pérez",
       "traffic": "200+",
-      "rank": 4
+      "rank": 8
     },
     {
       "name": "milei",
       "traffic": "500+",
-      "rank": 5
+      "rank": 9
     },
     {
       "name": "pepê",
       "traffic": "500+",
-      "rank": 6
-    },
-    {
-      "name": "hotel",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "posiciones de champions league",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "fenerbahçe",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "gta 6 pc",
-      "traffic": "200+",
       "rank": 10
     }
   ]
