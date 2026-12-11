@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-11T15:30:17Z",
+  "updated": "2026-12-11T16:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "francisco alvarez",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
+      "name": "mattia colnaghi",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "corte de luz",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
       "name": "xuxa",
       "traffic": "200+",
-      "rank": 1
+      "rank": 4
     },
     {
       "name": "edenor",
       "traffic": "500+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "sancor",
       "traffic": "100+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "al-kholood club - al hilal",
-      "traffic": "500+",
-      "rank": 4
+      "traffic": "1000+",
+      "rank": 7
     },
     {
       "name": "impuesto",
       "traffic": "200+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "eva bargiela",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "esteban ocon",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "venezuela",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "antonela roccuzzo",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "carlos palacios núñez",
+      "name": "esteban ocon",
       "traffic": "200+",
       "rank": 10
     }
