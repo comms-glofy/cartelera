@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-11T10:30:18Z",
+  "updated": "2026-12-11T11:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "pronostico buenos aires",
-      "traffic": "100+",
+      "name": "mono punch",
+      "traffic": "1000+",
       "rank": 1
+    },
+    {
+      "name": "estudiante",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "11 de diciembre",
+      "traffic": "500+",
+      "rank": 3
+    },
+    {
+      "name": "punch",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "estado de inundación cerca de río paraná",
+      "traffic": "500+",
+      "rank": 5
     },
     {
       "name": "pronostico extendido",
       "traffic": "100+",
-      "rank": 2
+      "rank": 6
     },
     {
       "name": "clima rosario",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 7
     },
     {
       "name": "el tiempo",
       "traffic": "500+",
-      "rank": 4
-    },
-    {
-      "name": "clima santa fe",
-      "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "pronostico parana",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "tiempo en rosario",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "enrique santiago",
-      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "vehículo",
-      "traffic": "1000+",
+      "name": "clima santa fe",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "ace attorney",
-      "traffic": "200+",
+      "name": "pronostico rosario",
+      "traffic": "500+",
       "rank": 10
     }
   ]
