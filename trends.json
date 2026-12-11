@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-11T15:00:28Z",
+  "updated": "2026-12-11T15:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "xuxa",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
       "name": "edenor",
       "traffic": "500+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "sancor",
       "traffic": "100+",
-      "rank": 2
-    },
-    {
-      "name": "al-kholood club - al hilal",
-      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "esteban ocon",
-      "traffic": "200+",
+      "name": "al-kholood club - al hilal",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "venezuela",
-      "traffic": "100+",
+      "name": "impuesto",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "antonela roccuzzo",
+      "name": "eva bargiela",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "carlos palacios núñez",
-      "traffic": "100+",
+      "name": "esteban ocon",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "consejo de la magistratura",
+      "name": "venezuela",
       "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "agencia de recaudación y control aduanero",
+      "name": "antonela roccuzzo",
       "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "anthropic",
+      "name": "carlos palacios núñez",
       "traffic": "200+",
       "rank": 10
     }
