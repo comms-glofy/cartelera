@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-11T14:30:22Z",
+  "updated": "2026-12-11T15:00:28Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "edenor",
+      "traffic": "500+",
+      "rank": 1
+    },
+    {
+      "name": "sancor",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "al-kholood club - al hilal",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "esteban ocon",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
       "name": "venezuela",
       "traffic": "100+",
-      "rank": 1
+      "rank": 5
     },
     {
       "name": "antonela roccuzzo",
       "traffic": "200+",
-      "rank": 2
+      "rank": 6
     },
     {
       "name": "carlos palacios núñez",
       "traffic": "100+",
-      "rank": 3
+      "rank": 7
     },
     {
       "name": "consejo de la magistratura",
       "traffic": "100+",
-      "rank": 4
-    },
-    {
-      "name": "agencia de recaudación y control aduanero",
-      "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "anthropic",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "selección de fútbol de egipto",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "grapas leona",
-      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "clima pergamino",
-      "traffic": "100+",
+      "name": "agencia de recaudación y control aduanero",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "cabotaje",
+      "name": "anthropic",
       "traffic": "200+",
       "rank": 10
     }
