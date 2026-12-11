@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-11T19:30:16Z",
+  "updated": "2026-12-11T20:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "elche c. f. - sevilla",
+      "name": "udinese - frosinone",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "joaquin papa",
-      "traffic": "100+",
+      "name": "hamburg - schalke 04",
+      "traffic": "200+",
       "rank": 2
+    },
+    {
+      "name": "elche c. f. - sevilla",
+      "traffic": "1000+",
+      "rank": 3
     },
     {
       "name": "licencia",
       "traffic": "100+",
-      "rank": 3
+      "rank": 4
+    },
+    {
+      "name": "joaquin papa",
+      "traffic": "100+",
+      "rank": 5
     },
     {
       "name": "entradas duki",
       "traffic": "500+",
-      "rank": 4
-    },
-    {
-      "name": "corrientes",
-      "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "venti",
-      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "romina uhrig",
+      "name": "corrientes",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "motosierra",
-      "traffic": "100+",
+      "name": "venti",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "rande gerber",
+      "name": "motosierra",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "ian lucas",
-      "traffic": "200+",
+      "name": "romina uhrig",
+      "traffic": "100+",
       "rank": 10
     }
   ]
