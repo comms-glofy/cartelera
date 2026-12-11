@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-11T04:00:18Z",
+  "updated": "2026-12-11T04:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "injustice 3",
+      "name": "clippers - rockets",
       "traffic": "100+",
       "rank": 1
     },
     {
+      "name": "injustice 3",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
       "name": "tim sweeney",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "keanu reeves",
       "traffic": "500+",
-      "rank": 3
-    },
-    {
-      "name": "doomsday",
-      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "pedro rosemblat",
+      "name": "doomsday",
       "traffic": "100+",
       "rank": 5
     },
     {
+      "name": "pedro rosemblat",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
       "name": "lakers - jazz",
       "traffic": "500+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "simpsons hit and run",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "hit and run",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "warriors - nuggets",
       "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "cronograma",
-      "traffic": "100+",
       "rank": 10
     }
   ]
