@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-11T12:30:19Z",
+  "updated": "2026-12-11T13:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "diario el eco de tandil",
+      "name": "cabotaje",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "clima trelew",
-      "traffic": "100+",
+      "name": "méxico",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "flybondi",
+      "name": "diario el eco de tandil",
       "traffic": "100+",
       "rank": 3
     },
     {
+      "name": "clima trelew",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "flybondi",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
       "name": "martín redrado",
       "traffic": "500+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "estudiante",
       "traffic": "2000+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "mono punch",
       "traffic": "2000+",
-      "rank": 6
-    },
-    {
-      "name": "11 de diciembre",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "punch",
-      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "estado de inundación cerca de río paraná",
-      "traffic": "1000+",
+      "name": "11 de diciembre",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "pronostico buenos aires",
-      "traffic": "500+",
+      "name": "punch",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
