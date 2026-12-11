@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-11T11:00:19Z",
+  "updated": "2026-12-11T11:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "mono punch",
-      "traffic": "1000+",
+      "name": "martín redrado",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "estudiante",
-      "traffic": "200+",
+      "name": "mono punch",
+      "traffic": "500+",
       "rank": 2
+    },
+    {
+      "name": "estudiante",
+      "traffic": "1000+",
+      "rank": 3
     },
     {
       "name": "11 de diciembre",
       "traffic": "500+",
-      "rank": 3
-    },
-    {
-      "name": "punch",
-      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "estado de inundación cerca de río paraná",
+      "name": "punch",
       "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "pronostico extendido",
-      "traffic": "100+",
+      "name": "estado de inundación cerca de río paraná",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "clima rosario",
-      "traffic": "1000+",
+      "name": "pronostico extendido",
+      "traffic": "100+",
       "rank": 7
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "name": "pronostico rosario",
-      "traffic": "500+",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
