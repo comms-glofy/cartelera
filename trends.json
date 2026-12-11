@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-11T08:30:19Z",
+  "updated": "2026-12-11T09:00:27Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "ace attorney",
+      "name": "vehículo",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "metacritic",
-      "traffic": "100+",
+      "name": "ace attorney",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "clippers - rockets",
+      "name": "metacritic",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "injustice 3",
-      "traffic": "200+",
+      "name": "clippers - rockets",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "persona 6",
+      "name": "injustice 3",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "tim sweeney",
+      "name": "persona 6",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "armored core",
+      "name": "tim sweeney",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "keanu reeves",
-      "traffic": "500+",
+      "name": "armored core",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "doomsday",
-      "traffic": "100+",
+      "name": "keanu reeves",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "pedro rosemblat",
+      "name": "doomsday",
       "traffic": "100+",
       "rank": 10
     }
