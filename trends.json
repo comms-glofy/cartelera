@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-11T00:30:21Z",
+  "updated": "2026-12-11T01:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "76ers - pistons",
+      "name": "heat - cavaliers",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "racing club",
-      "traffic": "500+",
+      "name": "la rioja",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "otro dia perdido",
+      "name": "magic - bulls",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "twitch",
-      "traffic": "500+",
+      "name": "miguel merentiel",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "quini 6 sorteo 3433",
-      "traffic": "200+",
+      "name": "madre",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "hornets - knicks",
-      "traffic": "200+",
+      "name": "rubius",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "el presto",
-      "traffic": "100+",
+      "name": "76ers - pistons",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "independiente del valle - u. católica",
-      "traffic": "1000+",
+      "name": "racing club",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "goty 2026",
-      "traffic": "200+",
+      "name": "otro dia perdido",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "don mclean",
-      "traffic": "500+",
+      "name": "twitch",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
