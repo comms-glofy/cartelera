@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-11T18:30:16Z",
+  "updated": "2026-12-11T19:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "rande gerber",
+      "name": "venti",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "ian lucas",
+      "name": "romina uhrig",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "estadio",
+      "name": "motosierra",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "abogado argentino germán giuliani",
+      "name": "rande gerber",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "sarampion",
+      "name": "ian lucas",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "temperatura",
-      "traffic": "1000+",
+      "name": "estadio",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "al ittihad - al-ahli saudi",
-      "traffic": "200+",
+      "name": "airbag river",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "posiciones de al-kholood club contra al hilal",
+      "name": "abogado argentino germán giuliani",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "maldivas",
-      "traffic": "200+",
+      "name": "sarampion",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "gavi",
-      "traffic": "100+",
+      "name": "temperatura",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
