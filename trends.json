@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-11T02:00:20Z",
+  "updated": "2026-12-11T02:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "jonbenet ramsey",
-      "traffic": "100+",
+      "name": "mike amigorena",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "cruz azul - guadalajara",
-      "traffic": "200+",
+      "name": "lali",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "bioshock memento mori",
+      "name": "el trece en vivo",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "dead rising",
-      "traffic": "200+",
+      "name": "dune",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "mavericks - trail blazers",
+      "name": "justice",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "las leonas",
+      "name": "anne hathaway",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "half life 3",
-      "traffic": "100+",
+      "name": "manni l perez",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "adriana salgueiro",
-      "traffic": "500+",
+      "name": "jonbenet ramsey",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "marcela tinayre",
-      "traffic": "500+",
+      "name": "cruz azul - guadalajara",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "clima para amanhã",
-      "traffic": "100+",
+      "name": "lady gaga",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
