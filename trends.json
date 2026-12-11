@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-11T01:00:20Z",
+  "updated": "2026-12-11T01:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "heat - cavaliers",
+      "name": "mavericks - trail blazers",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "la rioja",
+      "name": "half life 3",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "magic - bulls",
+      "name": "las leonas",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "miguel merentiel",
-      "traffic": "200+",
+      "name": "adriana salgueiro",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "madre",
-      "traffic": "100+",
+      "name": "marcela tinayre",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "rubius",
+      "name": "clima para amanhã",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "76ers - pistons",
-      "traffic": "200+",
+      "name": "yatoro",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "racing club",
-      "traffic": "500+",
+      "name": "heat - cavaliers",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "otro dia perdido",
-      "traffic": "100+",
+      "name": "la rioja",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "twitch",
-      "traffic": "1000+",
+      "name": "magic - bulls",
+      "traffic": "100+",
       "rank": 10
     }
   ]
