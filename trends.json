@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-11T17:30:20Z",
+  "updated": "2026-12-11T18:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "maldivas",
-      "traffic": "100+",
+      "name": "temperatura",
+      "traffic": "1000+",
       "rank": 1
+    },
+    {
+      "name": "posiciones de al-kholood club contra al hilal",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "al ittihad - al-ahli saudi",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "maldivas",
+      "traffic": "200+",
+      "rank": 4
     },
     {
       "name": "gavi",
       "traffic": "100+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "reino unido",
       "traffic": "500+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "nancy pazos",
       "traffic": "100+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "titanes en el ring",
       "traffic": "200+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "pablo giralt masterchef",
       "traffic": "100+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "yacobitti",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "sophie cunningham",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "francisco alvarez",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "mattia colnaghi",
-      "traffic": "100+",
       "rank": 10
     }
   ]
