@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-11T10:03:32Z",
+  "updated": "2026-12-11T10:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima rosario",
-      "traffic": "500+",
+      "name": "pronostico buenos aires",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "el tiempo",
-      "traffic": "200+",
+      "name": "pronostico extendido",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "clima rosario",
+      "traffic": "1000+",
+      "rank": 3
+    },
+    {
+      "name": "el tiempo",
+      "traffic": "500+",
+      "rank": 4
     },
     {
       "name": "clima santa fe",
       "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "pronostico parana",
-      "traffic": "100+",
-      "rank": 4
-    },
-    {
-      "name": "tiempo en rosario",
-      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "vehículo",
-      "traffic": "500+",
+      "name": "pronostico parana",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "ace attorney",
+      "name": "tiempo en rosario",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "metacritic",
+      "name": "enrique santiago",
       "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "clippers - rockets",
-      "traffic": "100+",
+      "name": "vehículo",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "injustice 3",
+      "name": "ace attorney",
       "traffic": "200+",
       "rank": 10
     }
