@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-11T13:00:17Z",
+  "updated": "2026-12-11T13:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "cabotaje",
+      "name": "clima pergamino",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "méxico",
-      "traffic": "500+",
+      "name": "cabotaje",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "diario el eco de tandil",
-      "traffic": "100+",
+      "name": "méxico",
+      "traffic": "1000+",
       "rank": 3
     },
     {
-      "name": "clima trelew",
-      "traffic": "100+",
+      "name": "diario el eco de tandil",
+      "traffic": "200+",
       "rank": 4
+    },
+    {
+      "name": "clima trelew",
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "flybondi",
       "traffic": "100+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "martín redrado",
       "traffic": "500+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "estudiante",
-      "traffic": "2000+",
-      "rank": 7
+      "traffic": "5000+",
+      "rank": 8
     },
     {
       "name": "mono punch",
       "traffic": "2000+",
-      "rank": 8
-    },
-    {
-      "name": "11 de diciembre",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "punch",
-      "traffic": "2000+",
+      "name": "11 de diciembre",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
