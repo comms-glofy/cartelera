@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-11T12:00:23Z",
+  "updated": "2026-12-11T12:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima trelew",
+      "name": "diario el eco de tandil",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "flybondi",
+      "name": "clima trelew",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "martín redrado",
-      "traffic": "200+",
+      "name": "flybondi",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "mono punch",
-      "traffic": "1000+",
+      "name": "martín redrado",
+      "traffic": "500+",
       "rank": 4
     },
     {
@@ -29,28 +29,28 @@
       "rank": 5
     },
     {
-      "name": "11 de diciembre",
-      "traffic": "1000+",
+      "name": "mono punch",
+      "traffic": "2000+",
       "rank": 6
+    },
+    {
+      "name": "11 de diciembre",
+      "traffic": "200+",
+      "rank": 7
     },
     {
       "name": "punch",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "estado de inundación cerca de río paraná",
       "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "pronostico extendido",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "clima rosario",
-      "traffic": "2000+",
+      "name": "pronostico buenos aires",
+      "traffic": "500+",
       "rank": 10
     }
   ]
