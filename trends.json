@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-10T23:30:17Z",
+  "updated": "2026-12-11T00:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "don mclean",
+      "name": "independiente del valle - u. católica",
       "traffic": "200+",
       "rank": 1
     },
     {
+      "name": "goty 2026",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "game awards 2026 horario argentina",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "don mclean",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
       "name": "uca",
       "traffic": "200+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "faustino oro",
       "traffic": "100+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "quiniela de tucuman",
-      "traffic": "1000+",
-      "rank": 4
+      "traffic": "2000+",
+      "rank": 7
     },
     {
       "name": "cotizacion dolar blue hoy",
       "traffic": "100+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "real sociedad contra torreense",
       "traffic": "1000+",
-      "rank": 6
-    },
-    {
-      "name": "federico beligoy",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "posiciones de brighton & hove albion football club contra as mónaco",
-      "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "posiciones de benfica contra ofi creta",
-      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "cerro calafate",
-      "traffic": "200+",
+      "name": "posiciones de bayer leverkusen contra beşiktaş",
+      "traffic": "500+",
       "rank": 10
     }
   ]
