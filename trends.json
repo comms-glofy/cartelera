@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-11T09:00:27Z",
+  "updated": "2026-12-11T09:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "vehículo",
-      "traffic": "200+",
+      "name": "pronostico parana",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "ace attorney",
+      "name": "tiempo en rosario",
       "traffic": "200+",
       "rank": 2
     },
     {
+      "name": "vehículo",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "ace attorney",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
       "name": "metacritic",
       "traffic": "100+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "clippers - rockets",
       "traffic": "100+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "injustice 3",
       "traffic": "200+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "persona 6",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "tim sweeney",
       "traffic": "200+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "armored core",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "keanu reeves",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "doomsday",
-      "traffic": "100+",
       "rank": 10
     }
   ]
