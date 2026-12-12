@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-12T15:00:15Z",
+  "updated": "2026-12-12T15:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "fulham - brentford",
+      "name": "borussia dortmund contra fc augsburg",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "maximiliano zalazar",
-      "traffic": "100+",
+      "name": "villarreal - rayo vallecano",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "red bull tv",
-      "traffic": "100+",
+      "name": "serbia explosiones",
+      "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "ipswich - newcastle",
-      "traffic": "200+",
+      "name": "el sistema de baja presión traerá granizo y ráfagas de más de 60 km/h este fin de semana",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "hugo moyano",
+      "name": "fulham - brentford",
       "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "liverpool - leeds",
-      "traffic": "2000+",
+      "name": "maximiliano zalazar",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "natación",
+      "name": "red bull tv",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "el noba",
+      "name": "ipswich - newcastle",
       "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "cagliari - venezia",
-      "traffic": "200+",
+      "name": "hugo moyano",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "dortmund - augsburgo",
-      "traffic": "1000+",
+      "name": "liverpool - leeds",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
