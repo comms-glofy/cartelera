@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-12T12:30:19Z",
+  "updated": "2026-12-12T13:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "serbia",
+      "name": "boxeo tyson fury vs anthony joshua",
       "traffic": "100+",
       "rank": 1
     },
     {
+      "name": "levante - alavés",
+      "traffic": "500+",
+      "rank": 2
+    },
+    {
+      "name": "serbia",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
       "name": "temperatura cordoba",
       "traffic": "100+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "clima cordoba",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "tiempo en cordoba",
-      "traffic": "200+",
-      "rank": 4
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "robert pattinson",
       "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "clima san rafael",
-      "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "agustín aristarán",
-      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "entradas duki 2027",
+      "name": "clima san rafael",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "pantera rodríguez arquero",
+      "name": "agustín aristarán",
       "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "banco central de la república argentina",
-      "traffic": "1000+",
+      "name": "entradas duki 2027",
+      "traffic": "200+",
       "rank": 10
     }
   ]
