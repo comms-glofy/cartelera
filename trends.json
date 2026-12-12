@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-12T10:30:16Z",
+  "updated": "2026-12-12T11:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "radar",
-      "traffic": "100+",
+      "name": "entrenador",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "diego maradona",
+      "name": "julia garner",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "dinero",
-      "traffic": "200+",
+      "name": "radar",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "gran hermano",
+      "name": "diego maradona",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "dia del hincha de boca",
+      "name": "dinero",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "12 de diciembre",
+      "name": "gran hermano",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "julio belascuen",
-      "traffic": "100+",
+      "name": "dia del hincha de boca",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "alec baldwin",
+      "name": "12 de diciembre",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "agencia de noticias san luis",
+      "name": "julio belascuen",
       "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "otro dia perdido",
-      "traffic": "100+",
+      "name": "alec baldwin",
+      "traffic": "200+",
       "rank": 10
     }
   ]
