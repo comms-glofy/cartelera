@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-12T00:30:16Z",
+  "updated": "2026-12-12T01:00:26Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "celtics - spurs",
-      "traffic": "200+",
+      "name": "generacion",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "gustavo valverde",
-      "traffic": "200+",
+      "name": "celtics - spurs",
+      "traffic": "500+",
       "rank": 2
+    },
+    {
+      "name": "gustavo valverde",
+      "traffic": "500+",
+      "rank": 3
     },
     {
       "name": "clorinda",
       "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "the game awards 2026",
-      "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "talleres boca femenino",
+      "name": "the game awards 2026",
       "traffic": "500+",
       "rank": 5
     },
     {
       "name": "agujero negro supermasivo",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 6
     },
     {
       "name": "the daily telegraph",
-      "traffic": "200+",
+      "traffic": "500+",
       "rank": 7
     },
     {
@@ -49,8 +49,8 @@
       "rank": 9
     },
     {
-      "name": "cronograma",
-      "traffic": "100+",
+      "name": "talleres vs boca femenino",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
