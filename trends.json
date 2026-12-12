@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-12T23:00:20Z",
+  "updated": "2026-12-12T23:30:14Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "tiver",
+      "name": "almada",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "werner rosario central",
-      "traffic": "500+",
+      "name": "partidos hoy en vivo",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "copetti",
-      "traffic": "200+",
+      "name": "central riber",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "agustín sández",
-      "traffic": "1000+",
+      "name": "thiago almada",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "walter white jr",
-      "traffic": "1000+",
+      "name": "acuña",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "santiago espíndola",
-      "traffic": "500+",
+      "name": "enzo copetti",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "driussi",
+      "name": "primera",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "diario panorama",
-      "traffic": "500+",
+      "name": "montiel",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "xuper tv",
-      "traffic": "100+",
+      "name": "tiver",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "espn",
-      "traffic": "500+",
+      "name": "agustín sández",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
