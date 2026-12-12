@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-12T17:00:15Z",
+  "updated": "2026-12-12T17:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "manchester city - chelsea",
-      "traffic": "2000+",
+      "name": "dazn",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "málaga - barcelona",
+      "name": "clima santa fe",
       "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "periodismo",
+      "name": "lecce - sassuolo",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "psg vs",
+      "name": "embajador de argentina en chile",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "tiziano gravier",
-      "traffic": "200+",
+      "name": "psg contra paris fc",
+      "traffic": "1000+",
       "rank": 5
     },
     {
-      "name": "jorge fernández díaz",
-      "traffic": "100+",
+      "name": "clima parana",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "eyüpspor - galatasaray",
-      "traffic": "200+",
+      "name": "málaga - barcelona",
+      "traffic": "10000+",
       "rank": 7
     },
     {
-      "name": "breaking bad",
-      "traffic": "100+",
+      "name": "manchester city - chelsea",
+      "traffic": "5000+",
       "rank": 8
     },
     {
-      "name": "valencia - barcelona",
+      "name": "periodismo",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "motosierra",
-      "traffic": "500+",
+      "name": "tiziano gravier",
+      "traffic": "200+",
       "rank": 10
     }
   ]
