@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-12T18:00:23Z",
+  "updated": "2026-12-12T18:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "palmeiras vs mamelodi sundowns",
-      "traffic": "100+",
+      "name": "palmeiras vs",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "tiempo en rosario",
-      "traffic": "200+",
+      "name": "city",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "clima junin",
-      "traffic": "100+",
+      "name": "manchester city",
+      "traffic": "1000+",
       "rank": 3
     },
     {
-      "name": "club atlético boca juniors",
-      "traffic": "5000+",
+      "name": "final de polo",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "dazn",
-      "traffic": "200+",
+      "name": "cristiano ronaldo",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "lecce - sassuolo",
-      "traffic": "200+",
+      "name": "chelsea",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "embajador de argentina en chile",
+      "name": "copa intercontinental de la fifa",
       "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "clima santa fe",
-      "traffic": "500+",
+      "name": "mönchengladbach - frankfurt",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "psg contra paris fc",
-      "traffic": "1000+",
+      "name": "tiempo en rosario",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "clima parana",
-      "traffic": "200+",
+      "name": "clima junin",
+      "traffic": "100+",
       "rank": 10
     }
   ]
