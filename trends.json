@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-12T21:00:18Z",
+  "updated": "2026-12-12T21:30:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "tc pick up",
-      "traffic": "100+",
+      "name": "soymotor",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "como fc",
-      "traffic": "500+",
+      "name": "rosario central - river plate",
+      "traffic": "50000+",
       "rank": 2
     },
     {
-      "name": "gonzalo tanoira",
+      "name": "walter white jr.",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "mamelodi sundowns football club",
+      "name": "colon vs madryn",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "posiciones de manchester city contra chelsea",
-      "traffic": "10000+",
+      "name": "tc pick up",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "raphinha",
-      "traffic": "100+",
+      "name": "como fc",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "jack doohan",
-      "traffic": "200+",
+      "name": "gonzalo tanoira",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "como - bolonia",
-      "traffic": "5000+",
+      "name": "mamelodi sundowns football club",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "real betis - racing de santander",
-      "traffic": "2000+",
+      "name": "erling haaland",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "christian ledesma",
-      "traffic": "200+",
+      "name": "posiciones de manchester city contra chelsea",
+      "traffic": "10000+",
       "rank": 10
     }
   ]
