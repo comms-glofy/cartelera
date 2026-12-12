@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-12T02:30:17Z",
+  "updated": "2026-12-12T03:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "otro dia perdido",
-      "traffic": "200+",
+      "name": "julio belascuen",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "rubius",
+      "name": "agencia de noticias san luis",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "danstar",
+      "name": "alec baldwin",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "cipolletti",
-      "traffic": "100+",
+      "name": "otro dia perdido",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "jorge almirón",
+      "name": "rubius",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "charles oliveira",
+      "name": "danstar",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "cameron diaz",
-      "traffic": "100+",
+      "name": "cipolletti",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "daniel ortega",
+      "name": "jorge almirón",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "generacion",
-      "traffic": "100+",
+      "name": "charles oliveira",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "celtics - spurs",
-      "traffic": "2000+",
+      "name": "cameron diaz",
+      "traffic": "200+",
       "rank": 10
     }
   ]
