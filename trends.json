@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-12T01:30:24Z",
+  "updated": "2026-12-12T02:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "daniel ortega",
-      "traffic": "200+",
+      "name": "jorge almirón",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "river rosario central",
-      "traffic": "1000+",
+      "name": "charles oliveira",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "generacion",
+      "name": "cameron diaz",
       "traffic": "100+",
       "rank": 3
     },
     {
+      "name": "anthony joshua vs tyson fury",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "daniel ortega",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "generacion",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
       "name": "celtics - spurs",
       "traffic": "2000+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "gustavo valverde",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "clorinda",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "the game awards 2026",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "agujero negro supermasivo",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "the daily telegraph",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "tyson fury vs joshua",
+      "name": "the game awards 2026",
       "traffic": "200+",
       "rank": 10
     }
