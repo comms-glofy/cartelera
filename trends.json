@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-12T01:00:26Z",
+  "updated": "2026-12-12T01:30:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "generacion",
-      "traffic": "100+",
+      "name": "daniel ortega",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "celtics - spurs",
-      "traffic": "500+",
+      "name": "river rosario central",
+      "traffic": "1000+",
       "rank": 2
     },
     {
-      "name": "gustavo valverde",
-      "traffic": "500+",
+      "name": "generacion",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "clorinda",
-      "traffic": "100+",
+      "name": "celtics - spurs",
+      "traffic": "2000+",
       "rank": 4
     },
     {
-      "name": "the game awards 2026",
-      "traffic": "500+",
+      "name": "gustavo valverde",
+      "traffic": "1000+",
       "rank": 5
     },
     {
-      "name": "agujero negro supermasivo",
+      "name": "clorinda",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "the daily telegraph",
-      "traffic": "500+",
+      "name": "the game awards 2026",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "jonbenet ramsey",
+      "name": "agujero negro supermasivo",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "campeón",
-      "traffic": "1000+",
+      "name": "the daily telegraph",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "talleres vs boca femenino",
-      "traffic": "2000+",
+      "name": "tyson fury vs joshua",
+      "traffic": "200+",
       "rank": 10
     }
   ]
