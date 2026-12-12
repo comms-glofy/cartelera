@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:34:30Z",
+  "updated": "2026-12-12T04:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -10,7 +10,7 @@
     },
     {
       "name": "12 de diciembre",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 2
     },
     {
@@ -39,18 +39,18 @@
       "rank": 7
     },
     {
-      "name": "san antonio spurs",
+      "name": "rubius",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "rubius",
+      "name": "danstar",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "danstar",
-      "traffic": "200+",
+      "name": "cipolletti",
+      "traffic": "500+",
       "rank": 10
     }
   ]
