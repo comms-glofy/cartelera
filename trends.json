@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-12T13:30:20Z",
+  "updated": "2026-12-12T14:00:26Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "boxeo tyson fury vs anthony joshua",
+      "name": "dortmund - augsburgo",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "levante - alavés",
-      "traffic": "500+",
+      "name": "boxeo tyson fury vs anthony joshua",
+      "traffic": "200+",
       "rank": 2
+    },
+    {
+      "name": "levante - alavés",
+      "traffic": "1000+",
+      "rank": 3
     },
     {
       "name": "serbia",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "temperatura cordoba",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "tiempo en cordoba",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "pronostico cordoba",
-      "traffic": "1000+",
-      "rank": 6
+      "traffic": "2000+",
+      "rank": 7
     },
     {
       "name": "robert pattinson",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "clima san rafael",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "agustín aristarán",
       "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "entradas duki 2027",
-      "traffic": "200+",
       "rank": 10
     }
   ]
