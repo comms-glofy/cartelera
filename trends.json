@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-12T21:30:24Z",
+  "updated": "2026-12-12T22:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "soymotor",
+      "name": "grizzlies - bucks",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "rosario central - river plate",
-      "traffic": "50000+",
+      "name": "directv",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "walter white jr.",
+      "name": "alineaciones de rosario central contra river plate",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "colon vs madryn",
-      "traffic": "100+",
+      "name": "brave",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "tc pick up",
+      "name": "clima quilmes",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "como fc",
-      "traffic": "1000+",
+      "name": "escudería",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "gonzalo tanoira",
-      "traffic": "500+",
+      "name": "actor",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "mamelodi sundowns football club",
+      "name": "soymotor",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "erling haaland",
-      "traffic": "200+",
+      "name": "rosario central - river plate",
+      "traffic": "100000+",
       "rank": 9
     },
     {
-      "name": "posiciones de manchester city contra chelsea",
-      "traffic": "10000+",
+      "name": "walter white jr.",
+      "traffic": "500+",
       "rank": 10
     }
   ]
