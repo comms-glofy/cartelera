@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-13T12:00:23Z",
+  "updated": "2026-12-13T12:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "lazio - roma",
-      "traffic": "1000+",
+      "name": "atlético madrid - valencia c. f.",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "pensión no contributiva",
-      "traffic": "200+",
+      "name": "13 de diciembre",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "nicolás otamendi",
-      "traffic": "2000+",
+      "name": "sofía martínez",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "miguel fontes",
-      "traffic": "1000+",
+      "name": "lazio - roma",
+      "traffic": "2000+",
       "rank": 4
+    },
+    {
+      "name": "pensión no contributiva",
+      "traffic": "500+",
+      "rank": 5
+    },
+    {
+      "name": "nicolás otamendi",
+      "traffic": "5000+",
+      "rank": 6
+    },
+    {
+      "name": "miguel fontes",
+      "traffic": "2000+",
+      "rank": 7
     },
     {
       "name": "rj mitte",
       "traffic": "100+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "weather",
       "traffic": "500+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "sorteo loto plus",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "lluvia de estrellas gemínidas",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "santa lucia",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "clima rosario",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
