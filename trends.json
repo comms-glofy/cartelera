@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-13T01:30:17Z",
+  "updated": "2026-12-13T02:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "boca vs river",
-      "traffic": "500+",
+      "name": "oliveira vs lopes",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "heat - knicks",
-      "traffic": "200+",
+      "name": "gallardo",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "karina jelinek",
-      "traffic": "200+",
+      "name": "anibal moreno",
+      "traffic": "2000+",
       "rank": 3
     },
     {
-      "name": "racing",
-      "traffic": "200+",
+      "name": "lautaro rivero",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "las leonas",
-      "traffic": "100+",
+      "name": "rubius",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "leonardo ponzio",
-      "traffic": "500+",
+      "name": "alex pereira",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "epicentro",
+      "name": "di carlo",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "brandon moreno",
-      "traffic": "100+",
+      "name": "libertadores 2027",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "river vs belgrano",
-      "traffic": "2000+",
+      "name": "martinez quarta",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "ufc",
-      "traffic": "5000+",
+      "name": "karina jelinek",
+      "traffic": "500+",
       "rank": 10
     }
   ]
