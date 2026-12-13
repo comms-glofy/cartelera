@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-13T13:00:18Z",
+  "updated": "2026-12-13T13:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "el cronista",
-      "traffic": "100+",
+      "name": "arsenal - bournemouth",
+      "traffic": "2000+",
       "rank": 1
     },
     {
-      "name": "alex dunne",
-      "traffic": "200+",
+      "name": "meteorología",
+      "traffic": "1000+",
       "rank": 2
     },
     {
-      "name": "atlético madrid - valencia c. f.",
-      "traffic": "2000+",
+      "name": "negociación",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "13 de diciembre",
-      "traffic": "200+",
+      "name": "liga italiana",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "sofía martínez",
+      "name": "lazio vs roma",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "deportación",
+      "name": "el cronista",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "lazio - roma",
-      "traffic": "2000+",
+      "name": "alex dunne",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "pensión no contributiva",
-      "traffic": "500+",
+      "name": "atlético madrid - valencia c. f.",
+      "traffic": "5000+",
       "rank": 8
     },
     {
-      "name": "nicolás otamendi",
-      "traffic": "5000+",
+      "name": "13 de diciembre",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "diario uno",
-      "traffic": "100+",
+      "name": "sofía martínez",
+      "traffic": "200+",
       "rank": 10
     }
   ]
