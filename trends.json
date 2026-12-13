@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-13T04:30:19Z",
+  "updated": "2026-12-13T05:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "tiempo rosario",
+      "traffic": "500+",
+      "rank": 1
+    },
+    {
+      "name": "clima rosario",
+      "traffic": "1000+",
+      "rank": 2
+    },
+    {
+      "name": "trail blazers - hawks",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
       "name": "privatización",
       "traffic": "100+",
-      "rank": 1
+      "rank": 4
     },
     {
       "name": "taylor swift",
       "traffic": "200+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "pablo longoria",
       "traffic": "200+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "king green",
       "traffic": "500+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "jazz - nuggets",
-      "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "mark zuckerberg",
-      "traffic": "200+",
-      "rank": 6
+      "traffic": "500+",
+      "rank": 8
     },
     {
       "name": "suns - timberwolves",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "damian pinas",
-      "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "poceada chaqueña",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "gallardo",
-      "traffic": "100+",
+      "name": "mark zuckerberg",
+      "traffic": "200+",
       "rank": 10
     }
   ]
