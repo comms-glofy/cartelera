@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-13T00:00:18Z",
+  "updated": "2026-12-13T00:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "ole deportivo",
-      "traffic": "500+",
+      "name": "jacob elordi",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "new england - charlotte fc",
-      "traffic": "200+",
+      "name": "fútbol libre olimpo",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "argentine primera división",
+      "name": "18 de diciembre",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "arquero de rosario central",
+      "name": "tomás galván",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "partidos de hoy",
-      "traffic": "2000+",
+      "name": "daniel ortega nicaragua",
+      "traffic": "1000+",
       "rank": 5
     },
     {
-      "name": "marcos acuña",
-      "traffic": "1000+",
+      "name": "arquero de rosario central",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "river vs boca",
+      "name": "new england - charlotte fc",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "andrada river",
-      "traffic": "100+",
+      "name": "argentine primera división",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "almada",
-      "traffic": "200+",
+      "name": "partido hoy",
+      "traffic": "20000+",
       "rank": 9
     },
     {
-      "name": "partidos hoy en vivo",
-      "traffic": "200+",
+      "name": "marcos acuña",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
