@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-13T12:30:20Z",
+  "updated": "2026-12-13T13:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "atlético madrid - valencia c. f.",
-      "traffic": "200+",
+      "name": "el cronista",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "13 de diciembre",
-      "traffic": "100+",
+      "name": "alex dunne",
+      "traffic": "200+",
       "rank": 2
+    },
+    {
+      "name": "atlético madrid - valencia c. f.",
+      "traffic": "2000+",
+      "rank": 3
+    },
+    {
+      "name": "13 de diciembre",
+      "traffic": "200+",
+      "rank": 4
     },
     {
       "name": "sofía martínez",
       "traffic": "100+",
-      "rank": 3
+      "rank": 5
+    },
+    {
+      "name": "deportación",
+      "traffic": "100+",
+      "rank": 6
     },
     {
       "name": "lazio - roma",
       "traffic": "2000+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "pensión no contributiva",
       "traffic": "500+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "nicolás otamendi",
       "traffic": "5000+",
-      "rank": 6
-    },
-    {
-      "name": "miguel fontes",
-      "traffic": "2000+",
-      "rank": 7
-    },
-    {
-      "name": "rj mitte",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "weather",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "sorteo loto plus",
-      "traffic": "200+",
+      "name": "diario uno",
+      "traffic": "100+",
       "rank": 10
     }
   ]
