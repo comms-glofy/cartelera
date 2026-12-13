@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-13T19:30:20Z",
+  "updated": "2026-12-13T20:00:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "posiciones de parma fc contra fiorentina",
+      "name": "nets - celtics",
       "traffic": "200+",
       "rank": 1
     },
     {
       "name": "real madrid - osasuna",
-      "traffic": "200+",
+      "traffic": "5000+",
       "rank": 2
+    },
+    {
+      "name": "posiciones de parma fc contra fiorentina",
+      "traffic": "500+",
+      "rank": 3
     },
     {
       "name": "franco mastantuono",
       "traffic": "200+",
-      "rank": 3
-    },
-    {
-      "name": "aníbal pachano",
-      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "napoli - milan",
-      "traffic": "2000+",
+      "name": "aníbal pachano",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "ajax",
-      "traffic": "100+",
+      "name": "napoli - milan",
+      "traffic": "1000+",
       "rank": 6
+    },
+    {
+      "name": "ajax",
+      "traffic": "200+",
+      "rank": 7
     },
     {
       "name": "jetsmart",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "alejandro lerner",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "cinemacenter",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "posiciones de hoffenheim contra bayern",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
