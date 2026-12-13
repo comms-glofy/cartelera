@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-13T14:00:18Z",
+  "updated": "2026-12-13T14:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "antonela roccuzzo",
-      "traffic": "200+",
+      "name": "tormenta",
+      "traffic": "2000+",
       "rank": 1
     },
     {
-      "name": "inter - torino",
-      "traffic": "500+",
+      "name": "sunderland afc - nottingham forest",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "periodista",
-      "traffic": "500+",
+      "name": "lee majors",
+      "traffic": "200+",
       "rank": 3
+    },
+    {
+      "name": "antonela roccuzzo",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "inter - torino",
+      "traffic": "2000+",
+      "rank": 5
+    },
+    {
+      "name": "periodista",
+      "traffic": "2000+",
+      "rank": 6
     },
     {
       "name": "islas malvinas",
       "traffic": "1000+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "club atlético talleres",
       "traffic": "100+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "brighton - everton",
-      "traffic": "200+",
-      "rank": 6
+      "traffic": "500+",
+      "rank": 9
     },
     {
       "name": "roma fc",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "elecciones independiente",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "arsenal - bournemouth",
-      "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "meteorología",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
