@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-13T21:30:17Z",
+  "updated": "2026-12-13T22:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima tucuman",
-      "traffic": "200+",
+      "name": "facundo chapur",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "nfl",
-      "traffic": "200+",
+      "name": "alianza lima - universitario",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "pronostico tucuman",
+      "name": "bochini",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "colo-colo - u. de chile",
-      "traffic": "200+",
+      "name": "mauro burruchaga",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "thunder - raptors",
-      "traffic": "200+",
+      "name": "clima tucuman",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "inteligencia artificial",
+      "name": "nfl",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "claudio echeverri",
+      "name": "pronostico tucuman",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "manchester united vs",
-      "traffic": "100+",
+      "name": "tapia coello",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "ssc napoli contra ac milan",
+      "name": "colo-colo - u. de chile",
       "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "porto - estrela amadora",
-      "traffic": "500+",
+      "name": "thunder - raptors",
+      "traffic": "200+",
       "rank": 10
     }
   ]
