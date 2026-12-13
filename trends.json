@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-13T14:30:19Z",
+  "updated": "2026-12-13T15:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "tormenta",
-      "traffic": "2000+",
+      "name": "inter milan contra torino fc",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "sunderland afc - nottingham forest",
+      "name": "deportivo - athletic",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "lee majors",
+      "name": "inter",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "antonela roccuzzo",
-      "traffic": "200+",
+      "name": "club estudiantes de la plata",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "inter - torino",
+      "name": "tormenta",
       "traffic": "2000+",
       "rank": 5
     },
     {
-      "name": "periodista",
-      "traffic": "2000+",
+      "name": "lee majors",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "islas malvinas",
-      "traffic": "1000+",
+      "name": "sunderland afc - nottingham forest",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "club atlético talleres",
-      "traffic": "100+",
+      "name": "antonela roccuzzo",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "brighton - everton",
-      "traffic": "500+",
+      "name": "inter - torino",
+      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "roma fc",
-      "traffic": "200+",
+      "name": "periodista",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
