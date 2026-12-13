@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-13T18:30:15Z",
+  "updated": "2026-12-13T19:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "crystal palace - manchester united",
-      "traffic": "1000+",
+      "name": "posiciones de hoffenheim contra bayern",
+      "traffic": "2000+",
       "rank": 1
+    },
+    {
+      "name": "ramón díaz",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "crystal palace - manchester united",
+      "traffic": "2000+",
+      "rank": 3
     },
     {
       "name": "werder bremen - leverkusen",
       "traffic": "200+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "deen castronovo",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "gaudio",
       "traffic": "100+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "españa vs italia sub 17",
       "traffic": "500+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "avengers doomsday",
       "traffic": "500+",
-      "rank": 5
-    },
-    {
-      "name": "hoffenheim contra bayern",
-      "traffic": "1000+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "cipolletti vs olimpo",
       "traffic": "500+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "lionel scaloni",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "federico sturzenegger",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "real sociedad - getafe",
-      "traffic": "500+",
       "rank": 10
     }
   ]
