@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-13T22:00:21Z",
+  "updated": "2026-12-13T22:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "facundo chapur",
-      "traffic": "100+",
+      "name": "colón - deportivo madryn",
+      "traffic": "2000+",
       "rank": 1
     },
     {
-      "name": "alianza lima - universitario",
-      "traffic": "500+",
+      "name": "liga de quito",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "bochini",
-      "traffic": "100+",
+      "name": "kylian mbappé",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "mauro burruchaga",
+      "name": "facundo chapur",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "clima tucuman",
-      "traffic": "500+",
+      "name": "alianza lima - universitario",
+      "traffic": "1000+",
       "rank": 5
     },
     {
-      "name": "nfl",
-      "traffic": "200+",
+      "name": "napoli vs",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "pronostico tucuman",
+      "name": "mauro burruchaga",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "tapia coello",
-      "traffic": "200+",
+      "name": "bochini",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "colo-colo - u. de chile",
+      "name": "nfl",
       "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "thunder - raptors",
-      "traffic": "200+",
+      "name": "clima tucuman",
+      "traffic": "500+",
       "rank": 10
     }
   ]
