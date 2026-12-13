@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:30:16Z",
+  "updated": "2026-12-13T07:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -9,47 +9,47 @@
       "rank": 1
     },
     {
-      "name": "trail blazers - hawks",
-      "traffic": "200+",
+      "name": "clima rosario",
+      "traffic": "1000+",
       "rank": 2
     },
     {
-      "name": "clima rosario",
-      "traffic": "1000+",
+      "name": "trail blazers - hawks",
+      "traffic": "200+",
       "rank": 3
-    },
-    {
-      "name": "pronostico rosario",
-      "traffic": "500+",
-      "rank": 4
     },
     {
       "name": "hola",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 4
     },
     {
       "name": "privatización",
       "traffic": "100+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "taylor swift",
       "traffic": "200+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "king green",
       "traffic": "500+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "pablo longoria",
       "traffic": "200+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "jazz - nuggets",
+      "traffic": "500+",
+      "rank": 9
+    },
+    {
+      "name": "suns - timberwolves",
       "traffic": "500+",
       "rank": 10
     }
