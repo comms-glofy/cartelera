@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-13T17:30:14Z",
+  "updated": "2026-12-13T18:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "deen castronovo",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
+      "name": "avengers doomsday",
+      "traffic": "500+",
+      "rank": 2
+    },
+    {
+      "name": "españa vs italia sub 17",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
       "name": "hoffenheim contra bayern",
       "traffic": "500+",
-      "rank": 1
+      "rank": 4
     },
     {
       "name": "cipolletti vs olimpo",
       "traffic": "200+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "federico sturzenegger",
       "traffic": "200+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "lionel scaloni",
       "traffic": "100+",
-      "rank": 4
+      "rank": 7
+    },
+    {
+      "name": "real sociedad - getafe",
+      "traffic": "500+",
+      "rank": 8
     },
     {
       "name": "bayern",
       "traffic": "500+",
-      "rank": 5
-    },
-    {
-      "name": "real sociedad - getafe",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "clima rio gallegos",
-      "traffic": "100+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "rennes - mónaco",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "soledad pastorutti",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "bundesliga",
-      "traffic": "200+",
       "rank": 10
     }
   ]
