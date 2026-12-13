@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-13T20:00:25Z",
+  "updated": "2026-12-13T20:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "nets - celtics",
+      "name": "berazategui futbol",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "real madrid - osasuna",
-      "traffic": "5000+",
+      "name": "real madrid vs osasuna",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "posiciones de parma fc contra fiorentina",
-      "traffic": "500+",
+      "name": "bengals - chiefs",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "franco mastantuono",
+      "name": "nets - celtics",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "aníbal pachano",
-      "traffic": "200+",
+      "name": "real madrid - osasuna",
+      "traffic": "10000+",
       "rank": 5
     },
     {
-      "name": "napoli - milan",
-      "traffic": "1000+",
+      "name": "posiciones de parma fc contra fiorentina",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "ajax",
+      "name": "aníbal pachano",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "jetsmart",
-      "traffic": "1000+",
+      "name": "franco mastantuono",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "alejandro lerner",
-      "traffic": "200+",
+      "name": "napoli - milan",
+      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "cinemacenter",
-      "traffic": "200+",
+      "name": "ajax",
+      "traffic": "500+",
       "rank": 10
     }
   ]
