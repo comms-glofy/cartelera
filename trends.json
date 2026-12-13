@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-13T11:00:20Z",
+  "updated": "2026-12-13T11:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "pensión no contributiva",
-      "traffic": "100+",
+      "name": "lazio - roma",
+      "traffic": "500+",
       "rank": 1
+    },
+    {
+      "name": "pensión no contributiva",
+      "traffic": "200+",
+      "rank": 2
     },
     {
       "name": "nicolás otamendi",
       "traffic": "5000+",
-      "rank": 2
-    },
-    {
-      "name": "miguel fontes",
-      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "weather",
-      "traffic": "200+",
+      "name": "miguel fontes",
+      "traffic": "500+",
       "rank": 4
+    },
+    {
+      "name": "weather",
+      "traffic": "500+",
+      "rank": 5
+    },
+    {
+      "name": "rj mitte",
+      "traffic": "100+",
+      "rank": 6
     },
     {
       "name": "sorteo loto plus",
       "traffic": "200+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "lluvia de estrellas gemínidas",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "santa lucia",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "clima rosario",
-      "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "trail blazers - hawks",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "hola",
+      "name": "clima rosario",
       "traffic": "1000+",
       "rank": 10
     }
