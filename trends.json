@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-13T16:30:16Z",
+  "updated": "2026-12-13T17:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "parma - fiorentina",
+      "name": "bayern munich",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "hoffenheim - bayern",
-      "traffic": "1000+",
+      "name": "doomsday",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "fenerbahçe - trabzonspor",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "showcase",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "parma - fiorentina",
+      "traffic": "500+",
+      "rank": 5
+    },
+    {
+      "name": "hoffenheim - bayern",
+      "traffic": "2000+",
+      "rank": 6
     },
     {
       "name": "deuda",
       "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "coventry city - aston villa",
-      "traffic": "1000+",
-      "rank": 4
-    },
-    {
-      "name": "rs-28 sarmat",
-      "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "marcos galperin",
-      "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "sergio pérez",
-      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "groningen - feyenoord",
-      "traffic": "100+",
+      "name": "coventry city - aston villa",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "fecha de cobro jubilados diciembre 2026",
+      "name": "rs-28 sarmat",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "atletico madrid",
-      "traffic": "200+",
+      "name": "marcos galperin",
+      "traffic": "100+",
       "rank": 10
     }
   ]
