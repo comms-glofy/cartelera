@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-13T21:00:19Z",
+  "updated": "2026-12-13T21:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "inteligencia artificial",
-      "traffic": "100+",
+      "name": "clima tucuman",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "manchester united vs",
-      "traffic": "100+",
+      "name": "nfl",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "ssc napoli contra ac milan",
-      "traffic": "200+",
+      "name": "pronostico tucuman",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "arsenal de sarandi",
+      "name": "colo-colo - u. de chile",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "porto - estrela amadora",
+      "name": "thunder - raptors",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "miami",
-      "traffic": "100+",
+      "name": "inteligencia artificial",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "pronóstico del tiempo",
-      "traffic": "10000+",
+      "name": "claudio echeverri",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "milan",
-      "traffic": "500+",
+      "name": "manchester united vs",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "lyon fc",
-      "traffic": "100+",
+      "name": "ssc napoli contra ac milan",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "augsburger",
-      "traffic": "100+",
+      "name": "porto - estrela amadora",
+      "traffic": "500+",
       "rank": 10
     }
   ]
