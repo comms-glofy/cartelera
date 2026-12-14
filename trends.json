@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14T16:30:17Z",
+  "updated": "2026-12-14T17:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "facundo pieres",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
       "name": "asignación universal por hijo",
       "traffic": "2000+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "china",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "dólar blue",
       "traffic": "5000+",
-      "rank": 3
-    },
-    {
-      "name": "autódromo",
-      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "desinfección",
+      "name": "autódromo",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "marina calabró",
-      "traffic": "500+",
+      "name": "desinfección",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "g20",
+      "name": "marina calabró",
       "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "supermercado",
+      "name": "g20",
       "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "islas malvinas",
-      "traffic": "1000+",
+      "name": "supermercado",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "el territorio",
-      "traffic": "200+",
+      "name": "islas malvinas",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
