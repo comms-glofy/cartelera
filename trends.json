@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14T21:30:15Z",
+  "updated": "2026-12-14T22:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "sarampión",
+      "name": "trambus incendio",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "bruce willis",
+      "name": "raoni metuktire",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "tottenham",
-      "traffic": "500+",
+      "name": "clima santa rosa",
+      "traffic": "100+",
       "rank": 3
+    },
+    {
+      "name": "ferrari",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "haakon viii de noruega",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "sarampión",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "bruce willis",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "valor dolar blue",
+      "traffic": "10000+",
+      "rank": 8
+    },
+    {
+      "name": "tottenham",
+      "traffic": "1000+",
+      "rank": 9
     },
     {
       "name": "benfica vs",
       "traffic": "200+",
-      "rank": 4
-    },
-    {
-      "name": "detención",
-      "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "cronograma",
-      "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "juventus",
-      "traffic": "1000+",
-      "rank": 7
-    },
-    {
-      "name": "hull city",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "nelson vivas",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "benfica - braga",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
