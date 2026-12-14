@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14T15:00:25Z",
+  "updated": "2026-12-14T15:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "el territorio",
+      "name": "desinfección",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "matías biscay",
-      "traffic": "500+",
+      "name": "marina calabró",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "dólar blue hoy",
-      "traffic": "2000+",
+      "name": "supermercado",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "ipc noviembre 2026",
-      "traffic": "100+",
+      "name": "islas malvinas",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "carlos presti",
-      "traffic": "200+",
+      "name": "g20",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "jabes saralegui",
-      "traffic": "500+",
+      "name": "el territorio",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "edinson cavani",
+      "name": "matías biscay",
       "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "dalma maradona",
-      "traffic": "500+",
+      "name": "dólar blue hoy",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "oscar casas",
+      "name": "entradas river belgrano",
       "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "calendario 2027",
-      "traffic": "1000+",
+      "name": "ipc noviembre 2026",
+      "traffic": "100+",
       "rank": 10
     }
   ]
