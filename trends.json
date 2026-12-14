@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14T18:30:16Z",
+  "updated": "2026-12-14T19:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "justicia",
+      "traffic": "1000+",
+      "rank": 1
+    },
+    {
       "name": "pronostico la plata",
       "traffic": "100+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "hatchback",
       "traffic": "200+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "clima plata",
       "traffic": "100+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "campo de hielo sur",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "atalanta",
-      "traffic": "200+",
-      "rank": 5
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "noba",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "detective",
-      "traffic": "200+",
-      "rank": 7
+      "traffic": "500+",
+      "rank": 8
     },
     {
       "name": "di carlo",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "primera división",
       "traffic": "10000+",
-      "rank": 9
-    },
-    {
-      "name": "utn",
-      "traffic": "200+",
       "rank": 10
     }
   ]
