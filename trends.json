@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T07:30:17Z",
+  "updated": "2026-12-14T08:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -34,23 +34,23 @@
       "rank": 6
     },
     {
-      "name": "liga mx",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
       "name": "packers - bills",
-      "traffic": "500+",
-      "rank": 8
+      "traffic": "100+",
+      "rank": 7
     },
     {
       "name": "río limay",
       "traffic": "100+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "kings - pelicans",
       "traffic": "500+",
+      "rank": 9
+    },
+    {
+      "name": "tuli",
+      "traffic": "200+",
       "rank": 10
     }
   ]
