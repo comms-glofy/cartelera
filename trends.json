@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14T20:00:26Z",
+  "updated": "2026-12-14T20:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "benfica - braga",
-      "traffic": "200+",
+      "name": "cronograma",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "profesor",
-      "traffic": "100+",
+      "name": "juventus",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "quiniela matutina",
+      "name": "hull city",
       "traffic": "200+",
       "rank": 3
     },
     {
+      "name": "nelson vivas",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "benfica - braga",
+      "traffic": "500+",
+      "rank": 5
+    },
+    {
+      "name": "profesor",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "quiniela matutina",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
       "name": "rcd espanyol - celta de vigo",
       "traffic": "10000+",
-      "rank": 4
+      "rank": 8
     },
     {
       "name": "inflacion noviembre 2026",
       "traffic": "200+",
-      "rank": 5
+      "rank": 9
     },
     {
       "name": "ciberataque",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "juventus - monza",
-      "traffic": "2000+",
-      "rank": 7
-    },
-    {
-      "name": "atalanta contra genoa",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "milo j river",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "quinielas de hoy",
-      "traffic": "200+",
       "rank": 10
     }
   ]
