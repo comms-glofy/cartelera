@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-14T05:30:20Z",
+  "updated": "2026-12-14T06:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
       "name": "instagram",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "rank": 1
     },
     {
       "name": "hola",
-      "traffic": "200+",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "se cayó whatsapp",
-      "traffic": "2000+",
+      "name": "se cayo instagram",
+      "traffic": "5000+",
       "rank": 3
     },
     {
@@ -25,7 +25,7 @@
     },
     {
       "name": "afganistán",
-      "traffic": "200+",
+      "traffic": "500+",
       "rank": 5
     },
     {
@@ -34,23 +34,23 @@
       "rank": 6
     },
     {
-      "name": "cruz azul",
-      "traffic": "1000+",
-      "rank": 7
-    },
-    {
       "name": "packers - bills",
-      "traffic": "100+",
-      "rank": 8
+      "traffic": "500+",
+      "rank": 7
     },
     {
       "name": "río limay",
       "traffic": "100+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "kings - pelicans",
       "traffic": "500+",
+      "rank": 9
+    },
+    {
+      "name": "tuli",
+      "traffic": "200+",
       "rank": 10
     }
   ]
