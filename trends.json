@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14T15:30:22Z",
+  "updated": "2026-12-14T16:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "dólar blue",
+      "traffic": "5000+",
+      "rank": 1
+    },
+    {
+      "name": "autódromo",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
       "name": "desinfección",
       "traffic": "100+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "marina calabró",
       "traffic": "200+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "supermercado",
       "traffic": "200+",
-      "rank": 3
-    },
-    {
-      "name": "islas malvinas",
-      "traffic": "500+",
-      "rank": 4
-    },
-    {
-      "name": "g20",
-      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "el territorio",
+      "name": "g20",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "matías biscay",
+      "name": "islas malvinas",
       "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "dólar blue hoy",
-      "traffic": "2000+",
+      "name": "el territorio",
+      "traffic": "200+",
       "rank": 8
+    },
+    {
+      "name": "matías biscay",
+      "traffic": "1000+",
+      "rank": 9
     },
     {
       "name": "entradas river belgrano",
       "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "ipc noviembre 2026",
-      "traffic": "100+",
       "rank": 10
     }
   ]
