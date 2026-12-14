@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-14T13:00:21Z",
+  "updated": "2026-12-14T13:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "oscar casas",
-      "traffic": "500+",
+      "name": "caída whatsapp",
+      "traffic": "5000+",
       "rank": 1
     },
     {
-      "name": "calendario 2027",
+      "name": "dalma maradona",
       "traffic": "200+",
       "rank": 2
     },
     {
+      "name": "oscar casas",
+      "traffic": "500+",
+      "rank": 3
+    },
+    {
+      "name": "calendario 2027",
+      "traffic": "500+",
+      "rank": 4
+    },
+    {
       "name": "fred vasseur",
       "traffic": "200+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "dick van dyke",
       "traffic": "100+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "propiedad privada",
       "traffic": "500+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "what",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "trambus recorrido",
-      "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "abc",
       "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "mdz",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "al leong",
+      "name": "mdz",
       "traffic": "100+",
       "rank": 10
     }
