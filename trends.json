@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14T18:00:20Z",
+  "updated": "2026-12-14T18:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "atalanta",
-      "traffic": "200+",
+      "name": "pronostico la plata",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "noba",
-      "traffic": "100+",
+      "name": "hatchback",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "detective",
-      "traffic": "200+",
+      "name": "clima plata",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "di carlo",
+      "name": "campo de hielo sur",
       "traffic": "100+",
       "rank": 4
     },
     {
+      "name": "atalanta",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "noba",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "detective",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "di carlo",
+      "traffic": "100+",
+      "rank": 8
+    },
+    {
       "name": "primera división",
       "traffic": "10000+",
-      "rank": 5
+      "rank": 9
     },
     {
       "name": "utn",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "mayorista",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "mick jagger",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "diego milito",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "testaferro",
-      "traffic": "100+",
       "rank": 10
     }
   ]
