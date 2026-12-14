@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14T22:00:23Z",
+  "updated": "2026-12-14T22:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "trambus incendio",
+      "name": "alerta roja",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "raoni metuktire",
-      "traffic": "200+",
+      "name": "claudio echeverri",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "clima santa rosa",
+      "name": "secretaría de inteligencia",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "ferrari",
-      "traffic": "100+",
+      "name": "raoni metuktire",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "haakon viii de noruega",
+      "name": "ferrari",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "sarampión",
-      "traffic": "200+",
+      "name": "clima santa rosa",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "bruce willis",
-      "traffic": "200+",
+      "name": "haakon viii de noruega",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "valor dolar blue",
-      "traffic": "10000+",
+      "name": "monza fc",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "tottenham",
-      "traffic": "1000+",
+      "name": "sarampión",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "benfica vs",
-      "traffic": "200+",
+      "name": "bruce willis",
+      "traffic": "500+",
       "rank": 10
     }
   ]
