@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14T14:30:26Z",
+  "updated": "2026-12-14T15:00:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "el territorio",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
+      "name": "matías biscay",
+      "traffic": "500+",
+      "rank": 2
+    },
+    {
       "name": "dólar blue hoy",
       "traffic": "2000+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "ipc noviembre 2026",
       "traffic": "100+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "carlos presti",
       "traffic": "200+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "jabes saralegui",
       "traffic": "500+",
-      "rank": 4
-    },
-    {
-      "name": "edinson cavani",
-      "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "dalma maradona",
-      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "oscar casas",
+      "name": "edinson cavani",
       "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "calendario 2027",
+      "name": "dalma maradona",
       "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "fred vasseur",
+      "name": "oscar casas",
       "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "dick van dyke",
-      "traffic": "200+",
+      "name": "calendario 2027",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
