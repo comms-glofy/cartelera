@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14T09:30:19Z",
+  "updated": "2026-12-14T10:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "clima",
+      "traffic": "100000+",
+      "rank": 1
+    },
+    {
+      "name": "weather",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "el tiempo hoy",
+      "traffic": "2000+",
+      "rank": 3
+    },
+    {
       "name": "aguinaldo",
       "traffic": "1000+",
-      "rank": 1
+      "rank": 4
     },
     {
       "name": "pronostico cordoba",
       "traffic": "100+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "clima de hoy",
       "traffic": "100+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "instagram",
       "traffic": "5000+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "hola",
       "traffic": "500+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "se cayo instagram",
       "traffic": "5000+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "fast",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "clima bahia blanca",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "afganistán",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "ruta nacional 20",
-      "traffic": "500+",
       "rank": 10
     }
   ]
