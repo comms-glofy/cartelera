@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14T21:00:21Z",
+  "updated": "2026-12-14T21:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "tottenham",
-      "traffic": "500+",
+      "name": "sarampión",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "detención",
+      "name": "bruce willis",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "benfica vs",
-      "traffic": "100+",
+      "name": "tottenham",
+      "traffic": "500+",
       "rank": 3
+    },
+    {
+      "name": "benfica vs",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "detención",
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "cronograma",
       "traffic": "100+",
-      "rank": 4
-    },
-    {
-      "name": "juventus",
-      "traffic": "500+",
-      "rank": 5
-    },
-    {
-      "name": "hull city",
-      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "nelson vivas",
-      "traffic": "100+",
+      "name": "juventus",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "benfica - braga",
-      "traffic": "1000+",
+      "name": "hull city",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "profesor",
+      "name": "nelson vivas",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "quiniela matutina",
-      "traffic": "200+",
+      "name": "benfica - braga",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
