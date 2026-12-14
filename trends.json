@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14T03:00:19Z",
+  "updated": "2026-12-14T03:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "liga mx",
-      "traffic": "200+",
-      "rank": 1
-    },
-    {
       "name": "río limay",
       "traffic": "100+",
-      "rank": 2
+      "rank": 1
     },
     {
       "name": "packers - bills",
       "traffic": "100+",
-      "rank": 3
+      "rank": 2
     },
     {
       "name": "tuli",
       "traffic": "200+",
-      "rank": 4
+      "rank": 3
     },
     {
       "name": "kings - pelicans",
       "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "san antonio spurs",
-      "traffic": "100+",
-      "rank": 6
+      "rank": 4
     },
     {
       "name": "ángel di maría",
-      "traffic": "5000+",
-      "rank": 7
+      "traffic": "1000+",
+      "rank": 5
     },
     {
       "name": "gastón ávila",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "vicky sauze",
-      "traffic": "100+",
-      "rank": 9
+      "traffic": "200+",
+      "rank": 6
     },
     {
       "name": "adrian suar",
       "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "vicky sauze",
+      "traffic": "100+",
+      "rank": 8
+    },
+    {
+      "name": "mendoza",
+      "traffic": "500+",
+      "rank": 9
+    },
+    {
+      "name": "inundación",
+      "traffic": "100+",
       "rank": 10
     }
   ]
