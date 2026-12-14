@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14T03:30:17Z",
+  "updated": "2026-12-14T04:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "río limay",
-      "traffic": "100+",
+      "name": "colo-colo contra u. de chile",
+      "traffic": "2000+",
       "rank": 1
     },
     {
-      "name": "packers - bills",
+      "name": "afganistán",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "tuli",
+      "name": "ruta nacional 20",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "kings - pelicans",
-      "traffic": "200+",
+      "name": "río limay",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "ángel di maría",
-      "traffic": "1000+",
+      "name": "packers - bills",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "gastón ávila",
+      "name": "kings - pelicans",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "adrian suar",
+      "name": "tuli",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "vicky sauze",
-      "traffic": "100+",
+      "name": "ángel di maría",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "mendoza",
-      "traffic": "500+",
+      "name": "gastón ávila",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "inundación",
-      "traffic": "100+",
+      "name": "adrian suar",
+      "traffic": "200+",
       "rank": 10
     }
   ]
