@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14T16:00:22Z",
+  "updated": "2026-12-14T16:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "dólar blue",
-      "traffic": "5000+",
+      "name": "asignación universal por hijo",
+      "traffic": "2000+",
       "rank": 1
     },
     {
-      "name": "autódromo",
+      "name": "china",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "desinfección",
-      "traffic": "100+",
+      "name": "dólar blue",
+      "traffic": "5000+",
       "rank": 3
     },
     {
-      "name": "marina calabró",
-      "traffic": "200+",
+      "name": "autódromo",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "supermercado",
+      "name": "desinfección",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "g20",
-      "traffic": "200+",
+      "name": "marina calabró",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "islas malvinas",
+      "name": "g20",
       "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "el territorio",
-      "traffic": "200+",
+      "name": "supermercado",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "matías biscay",
+      "name": "islas malvinas",
       "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "entradas river belgrano",
-      "traffic": "500+",
+      "name": "el territorio",
+      "traffic": "200+",
       "rank": 10
     }
   ]
