@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14T00:30:18Z",
+  "updated": "2026-12-14T01:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "cotización",
-      "traffic": "1000+",
+      "name": "las leonas hoy",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "universitario vs alianza lima",
+      "name": "otan",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "clima para amanhã",
-      "traffic": "200+",
+      "name": "las leonas",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "fc porto contra estrela amadora",
-      "traffic": "500+",
+      "name": "cotización",
+      "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "empleado público",
-      "traffic": "500+",
+      "name": "clima para amanhã",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "weather tomorrow",
-      "traffic": "500+",
+      "name": "empleado público",
+      "traffic": "1000+",
       "rank": 6
     },
     {
       "name": "malcom braida",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 7
+    },
+    {
+      "name": "weather tomorrow",
+      "traffic": "500+",
+      "rank": 8
     },
     {
       "name": "eclipse solar anular",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "spurs - clippers",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "santa fe - bucaramanga",
-      "traffic": "500+",
+      "name": "spurs - clippers",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
