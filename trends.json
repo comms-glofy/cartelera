@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-14T23:00:22Z",
+  "updated": "2026-12-14T23:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "juan román riquelme",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
+      "name": "u. católica - everton",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
       "name": "posiciones de benfica contra sporting clube de braga",
       "traffic": "1000+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "alpine f1 team",
       "traffic": "500+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "axel kicillof",
       "traffic": "200+",
-      "rank": 3
-    },
-    {
-      "name": "tasa de interés",
-      "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "tini stoessel",
       "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "alerta roja",
-      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "claudio echeverri",
+      "name": "tasa de interés",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "secretaría de inteligencia",
-      "traffic": "100+",
+      "name": "alerta roja",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "raoni metuktire",
-      "traffic": "500+",
+      "name": "claudio echeverri",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "ferrari",
+      "name": "secretaría de inteligencia",
       "traffic": "200+",
       "rank": 10
     }
