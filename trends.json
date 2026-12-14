@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14T12:00:19Z",
+  "updated": "2026-12-14T12:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "propiedad privada",
+      "name": "calendario 2027",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "trambus recorrido",
+      "name": "dick van dyke",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "abc",
-      "traffic": "500+",
+      "name": "instagram whatsapp",
+      "traffic": "5000+",
       "rank": 3
     },
     {
-      "name": "whatsapp instagram",
-      "traffic": "5000+",
+      "name": "fred vasseur",
+      "traffic": "100+",
       "rank": 4
+    },
+    {
+      "name": "propiedad privada",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "what",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "trambus recorrido",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "abc",
+      "traffic": "1000+",
+      "rank": 8
     },
     {
       "name": "mdz",
       "traffic": "100+",
-      "rank": 5
+      "rank": 9
     },
     {
       "name": "al leong",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "misionesonline",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "diario de cuyo",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "clima tandil",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "clima",
-      "traffic": "100000+",
       "rank": 10
     }
   ]
