@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-15T16:00:27Z",
+  "updated": "2026-12-15T16:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "tasa",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
+      "name": "silla",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
       "name": "negra vernaci",
       "traffic": "200+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "transporte público",
       "traffic": "500+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "iphone",
-      "traffic": "1000+",
-      "rank": 3
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "revalorización de las pensiones en españa",
       "traffic": "100+",
-      "rank": 4
-    },
-    {
-      "name": "aeropuerto internacional john f kennedy",
-      "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "ferrocarril",
-      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "cenat",
+      "name": "aeropuerto internacional john f kennedy",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "skydive",
-      "traffic": "200+",
+      "name": "ferrocarril",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "ipc noviembre 2026",
+      "name": "cenat",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "luis ventura",
-      "traffic": "1000+",
+      "name": "skydive",
+      "traffic": "200+",
       "rank": 10
     }
   ]
