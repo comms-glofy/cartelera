@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-15T03:00:21Z",
+  "updated": "2026-12-15T03:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "lakers - pelicans",
-      "traffic": "200+",
+      "name": "jazz - timberwolves",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "cedric coward",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "lakers - pelicans",
+      "traffic": "500+",
+      "rank": 3
     },
     {
       "name": "mavericks - bucks",
       "traffic": "100+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "maru botana",
       "traffic": "200+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "clima junin",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "tuli",
       "traffic": "500+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "rockets - knicks",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "karina mazzocco",
-      "traffic": "1000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "penélope cruz",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "hugo ibarra",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "hernan drago",
-      "traffic": "200+",
+      "name": "karina mazzocco",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
