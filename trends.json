@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-15T02:30:16Z",
+  "updated": "2026-12-15T03:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "maru botana",
+      "name": "lakers - pelicans",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "clima junin",
-      "traffic": "200+",
+      "name": "mavericks - bucks",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "rockets - knicks",
+      "name": "maru botana",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "tuli",
+      "name": "clima junin",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "karina mazzocco",
-      "traffic": "1000+",
+      "name": "tuli",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "penélope cruz",
-      "traffic": "100+",
+      "name": "rockets - knicks",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "hugo ibarra",
-      "traffic": "100+",
+      "name": "karina mazzocco",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "hernan drago",
-      "traffic": "100+",
+      "name": "penélope cruz",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "bulls - heat",
+      "name": "hugo ibarra",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "alerta meteorológica",
-      "traffic": "2000+",
+      "name": "hernan drago",
+      "traffic": "200+",
       "rank": 10
     }
   ]
