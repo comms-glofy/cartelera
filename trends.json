@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-15T15:00:20Z",
+  "updated": "2026-12-15T15:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "skydive",
+      "name": "ferrocarril",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "ipc noviembre 2026",
-      "traffic": "200+",
+      "name": "aeropuerto internacional john f kennedy",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "luis ventura",
-      "traffic": "500+",
+      "name": "cenat",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "proyecto",
+      "name": "skydive",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "efectivo sí",
-      "traffic": "100+",
+      "name": "ipc noviembre 2026",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "entradas xuxa",
+      "name": "luis ventura",
       "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "jugador de fútbol",
+      "name": "proyecto",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "retatrutide",
-      "traffic": "500+",
+      "name": "efectivo sí",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "ejército",
-      "traffic": "500+",
+      "name": "entradas xuxa",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "15 de diciembre que se celebra",
-      "traffic": "200+",
+      "name": "jugador de fútbol",
+      "traffic": "500+",
       "rank": 10
     }
   ]
