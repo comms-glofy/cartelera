@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-15T01:00:18Z",
+  "updated": "2026-12-15T01:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "camión",
-      "traffic": "200+",
+      "name": "bulls - heat",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "tiago palacios",
-      "traffic": "100+",
+      "name": "alerta meteorológica",
+      "traffic": "1000+",
       "rank": 2
     },
     {
-      "name": "tribunal superior de justicia",
-      "traffic": "100+",
+      "name": "la cámpora",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "celtics - wizards",
+      "name": "mariano werner",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "nasa",
-      "traffic": "200+",
+      "name": "sergio jalfin",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "avengers doomsday",
-      "traffic": "200+",
+      "name": "hornets - raptors",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "grizzlies - warriors",
-      "traffic": "200+",
+      "name": "lorena villaverde",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "nicolás maduro",
-      "traffic": "100+",
+      "name": "camión",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "doomsday",
-      "traffic": "200+",
+      "name": "tiago palacios",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "magic - 76ers",
-      "traffic": "200+",
+      "name": "tribunal superior de justicia",
+      "traffic": "100+",
       "rank": 10
     }
   ]
