@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-15T23:00:24Z",
+  "updated": "2026-12-15T23:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "ezequiel cannavo",
-      "traffic": "100+",
+      "name": "mastantuono",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "s&p 500",
+      "name": "ezequiel cannavo",
       "traffic": "100+",
       "rank": 2
     },
     {
+      "name": "s&p 500",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
       "name": "carla vizzotti",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "mariska hargitay",
       "traffic": "100+",
-      "rank": 4
-    },
-    {
-      "name": "playstation 5",
-      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "alejandro garnacho",
+      "name": "licencia",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "pami",
-      "traffic": "2000+",
+      "name": "playstation 5",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "copa italia",
-      "traffic": "200+",
+      "name": "alejandro garnacho",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "estadio river plate milo j",
+      "name": "joão cancelo",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "aerolínea",
-      "traffic": "100+",
+      "name": "pami",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
