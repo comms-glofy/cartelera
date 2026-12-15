@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-15T10:30:14Z",
+  "updated": "2026-12-15T11:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "estado de inundación cerca de río paraná",
-      "traffic": "200+",
+      "name": "herencia",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "leonardo ponzio",
+      "name": "clima bahia blanca",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "la gaceta",
-      "traffic": "100+",
+      "name": "estado de inundación cerca de río paraná",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "clima tucuman",
+      "name": "leonardo ponzio",
       "traffic": "200+",
       "rank": 4
     },
     {
+      "name": "ips aguinaldo",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "la gaceta",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "clima tucuman",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
       "name": "empresario",
       "traffic": "500+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "juicio",
       "traffic": "500+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "brandon williams",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "jazz - timberwolves",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "cedric coward",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "lakers - pelicans",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
