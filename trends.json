@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-15T10:00:25Z",
+  "updated": "2026-12-15T10:30:14Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima tucuman",
-      "traffic": "100+",
+      "name": "estado de inundación cerca de río paraná",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "empresario",
+      "name": "leonardo ponzio",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "juicio",
-      "traffic": "200+",
+      "name": "la gaceta",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "jazz - timberwolves",
+      "name": "clima tucuman",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "cedric coward",
+      "name": "empresario",
       "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "lakers - pelicans",
-      "traffic": "2000+",
+      "name": "juicio",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "mavericks - bucks",
-      "traffic": "200+",
+      "name": "brandon williams",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "maru botana",
+      "name": "jazz - timberwolves",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "clima junin",
-      "traffic": "200+",
+      "name": "cedric coward",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "rockets - knicks",
-      "traffic": "500+",
+      "name": "lakers - pelicans",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
