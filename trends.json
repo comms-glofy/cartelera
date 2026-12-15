@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-15T11:07:50Z",
+  "updated": "2026-12-15T11:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "saeta",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
       "name": "sergio jalfin meteorologo",
       "traffic": "500+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "herencia",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "clima bahia blanca",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "estado de inundación cerca de río paraná",
       "traffic": "500+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "leonardo ponzio",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "ips aguinaldo",
-      "traffic": "100+",
-      "rank": 6
+      "traffic": "200+",
+      "rank": 7
     },
     {
       "name": "la gaceta",
       "traffic": "100+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "clima tucuman",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "empresario",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "juicio",
-      "traffic": "500+",
+      "name": "empresario",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
