@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-15T17:30:13Z",
+  "updated": "2026-12-15T18:00:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "al-ahli saudi - al-ettifaq",
-      "traffic": "200+",
+      "name": "zamora - real betis",
+      "traffic": "500+",
       "rank": 1
+    },
+    {
+      "name": "tagliafico",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "enzo copetti",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "copa del rey",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "15 de diciembre",
+      "traffic": "2000+",
+      "rank": 5
     },
     {
       "name": "mariana fabbiani",
       "traffic": "200+",
-      "rank": 2
+      "rank": 6
+    },
+    {
+      "name": "al-ahli saudi - al-ettifaq",
+      "traffic": "200+",
+      "rank": 7
     },
     {
       "name": "corrientes",
       "traffic": "2000+",
-      "rank": 3
+      "rank": 8
     },
     {
       "name": "tini stoessel",
       "traffic": "1000+",
-      "rank": 4
+      "rank": 9
     },
     {
       "name": "trofeo de campeones de la superliga argentina",
       "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "efl cup",
-      "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "from",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "infobae méxico",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "ulises bueno como yo nadie te ha amado",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "clorinda",
-      "traffic": "200+",
       "rank": 10
     }
   ]
