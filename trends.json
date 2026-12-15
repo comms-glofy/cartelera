@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-15T19:30:15Z",
+  "updated": "2026-12-15T20:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "manchester city - bradford",
-      "traffic": "2000+",
+      "name": "chofer",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "real zaragoza - barcelona",
-      "traffic": "2000+",
+      "name": "iphone duo",
+      "traffic": "500+",
       "rank": 2
+    },
+    {
+      "name": "tigo sports",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "real zaragoza - barcelona",
+      "traffic": "10000+",
+      "rank": 4
+    },
+    {
+      "name": "manchester city - bradford",
+      "traffic": "10000+",
+      "rank": 5
     },
     {
       "name": "paro ate aeropuertos argentina",
       "traffic": "200+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "milo j entradas",
       "traffic": "100+",
-      "rank": 4
-    },
-    {
-      "name": "jugador más valioso de la major league soccer",
-      "traffic": "500+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "alejandro sanz",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "diego hernán martínez",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "trofeo de campeones de primera división",
-      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "malaga cf",
-      "traffic": "100+",
+      "name": "jugador más valioso de la major league soccer",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "indec",
-      "traffic": "2000+",
+      "name": "diego hernán martínez",
+      "traffic": "500+",
       "rank": 10
     }
   ]
