@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-15T21:30:16Z",
+  "updated": "2026-12-15T22:00:28Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "apross",
+      "name": "gabriel jesus",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "crédito",
-      "traffic": "200+",
+      "name": "apross",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "crédito",
+      "traffic": "500+",
+      "rank": 3
     },
     {
       "name": "ander herrera",
       "traffic": "100+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "juana repetto",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "club social y deportivo madryn",
-      "traffic": "100+",
-      "rank": 5
+      "traffic": "200+",
+      "rank": 6
     },
     {
       "name": "temporada 2027 de fórmula 1",
       "traffic": "500+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "cartagena - sevilla",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "tan biónica",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "frank darío kudelka",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "antequera - villarreal",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
