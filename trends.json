@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-15T12:00:17Z",
+  "updated": "2026-12-15T12:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "15 de diciembre que se celebra",
+      "name": "ejército",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "latam",
+      "name": "15 de diciembre que se celebra",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "saeta",
+      "name": "latam",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "sergio jalfin meteorologo",
-      "traffic": "500+",
+      "name": "saeta",
+      "traffic": "200+",
       "rank": 4
+    },
+    {
+      "name": "sergio jalfin meteorologo",
+      "traffic": "1000+",
+      "rank": 5
     },
     {
       "name": "herencia",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "clima bahia blanca",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "estado de inundación cerca de río paraná",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "leonardo ponzio",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "ips aguinaldo",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "la gaceta",
-      "traffic": "100+",
+      "name": "ips aguinaldo",
+      "traffic": "500+",
       "rank": 10
     }
   ]
