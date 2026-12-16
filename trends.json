@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-16T22:00:15Z",
+  "updated": "2026-12-16T22:30:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "wanda nara",
-      "traffic": "500+",
+      "name": "deportivo la coruña",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "santiago vázquez",
+      "name": "jimena barón",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "monja",
+      "name": "girona futbol club contra alavés",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "osasuna",
-      "traffic": "200+",
+      "name": "china",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "paso",
-      "traffic": "200+",
+      "name": "wanda nara",
+      "traffic": "1000+",
       "rank": 5
     },
     {
-      "name": "clima necochea",
+      "name": "santiago vázquez",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "sporting lisboa - atlético clube de portugal",
+      "name": "monja",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "china suárez",
-      "traffic": "10000+",
+      "name": "paso",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "liverpool fc contra afc bournemouth",
-      "traffic": "1000+",
+      "name": "clima necochea",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "el niño",
-      "traffic": "5000+",
+      "name": "sporting lisboa - atlético clube de portugal",
+      "traffic": "200+",
       "rank": 10
     }
   ]
