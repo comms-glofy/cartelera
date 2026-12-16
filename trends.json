@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-16T17:00:19Z",
+  "updated": "2026-12-16T17:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "puerta de hierro",
-      "traffic": "100+",
+      "name": "tevez",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "natalia de la sota",
+      "name": "rodrigo battaglia",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "escuela",
+      "name": "nacho viale",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "marcela tinayre",
+      "name": "primera división de arabia saudita",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "culturismo",
+      "name": "river camp",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "psg",
-      "traffic": "2000+",
+      "name": "puerta de hierro",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "mirtha legrand",
-      "traffic": "1000+",
+      "name": "natalia de la sota",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "dazn",
-      "traffic": "500+",
+      "name": "escuela",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "salario mínimo",
-      "traffic": "100+",
+      "name": "culturismo",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "swap",
-      "traffic": "200+",
+      "name": "psg",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
