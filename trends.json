@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-16T18:00:19Z",
+  "updated": "2026-12-16T18:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "reus fcr - real sociedad",
-      "traffic": "200+",
+      "name": "posiciones de al feiha contra al-nassr",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "girona - alavés",
-      "traffic": "500+",
+      "name": "clima en córdoba",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "zap whatsapp",
+      "name": "atrapados reality",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "josé antonio kast",
+      "name": "gvvv - feyenoord",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "franco colapinto",
-      "traffic": "1000+",
+      "name": "reus fcr - real sociedad",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "al nassr",
-      "traffic": "500+",
+      "name": "girona - alavés",
+      "traffic": "1000+",
       "rank": 6
+    },
+    {
+      "name": "zap whatsapp",
+      "traffic": "100+",
+      "rank": 7
+    },
+    {
+      "name": "josé antonio kast",
+      "traffic": "100+",
+      "rank": 8
+    },
+    {
+      "name": "al nassr",
+      "traffic": "1000+",
+      "rank": 9
     },
     {
       "name": "nueva york",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "chile",
-      "traffic": "5000+",
-      "rank": 8
-    },
-    {
-      "name": "tevez",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "rodrigo battaglia",
-      "traffic": "100+",
       "rank": 10
     }
   ]
