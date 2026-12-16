@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-16T02:30:14Z",
+  "updated": "2026-12-16T03:00:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "marta fort",
-      "traffic": "200+",
+      "name": "buque de guerra",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "adolfo cambiaso",
+      "name": "cirujano",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "fondo monetario internacional",
-      "traffic": "100+",
+      "name": "pedro alfonso",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "quiniela de tucuman",
-      "traffic": "2000+",
+      "name": "adolfo cambiaso",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "diego bollo apross",
-      "traffic": "500+",
+      "name": "marta fort",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "gustavo del prete",
+      "name": "fondo monetario internacional",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "justicia",
+      "name": "quiniela de tucuman",
       "traffic": "2000+",
       "rank": 7
     },
     {
-      "name": "poceada chaqueña",
-      "traffic": "1000+",
+      "name": "diego bollo apross",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "universidad de buenos aires",
-      "traffic": "200+",
+      "name": "gustavo del prete",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "sorteo extraordinario de navidad",
-      "traffic": "500+",
+      "name": "poceada chaqueña",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
