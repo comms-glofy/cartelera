@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-16T12:00:26Z",
+  "updated": "2026-12-16T12:30:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "coronavirus",
-      "traffic": "500+",
+      "name": "supermercado",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "clima bahia blanca",
-      "traffic": "100+",
+      "name": "cenat",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "barby franco",
+      "name": "aguinaldo jubilados anses",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "cuando llega",
-      "traffic": "100+",
+      "name": "coronavirus",
+      "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "sofía bonelli",
+      "name": "clima bahia blanca",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "bono",
-      "traffic": "10000+",
+      "name": "barby franco",
+      "traffic": "200+",
       "rank": 6
+    },
+    {
+      "name": "cuando llega",
+      "traffic": "100+",
+      "rank": 7
+    },
+    {
+      "name": "sofía bonelli",
+      "traffic": "200+",
+      "rank": 8
+    },
+    {
+      "name": "bono",
+      "traffic": "20000+",
+      "rank": 9
     },
     {
       "name": "jubilación",
       "traffic": "2000+",
-      "rank": 7
-    },
-    {
-      "name": "lluvia",
-      "traffic": "2000+",
-      "rank": 8
-    },
-    {
-      "name": "videos",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "avengers secret wars",
-      "traffic": "100+",
       "rank": 10
     }
   ]
