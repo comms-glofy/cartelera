@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-16T20:00:15Z",
+  "updated": "2026-12-16T20:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "psv - vitesse",
+      "name": "rayo majadahonda - osasuna",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "nueva zelanda",
+      "name": "sam altman",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "bayern de múnich - barcelona",
-      "traffic": "200+",
+      "name": "club atlético de madrid",
+      "traffic": "1000+",
       "rank": 3
     },
     {
-      "name": "san juan",
+      "name": "sant andreu - valencia c. f.",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "facundo buonanotte",
-      "traffic": "100+",
+      "name": "alerta amarilla",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "liverpool - bournemouth",
-      "traffic": "2000+",
+      "name": "madre",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "napoli - fiorentina",
-      "traffic": "1000+",
+      "name": "psv - vitesse",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "fabiana liuzzi",
+      "name": "nueva zelanda",
       "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "crystal palace - sunderland afc",
-      "traffic": "2000+",
+      "name": "bayern de múnich - barcelona",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "real sociedad",
-      "traffic": "500+",
+      "name": "facundo buonanotte",
+      "traffic": "100+",
       "rank": 10
     }
   ]
