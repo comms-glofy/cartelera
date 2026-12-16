@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-16T21:00:16Z",
+  "updated": "2026-12-16T21:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "carlos tevez",
-      "traffic": "1000+",
+      "name": "monja",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "copa italia",
+      "name": "paso",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "napoli vs",
+      "name": "osasuna",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "arosa sociedad cultural contra atlético de madrid",
-      "traffic": "5000+",
+      "name": "clima necochea",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "general rodríguez",
-      "traffic": "100+",
+      "name": "sporting lisboa - atlético clube de portugal",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "rodolfo d'onofrio",
-      "traffic": "100+",
+      "name": "china suárez",
+      "traffic": "5000+",
       "rank": 6
     },
     {
-      "name": "rayo majadahonda - osasuna",
-      "traffic": "200+",
+      "name": "liverpool fc contra afc bournemouth",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "sam altman",
-      "traffic": "100+",
+      "name": "el niño",
+      "traffic": "5000+",
       "rank": 8
     },
     {
-      "name": "mercado de divisas",
-      "traffic": "1000+",
+      "name": "cr7",
+      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "sant andreu - valencia c. f.",
-      "traffic": "500+",
+      "name": "carlos tevez",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
