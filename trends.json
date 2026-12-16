@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-15T23:30:22Z",
+  "updated": "2026-12-16T00:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "mastantuono",
+      "name": "cinepolis",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "ezequiel cannavo",
+      "name": "misiones",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "s&p 500",
+      "name": "dune 3",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "carla vizzotti",
-      "traffic": "200+",
+      "name": "helicóptero",
+      "traffic": "100+",
       "rank": 4
+    },
+    {
+      "name": "mastantuono",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "ezequiel cannavo",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "s&p 500",
+      "traffic": "100+",
+      "rank": 7
+    },
+    {
+      "name": "carla vizzotti",
+      "traffic": "500+",
+      "rank": 8
     },
     {
       "name": "mariska hargitay",
       "traffic": "100+",
-      "rank": 5
+      "rank": 9
     },
     {
       "name": "licencia",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "playstation 5",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "alejandro garnacho",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "joão cancelo",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "pami",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
