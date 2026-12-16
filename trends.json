@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-16T21:30:15Z",
+  "updated": "2026-12-16T22:00:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "monja",
-      "traffic": "200+",
+      "name": "wanda nara",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "paso",
+      "name": "santiago vázquez",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "osasuna",
-      "traffic": "100+",
+      "name": "monja",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "clima necochea",
-      "traffic": "100+",
+      "name": "osasuna",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "sporting lisboa - atlético clube de portugal",
+      "name": "paso",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "china suárez",
-      "traffic": "5000+",
+      "name": "clima necochea",
+      "traffic": "100+",
       "rank": 6
+    },
+    {
+      "name": "sporting lisboa - atlético clube de portugal",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "china suárez",
+      "traffic": "10000+",
+      "rank": 8
     },
     {
       "name": "liverpool fc contra afc bournemouth",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "el niño",
       "traffic": "5000+",
-      "rank": 8
-    },
-    {
-      "name": "cr7",
-      "traffic": "2000+",
-      "rank": 9
-    },
-    {
-      "name": "carlos tevez",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
