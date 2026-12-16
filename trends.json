@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T10:30:25Z",
+  "updated": "2026-12-16T11:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "bono",
-      "traffic": "2000+",
+      "name": "clima bahia blanca",
+      "traffic": "100+",
       "rank": 1
     },
     {
@@ -14,43 +14,43 @@
       "rank": 2
     },
     {
-      "name": "videos",
-      "traffic": "100+",
+      "name": "lluvia",
+      "traffic": "2000+",
       "rank": 3
     },
     {
-      "name": "avengers secret wars",
+      "name": "videos",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "discapacidad",
-      "traffic": "200+",
+      "name": "avengers secret wars",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "cuantas escenas post creditos tiene avengers doomsday",
+      "name": "discapacidad",
       "traffic": "200+",
       "rank": 6
     },
     {
+      "name": "cuantas escenas post creditos tiene avengers doomsday",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
       "name": "trail blazers - nuggets",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "índice russell 2000",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "zendaya",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "vix index",
-      "traffic": "200+",
+      "name": "hora",
+      "traffic": "100+",
       "rank": 10
     }
   ]
