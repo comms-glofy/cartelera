@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-16T01:00:20Z",
+  "updated": "2026-12-16T01:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "diego bollo apross",
+      "traffic": "500+",
+      "rank": 1
+    },
+    {
+      "name": "justicia",
+      "traffic": "1000+",
+      "rank": 2
+    },
+    {
+      "name": "poceada chaqueña",
+      "traffic": "500+",
+      "rank": 3
+    },
+    {
       "name": "sorteo extraordinario de navidad",
       "traffic": "200+",
-      "rank": 1
+      "rank": 4
     },
     {
       "name": "anthropic",
       "traffic": "200+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "loteria chaqueña",
       "traffic": "200+",
-      "rank": 3
-    },
-    {
-      "name": "quiniela hoy",
-      "traffic": "500+",
-      "rank": 4
-    },
-    {
-      "name": "quiniela nacional nocturna de hoy 21 hs",
-      "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "dune",
-      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "francisco álvarez",
+      "name": "quiniela hoy",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "the walking dead",
+      "name": "quiniela nacional nocturna de hoy 21 hs",
       "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "cavaliers - spurs",
-      "traffic": "500+",
+      "name": "dune",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "talleres vs racing reserva",
-      "traffic": "200+",
+      "name": "francisco álvarez",
+      "traffic": "500+",
       "rank": 10
     }
   ]
