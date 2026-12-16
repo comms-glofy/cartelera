@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-16T14:00:28Z",
+  "updated": "2026-12-16T14:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "jensen huang",
-      "traffic": "100+",
+      "name": "murio orestes lucero",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "16 de diciembre",
-      "traffic": "500+",
+      "name": "clima santa rosa",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "chapadmalal",
-      "traffic": "100+",
+      "name": "manuel adorni",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "asociación bancaria",
+      "name": "jensen huang",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "utedyc",
-      "traffic": "100+",
+      "name": "16 de diciembre",
+      "traffic": "2000+",
       "rank": 5
     },
     {
-      "name": "criticas doomsday",
-      "traffic": "500+",
+      "name": "chapadmalal",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "comisario",
+      "name": "asociación bancaria",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "supermercado",
-      "traffic": "500+",
+      "name": "utedyc",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "cenat",
-      "traffic": "200+",
+      "name": "criticas doomsday",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "lewisuchus",
-      "traffic": "1000+",
+      "name": "comisario",
+      "traffic": "200+",
       "rank": 10
     }
   ]
