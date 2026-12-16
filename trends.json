@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-16T19:00:26Z",
+  "updated": "2026-12-16T19:30:13Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "crystal palace - sunderland afc",
-      "traffic": "200+",
+      "name": "fabiana liuzzi",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "crystal palace - sunderland afc",
+      "traffic": "1000+",
+      "rank": 2
     },
     {
       "name": "real sociedad",
       "traffic": "200+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "neuquén",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "cnrt comisión nacional de regulación del transporte",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "leonardo ponzio",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "posiciones de al feiha contra al-nassr",
-      "traffic": "2000+",
-      "rank": 6
+      "traffic": "5000+",
+      "rank": 7
     },
     {
       "name": "clima en córdoba",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "atrapados reality",
-      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "gvvv - feyenoord",
-      "traffic": "100+",
+      "name": "atrapados reality",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "reus fcr - real sociedad",
-      "traffic": "1000+",
+      "name": "gvvv - feyenoord",
+      "traffic": "200+",
       "rank": 10
     }
   ]
