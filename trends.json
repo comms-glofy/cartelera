@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-16T13:30:24Z",
+  "updated": "2026-12-16T14:00:28Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "asociación bancaria",
-      "traffic": "200+",
+      "name": "jensen huang",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "16 de diciembre",
+      "traffic": "500+",
+      "rank": 2
+    },
+    {
+      "name": "chapadmalal",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "asociación bancaria",
+      "traffic": "100+",
+      "rank": 4
     },
     {
       "name": "utedyc",
       "traffic": "100+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "criticas doomsday",
       "traffic": "500+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "comisario",
       "traffic": "200+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "supermercado",
       "traffic": "500+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "cenat",
       "traffic": "200+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "lewisuchus",
       "traffic": "1000+",
-      "rank": 7
-    },
-    {
-      "name": "daniel rossi",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "coronavirus",
-      "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "clima bahia blanca",
-      "traffic": "100+",
       "rank": 10
     }
   ]
