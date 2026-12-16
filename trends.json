@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-16T08:30:21Z",
+  "updated": "2026-12-16T09:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "lluvia",
-      "traffic": "200+",
+      "name": "jubilación",
+      "traffic": "500+",
       "rank": 1
+    },
+    {
+      "name": "lluvia",
+      "traffic": "500+",
+      "rank": 2
     },
     {
       "name": "avengers secret wars",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "discapacidad",
       "traffic": "100+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "cuantas escenas post creditos tiene avengers doomsday",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "trail blazers - nuggets",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "índice russell 2000",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "américa - once caldas",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "promedio industrial dow jones",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "vix index",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "buque de guerra",
+      "name": "vix index",
       "traffic": "200+",
       "rank": 10
     }
