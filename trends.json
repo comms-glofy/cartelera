@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-16T16:30:15Z",
+  "updated": "2026-12-16T17:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "culturismo",
+      "name": "puerta de hierro",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "psg",
-      "traffic": "1000+",
+      "name": "natalia de la sota",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "mirtha legrand",
-      "traffic": "500+",
+      "name": "escuela",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "dazn",
-      "traffic": "500+",
+      "name": "marcela tinayre",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "salario mínimo",
+      "name": "culturismo",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "swap",
-      "traffic": "100+",
+      "name": "psg",
+      "traffic": "2000+",
       "rank": 6
     },
     {
-      "name": "robert downey jr",
-      "traffic": "100+",
+      "name": "mirtha legrand",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "anna del boca",
-      "traffic": "100+",
+      "name": "dazn",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "alejandro riquelme",
-      "traffic": "200+",
+      "name": "salario mínimo",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "instituto superior de arte del teatro colón",
-      "traffic": "100+",
+      "name": "swap",
+      "traffic": "200+",
       "rank": 10
     }
   ]
