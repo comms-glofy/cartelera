@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-17T00:00:19Z",
+  "updated": "2026-12-17T00:30:13Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "tiempo de mañana",
-      "traffic": "200000+",
+      "name": "raptors - spurs",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "susana giménez",
+      "name": "celtics - wizards",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "weather tomorrow",
-      "traffic": "500+",
+      "name": "clima para amanhã",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "reforma electoral diputados",
-      "traffic": "500+",
+      "name": "tiempo de mañana",
+      "traffic": "200000+",
       "rank": 4
     },
     {
-      "name": "pacers - warriors",
+      "name": "susana giménez",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "robo",
-      "traffic": "200+",
+      "name": "weather tomorrow",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "peter thiel",
+      "name": "siria",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "río uruguay",
-      "traffic": "100+",
+      "name": "pacers - warriors",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "máxima de los países bajos",
+      "name": "robo",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "luis caputo",
-      "traffic": "200+",
+      "name": "río uruguay",
+      "traffic": "100+",
       "rank": 10
     }
   ]
