@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-17T10:16:22Z",
+  "updated": "2026-12-17T10:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "es mi sueño",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
+      "name": "tiempo en rosario",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
       "name": "clima",
       "traffic": "100000+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "weather",
       "traffic": "200+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "clima san luis",
-      "traffic": "100+",
-      "rank": 3
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "recesión",
       "traffic": "1000+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "clima rio cuarto",
       "traffic": "100+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "stake",
       "traffic": "100+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "ley malvinas",
       "traffic": "200+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "avengers secret wars",
       "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "secret wars",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "nets - mavericks",
-      "traffic": "100+",
       "rank": 10
     }
   ]
