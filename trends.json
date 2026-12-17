@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:23:47Z",
+  "updated": "2026-12-17T03:30:13Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -9,48 +9,48 @@
       "rank": 1
     },
     {
-      "name": "ezequiel cannavo",
+      "name": "patricia bullrich",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "patricia bullrich",
+      "name": "ezequiel cannavo",
       "traffic": "100+",
       "rank": 3
     },
     {
+      "name": "quien se va de masterchef hoy",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
       "name": "pelicans - knicks",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "rocio robles",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "edith hermida",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "pavon",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "timberwolves - lakers",
       "traffic": "1000+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "grizzlies - heat",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "bulls - jazz",
-      "traffic": "100+",
       "rank": 10
     }
   ]
