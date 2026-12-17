@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-17T13:30:22Z",
+  "updated": "2026-12-17T14:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "agente libre",
+      "name": "lotería",
       "traffic": "200+",
       "rank": 1
     },
     {
+      "name": "agente libre",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
       "name": "enrique iglesias",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "twitch",
       "traffic": "500+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "aldo leiva",
       "traffic": "500+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "banda de flotación",
-      "traffic": "200+",
-      "rank": 5
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "denuncia",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "federico mancuello",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "17 de diciembre que se celebra",
       "traffic": "500+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "rosario",
       "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "clima santa rosa",
-      "traffic": "200+",
       "rank": 10
     }
   ]
