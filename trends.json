@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-17T17:30:17Z",
+  "updated": "2026-12-17T18:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "juan román riquelme",
-      "traffic": "100+",
+      "name": "learjet 60",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "club atlético newell's old boys",
+      "name": "shiloh jolie",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "novena de navidad 2026",
+      "name": "juan román riquelme",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "alerta meteorológica",
-      "traffic": "1000+",
+      "name": "club atlético newell's old boys",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "colegio en belgrano - st. martin in the fields school",
-      "traffic": "500+",
+      "name": "novena de navidad 2026",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "al hilal",
-      "traffic": "200+",
+      "name": "colegio en belgrano - st. martin in the fields school",
+      "traffic": "1000+",
       "rank": 6
     },
     {
       "name": "confederación argentina de trabajadores del transporte",
-      "traffic": "200+",
+      "traffic": "500+",
       "rank": 7
+    },
+    {
+      "name": "al hilal",
+      "traffic": "500+",
+      "rank": 8
     },
     {
       "name": "wanchope",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "stray kids skz-replay 2026 pt.2",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "michael landon",
-      "traffic": "200+",
       "rank": 10
     }
   ]
