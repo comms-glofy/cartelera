@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-17T00:30:13Z",
+  "updated": "2026-12-17T01:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "raptors - spurs",
+      "name": "el hormiguero",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "celtics - wizards",
-      "traffic": "200+",
+      "name": "martín menem",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "clima para amanhã",
+      "name": "san genaro",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "tiempo de mañana",
-      "traffic": "200000+",
+      "name": "bucaramanga - santa fe",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "susana giménez",
-      "traffic": "200+",
+      "name": "raptors - spurs",
+      "traffic": "500+",
       "rank": 5
+    },
+    {
+      "name": "celtics - wizards",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "clima para amanhã",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "tiempo de mañana",
+      "traffic": "500000+",
+      "rank": 8
+    },
+    {
+      "name": "susana giménez",
+      "traffic": "500+",
+      "rank": 9
     },
     {
       "name": "weather tomorrow",
       "traffic": "1000+",
-      "rank": 6
-    },
-    {
-      "name": "siria",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "pacers - warriors",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "robo",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "río uruguay",
-      "traffic": "100+",
       "rank": 10
     }
   ]
