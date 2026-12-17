@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-17T20:00:21Z",
+  "updated": "2026-12-17T20:30:26Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "granada - athletic",
-      "traffic": "500+",
+      "name": "ajax",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "cristina kirchner",
-      "traffic": "500+",
+      "name": "everton",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "porto",
-      "traffic": "200+",
+      "name": "privatización",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "ajax - getafe",
+      "name": "atleta",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "real ávila - real madrid",
-      "traffic": "5000+",
+      "name": "blue dolar hoy",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "pronostico la plata",
-      "traffic": "100+",
+      "name": "granada - athletic",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "beneficiario",
-      "traffic": "200+",
+      "name": "cristina kirchner",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "clima la plata",
-      "traffic": "1000+",
+      "name": "porto",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "propofol",
-      "traffic": "200+",
+      "name": "ajax - getafe",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "clima quilmes",
-      "traffic": "200+",
+      "name": "real ávila - real madrid",
+      "traffic": "20000+",
       "rank": 10
     }
   ]
