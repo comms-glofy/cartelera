@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-17T14:00:20Z",
+  "updated": "2026-12-17T14:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "lotería",
-      "traffic": "200+",
+      "name": "río aguapey",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "agente libre",
-      "traffic": "200+",
+      "name": "noticiasnet",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "pronóstico del tiempo",
+      "traffic": "1000+",
+      "rank": 3
+    },
+    {
+      "name": "verano",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "loteria chaqueña",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "lotería",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "agente libre",
+      "traffic": "500+",
+      "rank": 7
     },
     {
       "name": "enrique iglesias",
       "traffic": "100+",
-      "rank": 3
+      "rank": 8
     },
     {
       "name": "twitch",
       "traffic": "500+",
-      "rank": 4
-    },
-    {
-      "name": "aldo leiva",
-      "traffic": "500+",
-      "rank": 5
-    },
-    {
-      "name": "banda de flotación",
-      "traffic": "500+",
-      "rank": 6
-    },
-    {
-      "name": "denuncia",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "federico mancuello",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "17 de diciembre que se celebra",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "rosario",
+      "name": "aldo leiva",
       "traffic": "500+",
       "rank": 10
     }
