@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-17T20:30:26Z",
+  "updated": "2026-12-17T20:55:11Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "ajax",
-      "traffic": "200+",
+      "name": "choque frontal",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "everton",
-      "traffic": "100+",
+      "name": "dólar blue",
+      "traffic": "2000+",
       "rank": 2
     },
     {
-      "name": "privatización",
+      "name": "nicolás valentini",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "atleta",
-      "traffic": "200+",
+      "name": "benfica - tondela",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "blue dolar hoy",
-      "traffic": "100+",
+      "name": "conference league",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "granada - athletic",
-      "traffic": "500+",
+      "name": "ajax",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "cristina kirchner",
-      "traffic": "1000+",
+      "name": "everton",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "porto",
-      "traffic": "200+",
+      "name": "privatización",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "ajax - getafe",
-      "traffic": "500+",
+      "name": "vivienda",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "real ávila - real madrid",
-      "traffic": "20000+",
+      "name": "atleta",
+      "traffic": "200+",
       "rank": 10
     }
   ]
