@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T04:00:18Z",
+  "updated": "2026-12-17T04:30:14Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -10,47 +10,47 @@
     },
     {
       "name": "avengers secret wars",
-      "traffic": "100+",
-      "rank": 2
-    },
-    {
-      "name": "hay escena post credito en doomsday",
       "traffic": "200+",
-      "rank": 3
+      "rank": 2
     },
     {
       "name": "nets - mavericks",
       "traffic": "100+",
-      "rank": 4
+      "rank": 3
     },
     {
       "name": "quien se fue de masterchef hoy",
       "traffic": "500+",
-      "rank": 5
+      "rank": 4
     },
     {
       "name": "patricia bullrich",
-      "traffic": "100+",
-      "rank": 6
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "ezequiel cannavo",
       "traffic": "100+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "pelicans - knicks",
       "traffic": "200+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "rocio robles",
       "traffic": "200+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "edith hermida",
       "traffic": "100+",
+      "rank": 9
+    },
+    {
+      "name": "pavon",
+      "traffic": "200+",
       "rank": 10
     }
   ]
