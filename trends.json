@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-17T22:00:15Z",
+  "updated": "2026-12-17T22:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "benfica vs",
-      "traffic": "100+",
+      "name": "posiciones de ajax de ámsterdam contra getafe cf",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "atalanta",
-      "traffic": "100+",
+      "name": "kick",
+      "traffic": "1000+",
       "rank": 2
     },
     {
-      "name": "brighton",
-      "traffic": "200+",
+      "name": "julián weich",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "ajax vs",
+      "name": "trabzonspor",
       "traffic": "100+",
       "rank": 4
     },
     {
+      "name": "benfica vs",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "atalanta",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "brighton",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
       "name": "economía de argentina",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "juan fernando quintero",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "horacio rosatti",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "tomás martín etcheverry",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "viedma",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "dólar blue",
-      "traffic": "2000+",
+      "name": "horacio rosatti",
+      "traffic": "200+",
       "rank": 10
     }
   ]
