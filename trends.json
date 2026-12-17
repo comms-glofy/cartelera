@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-17T10:30:22Z",
+  "updated": "2026-12-17T11:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "es mi sueño",
+      "name": "dólar estadounidense",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "tiempo en rosario",
-      "traffic": "100+",
+      "name": "grego rossello",
+      "traffic": "1000+",
       "rank": 2
     },
     {
-      "name": "clima",
-      "traffic": "100000+",
+      "name": "instituto de previsión social",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "weather",
+      "name": "es mi sueño",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "clima san luis",
+      "name": "tiempo en rosario",
       "traffic": "200+",
       "rank": 5
     },
     {
+      "name": "clima",
+      "traffic": "100000+",
+      "rank": 6
+    },
+    {
+      "name": "weather",
+      "traffic": "500+",
+      "rank": 7
+    },
+    {
+      "name": "clima san luis",
+      "traffic": "200+",
+      "rank": 8
+    },
+    {
       "name": "recesión",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "clima rio cuarto",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "stake",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "ley malvinas",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "avengers secret wars",
-      "traffic": "500+",
       "rank": 10
     }
   ]
