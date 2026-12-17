@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-17T12:30:18Z",
+  "updated": "2026-12-17T13:00:26Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "federico mancuello",
-      "traffic": "100+",
+      "name": "aldo leiva",
+      "traffic": "500+",
       "rank": 1
+    },
+    {
+      "name": "banda de flotación",
+      "traffic": "200+",
+      "rank": 2
     },
     {
       "name": "denuncia",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
+    },
+    {
+      "name": "federico mancuello",
+      "traffic": "100+",
+      "rank": 4
     },
     {
       "name": "17 de diciembre que se celebra",
       "traffic": "200+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "rosario",
-      "traffic": "200+",
-      "rank": 4
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "clima santa rosa",
       "traffic": "200+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "diario el dia",
       "traffic": "100+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "nuevo diario",
       "traffic": "100+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "dólar estadounidense",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "grego rossello",
-      "traffic": "2000+",
-      "rank": 9
-    },
-    {
-      "name": "instituto de previsión social",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
