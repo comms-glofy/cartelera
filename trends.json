@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-17T09:00:20Z",
+  "updated": "2026-12-17T09:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "stake",
-      "traffic": "100+",
+      "name": "recesión",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "ley malvinas",
+      "name": "stake",
       "traffic": "100+",
       "rank": 2
     },
     {
+      "name": "ley malvinas",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
       "name": "avengers secret wars",
       "traffic": "500+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "secret wars",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "nets - mavericks",
       "traffic": "100+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "quien se fue de masterchef hoy",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "patricia bullrich",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "ezequiel cannavo",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "pelicans - knicks",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "rocio robles",
+      "name": "pelicans - knicks",
       "traffic": "200+",
       "rank": 10
     }
