@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-17T09:30:18Z",
+  "updated": "2026-12-17T10:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "recesión",
-      "traffic": "1000+",
+      "name": "weather",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "stake",
+      "name": "clima san luis",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "ley malvinas",
-      "traffic": "100+",
+      "name": "recesión",
+      "traffic": "1000+",
       "rank": 3
     },
     {
-      "name": "avengers secret wars",
-      "traffic": "500+",
+      "name": "clima rio cuarto",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "secret wars",
-      "traffic": "200+",
+      "name": "stake",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "nets - mavericks",
+      "name": "ley malvinas",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "quien se fue de masterchef hoy",
-      "traffic": "1000+",
+      "name": "avengers secret wars",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "patricia bullrich",
-      "traffic": "1000+",
+      "name": "secret wars",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "ezequiel cannavo",
-      "traffic": "100+",
+      "name": "quien se fue de masterchef",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "pelicans - knicks",
-      "traffic": "200+",
+      "name": "nets - mavericks",
+      "traffic": "100+",
       "rank": 10
     }
   ]
