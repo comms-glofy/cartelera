@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-17T14:30:18Z",
+  "updated": "2026-12-17T15:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "río aguapey",
-      "traffic": "100+",
+      "name": "alberto fernández",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "noticiasnet",
+      "name": "jonatan gómez",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "pronóstico del tiempo",
-      "traffic": "1000+",
+      "name": "río aguapey",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "verano",
-      "traffic": "200+",
+      "name": "noticiasnet",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "loteria chaqueña",
+      "name": "quiniela chaqueña",
       "traffic": "200+",
       "rank": 5
     },
     {
+      "name": "pronóstico del tiempo",
+      "traffic": "2000+",
+      "rank": 6
+    },
+    {
+      "name": "loteria chaqueña",
+      "traffic": "100+",
+      "rank": 7
+    },
+    {
       "name": "lotería",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "agente libre",
       "traffic": "500+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "enrique iglesias",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "twitch",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "aldo leiva",
-      "traffic": "500+",
       "rank": 10
     }
   ]
