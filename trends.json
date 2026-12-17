@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-17T10:00:17Z",
+  "updated": "2026-12-17T10:16:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "clima",
+      "traffic": "100000+",
+      "rank": 1
+    },
+    {
       "name": "weather",
       "traffic": "200+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "clima san luis",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "recesión",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "clima rio cuarto",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "stake",
       "traffic": "100+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "ley malvinas",
-      "traffic": "100+",
-      "rank": 6
+      "traffic": "200+",
+      "rank": 7
     },
     {
       "name": "avengers secret wars",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "secret wars",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "quien se fue de masterchef",
-      "traffic": "1000+",
       "rank": 9
     },
     {
