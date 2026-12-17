@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-17T21:00:26Z",
+  "updated": "2026-12-17T21:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "choque frontal",
-      "traffic": "1000+",
+      "name": "juan fernando quintero",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "dólar blue",
-      "traffic": "2000+",
+      "name": "horacio rosatti",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "nicolás valentini",
+      "name": "tomás martín etcheverry",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "benfica - tondela",
-      "traffic": "500+",
+      "name": "viedma",
+      "traffic": "200+",
       "rank": 4
+    },
+    {
+      "name": "choque frontal",
+      "traffic": "1000+",
+      "rank": 5
+    },
+    {
+      "name": "dólar blue",
+      "traffic": "2000+",
+      "rank": 6
+    },
+    {
+      "name": "nicolás valentini",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "benfica - tondela",
+      "traffic": "1000+",
+      "rank": 8
     },
     {
       "name": "conference league",
       "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "ajax",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "everton",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "privatización",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "vivienda",
-      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "atleta",
-      "traffic": "200+",
+      "name": "ajax",
+      "traffic": "500+",
       "rank": 10
     }
   ]
