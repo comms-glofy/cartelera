@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-17T07:30:18Z",
+  "updated": "2026-12-17T08:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "ley malvinas",
+      "name": "videos",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "avengers secret wars",
-      "traffic": "500+",
+      "name": "ley malvinas",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "quien se fue de masterchef",
-      "traffic": "1000+",
+      "name": "avengers secret wars",
+      "traffic": "500+",
       "rank": 3
     },
     {
@@ -24,33 +24,33 @@
       "rank": 4
     },
     {
-      "name": "patricia bullrich",
+      "name": "quien se fue de masterchef hoy",
       "traffic": "1000+",
       "rank": 5
     },
     {
+      "name": "patricia bullrich",
+      "traffic": "1000+",
+      "rank": 6
+    },
+    {
       "name": "ezequiel cannavo",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "pelicans - knicks",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "rocio robles",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "edith hermida",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "pavon",
-      "traffic": "200+",
       "rank": 10
     }
   ]
