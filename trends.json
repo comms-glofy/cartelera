@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-17T15:00:17Z",
+  "updated": "2026-12-17T15:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "alberto fernández",
+      "name": "al riyadh - al ittihad",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "jonatan gómez",
-      "traffic": "100+",
+      "name": "davoo xeneize",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "río aguapey",
-      "traffic": "100+",
+      "name": "alberto fernández",
+      "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "noticiasnet",
+      "name": "jonatan gómez",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "quiniela chaqueña",
-      "traffic": "200+",
+      "name": "río aguapey",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "pronóstico del tiempo",
-      "traffic": "2000+",
+      "name": "noticiasnet",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "loteria chaqueña",
-      "traffic": "100+",
+      "name": "pronóstico del tiempo",
+      "traffic": "10000+",
       "rank": 7
     },
     {
-      "name": "lotería",
+      "name": "verano",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "agente libre",
-      "traffic": "500+",
+      "name": "loteria chaqueña",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "enrique iglesias",
-      "traffic": "100+",
+      "name": "lotería",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
