@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T22:30:21Z",
+  "updated": "2026-12-18T23:00:44Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "cristina fernández de kirchner",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
+      "name": "cadena nacional",
+      "traffic": "1000+",
+      "rank": 2
+    },
+    {
+      "name": "belgrano vs river",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "clima tucumán",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "luli gonzalez",
+      "traffic": "500+",
+      "rank": 5
+    },
+    {
       "name": "twitch",
       "traffic": "500+",
-      "rank": 1
+      "rank": 6
     },
     {
       "name": "tiempo tucuman",
       "traffic": "100+",
-      "rank": 2
+      "rank": 7
     },
     {
       "name": "posiciones de bayern contra werder bremen",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 8
     },
     {
       "name": "clima tucuman",
       "traffic": "500+",
-      "rank": 4
-    },
-    {
-      "name": "pronostico tucuman",
-      "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "clima la plata",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "clima formosa",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "lautaro martínez",
-      "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "brian sarmiento",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "lampedusa",
-      "traffic": "100+",
+      "name": "pronostico tucuman",
+      "traffic": "200+",
       "rank": 10
     }
   ]
