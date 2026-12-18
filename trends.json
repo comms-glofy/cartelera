@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T18:30:22Z",
+  "updated": "2026-12-18T19:00:40Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "bayern - werder bremen",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
+      "name": "panadería",
+      "traffic": "1000+",
+      "rank": 2
+    },
+    {
       "name": "página 12",
       "traffic": "500+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "nestor lopez periodista",
       "traffic": "200+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "patrice evra",
       "traffic": "100+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "lazio",
-      "traffic": "200+",
-      "rank": 4
+      "traffic": "500+",
+      "rank": 6
+    },
+    {
+      "name": "registro del automotor",
+      "traffic": "500+",
+      "rank": 7
     },
     {
       "name": "asignación universal por hijo",
       "traffic": "20000+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "acuña",
       "traffic": "100+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "frosinone - lazio",
       "traffic": "1000+",
-      "rank": 7
-    },
-    {
-      "name": "pensión",
-      "traffic": "2000+",
-      "rank": 8
-    },
-    {
-      "name": "kasımpaşa - fenerbahçe",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "pablo guede",
-      "traffic": "200+",
       "rank": 10
     }
   ]
