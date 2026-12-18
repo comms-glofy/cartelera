@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-18T14:00:21Z",
+  "updated": "2026-12-18T14:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "vuelo",
-      "traffic": "200+",
+      "name": "18 de diciembre",
+      "traffic": "5000+",
       "rank": 1
     },
     {
-      "name": "daniel zabala",
+      "name": "vuelo",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "el chaltén",
-      "traffic": "1000+",
+      "name": "daniel zabala",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "noticia",
-      "traffic": "200+",
+      "name": "el chaltén",
+      "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "culturismo",
-      "traffic": "1000+",
+      "name": "noticia",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "ypf",
+      "name": "culturismo",
       "traffic": "2000+",
       "rank": 6
     },
     {
+      "name": "ypf",
+      "traffic": "2000+",
+      "rank": 7
+    },
+    {
       "name": "viento",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "estrella de belén",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "desaparición de loan peña",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "clima mendoza",
+      "name": "desaparición de loan peña",
       "traffic": "200+",
       "rank": 10
     }
