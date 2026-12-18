@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T21:30:34Z",
+  "updated": "2026-12-18T22:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "espn",
+      "name": "lautaro martínez",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "shelao",
+      "name": "lampedusa",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "nestor lopez",
-      "traffic": "500+",
+      "name": "robert downey jr",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "jagger herrera",
-      "traffic": "100+",
+      "name": "espn",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "andoni",
+      "name": "shelao",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "clima comodoro rivadavia",
-      "traffic": "100+",
+      "name": "nestor lopez",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "inter de milán",
+      "name": "jagger herrera",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "us lecce contra inter milan",
-      "traffic": "2000+",
+      "name": "andoni",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "inter milan",
-      "traffic": "500+",
+      "name": "clima comodoro rivadavia",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "matías galarza",
-      "traffic": "500+",
+      "name": "us lecce contra inter milan",
+      "traffic": "5000+",
       "rank": 10
     }
   ]
