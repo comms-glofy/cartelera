@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-18T19:30:24Z",
+  "updated": "2026-12-18T20:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "kick",
-      "traffic": "500+",
+      "name": "clima viedma",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "jack doohan",
-      "traffic": "100+",
+      "name": "kick",
+      "traffic": "1000+",
       "rank": 2
     },
     {
-      "name": "jujuy",
+      "name": "jack doohan",
       "traffic": "200+",
       "rank": 3
     },
     {
+      "name": "jujuy",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
       "name": "mercado de fichajes",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "dólar hoy argentina",
       "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "lecce - inter",
-      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "bayern - werder bremen",
+      "name": "lecce - inter",
       "traffic": "2000+",
       "rank": 7
     },
     {
-      "name": "panadería",
-      "traffic": "1000+",
+      "name": "bayern - werder bremen",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "página 12",
-      "traffic": "1000+",
+      "name": "panadería",
+      "traffic": "2000+",
       "rank": 9
     },
     {
