@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T19:00:40Z",
+  "updated": "2026-12-18T19:30:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "bayern - werder bremen",
-      "traffic": "200+",
+      "name": "kick",
+      "traffic": "500+",
       "rank": 1
+    },
+    {
+      "name": "jack doohan",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "jujuy",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "mercado de fichajes",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "dólar hoy argentina",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "lecce - inter",
+      "traffic": "1000+",
+      "rank": 6
+    },
+    {
+      "name": "bayern - werder bremen",
+      "traffic": "2000+",
+      "rank": 7
     },
     {
       "name": "panadería",
       "traffic": "1000+",
-      "rank": 2
+      "rank": 8
     },
     {
       "name": "página 12",
-      "traffic": "500+",
-      "rank": 3
+      "traffic": "1000+",
+      "rank": 9
     },
     {
       "name": "nestor lopez periodista",
       "traffic": "200+",
-      "rank": 4
-    },
-    {
-      "name": "patrice evra",
-      "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "lazio",
-      "traffic": "500+",
-      "rank": 6
-    },
-    {
-      "name": "registro del automotor",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "asignación universal por hijo",
-      "traffic": "20000+",
-      "rank": 8
-    },
-    {
-      "name": "acuña",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "frosinone - lazio",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
