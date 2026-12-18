@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T17:00:43Z",
+  "updated": "2026-12-18T17:23:27Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "pablo guede",
-      "traffic": "200+",
+      "name": "pensión",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "kasımpaşa - fenerbahçe",
+      "name": "frosinone - lazio",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "cruz del eje",
+      "name": "kasımpaşa - fenerbahçe",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "japón",
-      "traffic": "1000+",
+      "name": "pablo guede",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "cuti romero",
+      "name": "cruz del eje",
       "traffic": "200+",
       "rank": 5
     },
     {
+      "name": "japón",
+      "traffic": "1000+",
+      "rank": 6
+    },
+    {
+      "name": "cuti romero",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
       "name": "mariano werner",
       "traffic": "500+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "tagliafico",
       "traffic": "2000+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "arresto",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "rodrigo de paul",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "18 de diciembre",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
