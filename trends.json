@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T12:00:20Z",
+  "updated": "2026-12-18T12:30:31Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "ypf",
-      "traffic": "200+",
+      "name": "noticia",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "viento",
-      "traffic": "100+",
+      "name": "culturismo",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "desaparición de loan peña",
-      "traffic": "100+",
+      "name": "ypf",
+      "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "la capital",
-      "traffic": "100+",
+      "name": "viento",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "pronostico mendoza",
+      "name": "desaparición de loan peña",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "aire de santa fe",
+      "name": "la capital",
       "traffic": "100+",
       "rank": 6
     },
     {
+      "name": "clima mendoza",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "aire de santa fe",
+      "traffic": "100+",
+      "rank": 8
+    },
+    {
       "name": "el chalten",
       "traffic": "500+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "sofia bonelli",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "bono",
-      "traffic": "5000+",
-      "rank": 9
-    },
-    {
-      "name": "pronostico santa fe",
-      "traffic": "100+",
       "rank": 10
     }
   ]
