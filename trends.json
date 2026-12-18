@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T21:00:25Z",
+  "updated": "2026-12-18T21:15:33Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima comodoro rivadavia",
-      "traffic": "100+",
+      "name": "nestor lopez",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "inter de milán",
+      "name": "jagger herrera",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "us lecce contra inter milan",
-      "traffic": "2000+",
+      "name": "andoni",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "inter milan",
-      "traffic": "200+",
+      "name": "clima comodoro rivadavia",
+      "traffic": "100+",
       "rank": 4
+    },
+    {
+      "name": "inter de milán",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "us lecce contra inter milan",
+      "traffic": "2000+",
+      "rank": 6
     },
     {
       "name": "matías galarza",
       "traffic": "200+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "clima santiago del estero",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "kick",
-      "traffic": "5000+",
-      "rank": 7
+      "traffic": "10000+",
+      "rank": 9
     },
     {
       "name": "jack doohan",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "jujuy",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "mercado de fichajes",
-      "traffic": "100+",
       "rank": 10
     }
   ]
