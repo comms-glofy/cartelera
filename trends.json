@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T10:30:24Z",
+  "updated": "2026-12-18T11:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "bono",
-      "traffic": "1000+",
+      "name": "clima mendoza",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "la nación",
+      "name": "aire de santa fe",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "lata terrabusi 115 años",
-      "traffic": "200+",
+      "name": "sofia bonelli",
+      "traffic": "100+",
       "rank": 3
+    },
+    {
+      "name": "bono",
+      "traffic": "1000+",
+      "rank": 4
+    },
+    {
+      "name": "la nación",
+      "traffic": "100+",
+      "rank": 5
     },
     {
       "name": "anses",
       "traffic": "2000+",
-      "rank": 4
-    },
-    {
-      "name": "clima santa fe",
-      "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "clima parana",
-      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "hay escena post credito en doomsday",
+      "name": "lata terrabusi 115 años",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "avengers",
-      "traffic": "100+",
+      "name": "clima santa fe",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "avengers secret wars",
-      "traffic": "200+",
+      "name": "clima parana",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "canal 13",
-      "traffic": "200+",
+      "name": "hay escena post credito en doomsday",
+      "traffic": "100+",
       "rank": 10
     }
   ]
