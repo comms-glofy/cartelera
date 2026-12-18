@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T04:30:24Z",
+  "updated": "2026-12-18T05:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "avengers",
+      "name": "hay escena post credito en doomsday",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "avengers secret wars",
+      "name": "avengers",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "canal 13",
+      "name": "avengers secret wars",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "juzgado",
+      "name": "canal 13",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "manu ginobili",
+      "name": "juzgado",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "marta fort",
+      "name": "manu ginobili",
       "traffic": "200+",
       "rank": 6
     },
     {
+      "name": "marta fort",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
       "name": "ámbito financiero",
       "traffic": "100+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "carmen barbieri",
       "traffic": "500+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "rocio robles",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "nuggets - hawks",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
