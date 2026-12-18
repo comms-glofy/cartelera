@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T11:00:21Z",
+  "updated": "2026-12-18T11:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima mendoza",
+      "name": "desaparición de loan peña",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "aire de santa fe",
+      "name": "la capital",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "sofia bonelli",
-      "traffic": "100+",
+      "name": "clima mendoza",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "bono",
-      "traffic": "1000+",
+      "name": "aire de santa fe",
+      "traffic": "100+",
       "rank": 4
+    },
+    {
+      "name": "el chalten",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "sofia bonelli",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "bono",
+      "traffic": "5000+",
+      "rank": 7
+    },
+    {
+      "name": "pronostico santa fe",
+      "traffic": "100+",
+      "rank": 8
     },
     {
       "name": "la nación",
       "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "anses",
-      "traffic": "2000+",
-      "rank": 6
-    },
-    {
-      "name": "lata terrabusi 115 años",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "clima santa fe",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "clima parana",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "hay escena post credito en doomsday",
-      "traffic": "100+",
+      "name": "tiempo en cordoba",
+      "traffic": "200+",
       "rank": 10
     }
   ]
