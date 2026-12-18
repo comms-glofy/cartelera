@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T15:30:34Z",
+  "updated": "2026-12-18T16:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "tagliafico",
-      "traffic": "500+",
+      "name": "cruz del eje",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "arresto",
+      "name": "japón",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "rodrigo de paul",
+      "name": "cuti romero",
       "traffic": "200+",
       "rank": 3
     },
     {
+      "name": "mariano werner",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "tagliafico",
+      "traffic": "1000+",
+      "rank": 5
+    },
+    {
+      "name": "arresto",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "rodrigo de paul",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
       "name": "18 de diciembre",
       "traffic": "5000+",
-      "rank": 4
+      "rank": 8
     },
     {
       "name": "vuelo",
       "traffic": "500+",
-      "rank": 5
+      "rank": 9
     },
     {
       "name": "daniel zabala",
       "traffic": "500+",
-      "rank": 6
-    },
-    {
-      "name": "el chaltén",
-      "traffic": "1000+",
-      "rank": 7
-    },
-    {
-      "name": "noticia",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "culturismo",
-      "traffic": "5000+",
-      "rank": 9
-    },
-    {
-      "name": "ypf",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
