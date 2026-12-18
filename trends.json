@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T03:00:17Z",
+  "updated": "2026-12-18T03:30:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "marta fort",
+      "name": "juzgado",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "ámbito financiero",
-      "traffic": "100+",
+      "name": "manu ginobili",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "carmen barbieri",
+      "name": "marta fort",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "rocio robles",
-      "traffic": "200+",
+      "name": "ámbito financiero",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "nuggets - hawks",
+      "name": "carmen barbieri",
       "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "jimena barón",
+      "name": "rocio robles",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "rodrigo battaglia",
+      "name": "nuggets - hawks",
       "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "pacers - trail blazers",
-      "traffic": "500+",
+      "name": "jimena barón",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "cuando es la despedida de tevez",
-      "traffic": "200+",
+      "name": "rodrigo battaglia",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "michael durrell",
-      "traffic": "1000+",
+      "name": "pacers - trail blazers",
+      "traffic": "500+",
       "rank": 10
     }
   ]
