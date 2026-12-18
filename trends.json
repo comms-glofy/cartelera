@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T11:30:21Z",
+  "updated": "2026-12-18T11:55:59Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "desaparición de loan peña",
-      "traffic": "100+",
+      "name": "ypf",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "la capital",
+      "name": "viento",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "clima mendoza",
-      "traffic": "200+",
+      "name": "desaparición de loan peña",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "aire de santa fe",
+      "name": "la capital",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "el chalten",
+      "name": "pronostico mendoza",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "sofia bonelli",
+      "name": "aire de santa fe",
       "traffic": "100+",
       "rank": 6
     },
     {
+      "name": "el chalten",
+      "traffic": "500+",
+      "rank": 7
+    },
+    {
+      "name": "sofia bonelli",
+      "traffic": "200+",
+      "rank": 8
+    },
+    {
       "name": "bono",
       "traffic": "5000+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "pronostico santa fe",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "la nación",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "tiempo en cordoba",
-      "traffic": "200+",
       "rank": 10
     }
   ]
