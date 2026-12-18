@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T22:00:21Z",
+  "updated": "2026-12-18T22:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "lautaro martínez",
-      "traffic": "200+",
+      "name": "twitch",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "lampedusa",
+      "name": "tiempo tucuman",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "robert downey jr",
-      "traffic": "100+",
+      "name": "posiciones de bayern contra werder bremen",
+      "traffic": "1000+",
       "rank": 3
     },
     {
-      "name": "espn",
-      "traffic": "200+",
+      "name": "clima tucuman",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "shelao",
+      "name": "pronostico tucuman",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "nestor lopez",
-      "traffic": "500+",
+      "name": "clima la plata",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "jagger herrera",
-      "traffic": "100+",
+      "name": "clima formosa",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "andoni",
-      "traffic": "100+",
+      "name": "lautaro martínez",
+      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "clima comodoro rivadavia",
+      "name": "brian sarmiento",
       "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "us lecce contra inter milan",
-      "traffic": "5000+",
+      "name": "lampedusa",
+      "traffic": "100+",
       "rank": 10
     }
   ]
