@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T15:00:25Z",
+  "updated": "2026-12-18T15:30:34Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "rodrigo de paul",
-      "traffic": "200+",
+      "name": "tagliafico",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "18 de diciembre",
-      "traffic": "5000+",
+      "name": "arresto",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "vuelo",
+      "name": "rodrigo de paul",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "daniel zabala",
-      "traffic": "200+",
+      "name": "18 de diciembre",
+      "traffic": "5000+",
       "rank": 4
     },
     {
-      "name": "el chaltén",
-      "traffic": "1000+",
+      "name": "vuelo",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "noticia",
+      "name": "daniel zabala",
       "traffic": "500+",
       "rank": 6
     },
     {
+      "name": "el chaltén",
+      "traffic": "1000+",
+      "rank": 7
+    },
+    {
+      "name": "noticia",
+      "traffic": "500+",
+      "rank": 8
+    },
+    {
       "name": "culturismo",
       "traffic": "5000+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "ypf",
       "traffic": "2000+",
-      "rank": 8
-    },
-    {
-      "name": "viento",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "estrella de belén",
-      "traffic": "200+",
       "rank": 10
     }
   ]
