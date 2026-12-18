@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T06:30:18Z",
+  "updated": "2026-12-18T07:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "hay escena post credito en doomsday",
-      "traffic": "100+",
+      "name": "clima cordoba",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "avengers",
+      "name": "hay escena post credito en doomsday",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "avengers secret wars",
-      "traffic": "200+",
+      "name": "avengers",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "canal 13",
+      "name": "avengers secret wars",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "juzgado",
+      "name": "canal 13",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "manu ginobili",
+      "name": "juzgado",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "marta fort",
+      "name": "manu ginobili",
       "traffic": "200+",
       "rank": 7
     },
     {
+      "name": "marta fort",
+      "traffic": "200+",
+      "rank": 8
+    },
+    {
       "name": "ámbito financiero",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "carmen barbieri",
       "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "rocio robles",
-      "traffic": "200+",
       "rank": 10
     }
   ]
