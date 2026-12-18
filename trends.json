@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-18T03:30:25Z",
+  "updated": "2026-12-18T04:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "juzgado",
-      "traffic": "200+",
+      "name": "canal 13",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "manu ginobili",
+      "name": "juzgado",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "marta fort",
+      "name": "manu ginobili",
       "traffic": "200+",
       "rank": 3
     },
     {
+      "name": "marta fort",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
       "name": "ámbito financiero",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "carmen barbieri",
       "traffic": "500+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "rocio robles",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "nuggets - hawks",
-      "traffic": "500+",
-      "rank": 7
+      "traffic": "1000+",
+      "rank": 8
     },
     {
       "name": "jimena barón",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "rodrigo battaglia",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "pacers - trail blazers",
+      "name": "rodrigo battaglia",
       "traffic": "500+",
       "rank": 10
     }
