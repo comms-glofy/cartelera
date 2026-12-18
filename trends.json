@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-17T23:30:17Z",
+  "updated": "2026-12-18T00:00:42Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "garnacho",
+      "name": "cuanto dura doomsday",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "david coulthard",
+      "name": "contaminación hídrica",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "fred vasseur",
+      "name": "garnacho",
       "traffic": "100+",
       "rank": 3
     },
     {
+      "name": "fred vasseur",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
       "name": "recibo de sueldo",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "frente frío",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "automóvil",
-      "traffic": "100+",
-      "rank": 6
+      "traffic": "200+",
+      "rank": 7
     },
     {
       "name": "posiciones de ajax de ámsterdam contra getafe cf",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "recopa sudamericana",
-      "traffic": "1000+",
-      "rank": 8
+      "traffic": "2000+",
+      "rank": 9
     },
     {
       "name": "pesaje parense de manos",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "kick",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
