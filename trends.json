@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-18T17:30:39Z",
+  "updated": "2026-12-18T18:00:41Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "acuña",
-      "traffic": "100+",
+      "name": "asignación universal por hijo",
+      "traffic": "20000+",
       "rank": 1
     },
     {
-      "name": "pensión",
-      "traffic": "1000+",
+      "name": "acuña",
+      "traffic": "100+",
       "rank": 2
     },
     {
       "name": "frosinone - lazio",
-      "traffic": "500+",
+      "traffic": "1000+",
       "rank": 3
     },
     {
-      "name": "kasımpaşa - fenerbahçe",
-      "traffic": "200+",
+      "name": "pensión",
+      "traffic": "1000+",
       "rank": 4
+    },
+    {
+      "name": "kasımpaşa - fenerbahçe",
+      "traffic": "500+",
+      "rank": 5
     },
     {
       "name": "pablo guede",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "cruz del eje",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "japón",
-      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "cuti romero",
-      "traffic": "200+",
+      "name": "japón",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "mariano werner",
+      "name": "cuti romero",
       "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "tagliafico",
-      "traffic": "2000+",
+      "name": "mariano werner",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
