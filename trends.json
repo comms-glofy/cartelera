@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-18T00:30:22Z",
+  "updated": "2026-12-18T01:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "pacers - trail blazers",
+      "name": "rodrigo battaglia",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "cuando es la despedida de tevez",
-      "traffic": "100+",
+      "name": "pacers - trail blazers",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "tiempo mañana",
-      "traffic": "20000+",
+      "name": "cuando es la despedida de tevez",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "michael durrell",
-      "traffic": "200+",
+      "name": "tiempo mañana",
+      "traffic": "100000+",
       "rank": 4
     },
     {
@@ -29,28 +29,28 @@
       "rank": 5
     },
     {
-      "name": "unión tranviarios automotor",
-      "traffic": "100+",
+      "name": "michael durrell",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "76ers - mavericks",
-      "traffic": "200+",
+      "name": "unión tranviarios automotor",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "cuestión de peso",
-      "traffic": "200+",
+      "name": "76ers - mavericks",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "contaminación hídrica",
+      "name": "clima mañana",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "garnacho",
-      "traffic": "100+",
+      "name": "cuestión de peso",
+      "traffic": "200+",
       "rank": 10
     }
   ]
