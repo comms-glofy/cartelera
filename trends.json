@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:00:24Z",
+  "updated": "2026-12-18T08:30:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -14,43 +14,43 @@
       "rank": 2
     },
     {
-      "name": "avengers",
-      "traffic": "100+",
-      "rank": 3
-    },
-    {
       "name": "avengers secret wars",
       "traffic": "200+",
-      "rank": 4
+      "rank": 3
     },
     {
       "name": "canal 13",
       "traffic": "200+",
-      "rank": 5
+      "rank": 4
     },
     {
       "name": "juzgado",
       "traffic": "200+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "manu ginobili",
       "traffic": "200+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "marta fort",
       "traffic": "200+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "ámbito financiero",
       "traffic": "100+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "carmen barbieri",
       "traffic": "1000+",
+      "rank": 9
+    },
+    {
+      "name": "rocio robles",
+      "traffic": "200+",
       "rank": 10
     }
   ]
