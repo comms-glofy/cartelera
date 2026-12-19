@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-19T00:30:23Z",
+  "updated": "2026-12-19T00:47:26Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "delicia mamani",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
+      "name": "daniel osvaldo",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
       "name": "flor vigna",
       "traffic": "500+",
-      "rank": 1
+      "rank": 3
+    },
+    {
+      "name": "adios apache",
+      "traffic": "1000+",
+      "rank": 4
     },
     {
       "name": "wizards - knicks",
       "traffic": "200+",
-      "rank": 2
+      "rank": 5
+    },
+    {
+      "name": "emiliano vecchio",
+      "traffic": "20000+",
+      "rank": 6
     },
     {
       "name": "amoníaco",
       "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "la velada del año",
-      "traffic": "100+",
-      "rank": 4
-    },
-    {
-      "name": "raptors - warriors",
-      "traffic": "500+",
-      "rank": 5
-    },
-    {
-      "name": "julián santero",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "velada del año",
-      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "geneviève bujold",
-      "traffic": "200+",
+      "name": "raptors - warriors",
+      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "cristina fernández de kirchner",
-      "traffic": "200+",
+      "name": "julián santero",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "belgrano vs river",
+      "name": "geneviève bujold",
       "traffic": "500+",
       "rank": 10
     }
