@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T11:30:18Z",
+  "updated": "2026-12-19T12:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "estado de inundación cerca de río paraná",
+      "name": "brentford - newcastle",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "alerta roja",
-      "traffic": "500+",
+      "name": "cumpleaños de wanda nara",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "estado de inundación cerca de río paraná",
+      "traffic": "500+",
+      "rank": 3
+    },
+    {
+      "name": "felicidades película netflix",
+      "traffic": "500+",
+      "rank": 4
+    },
+    {
+      "name": "alerta roja",
+      "traffic": "1000+",
+      "rank": 5
     },
     {
       "name": "terremoto japón",
       "traffic": "100+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "clima trelew",
       "traffic": "100+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "gaspi",
       "traffic": "200+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "knockout",
       "traffic": "100+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "grizzlies - rockets",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "delicia mamani desaparecida",
-      "traffic": "2000+",
-      "rank": 8
-    },
-    {
-      "name": "quini 6 sorteo 3435",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "recopa sudamericana",
-      "traffic": "200+",
       "rank": 10
     }
   ]
