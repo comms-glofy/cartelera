@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T18:00:19Z",
+  "updated": "2026-12-19T18:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "la nacion",
+      "traffic": "1000+",
+      "rank": 1
+    },
+    {
+      "name": "milan vs",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
       "name": "atucha",
       "traffic": "100+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "diego sinagra",
       "traffic": "100+",
-      "rank": 2
-    },
-    {
-      "name": "fiesta",
-      "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "hull city",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "posiciones de manchester city contra hull city",
       "traffic": "5000+",
-      "rank": 5
-    },
-    {
-      "name": "luis landriscina",
-      "traffic": "5000+",
       "rank": 6
     },
     {
-      "name": "osasuna - villarreal",
-      "traffic": "500+",
+      "name": "luis landriscina",
+      "traffic": "10000+",
       "rank": 7
     },
     {
-      "name": "milan",
-      "traffic": "500+",
+      "name": "osasuna - villarreal",
+      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "rb leipzig - dortmund",
+      "name": "milan",
       "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "sassuolo contra parma fc",
-      "traffic": "100+",
+      "name": "rb leipzig - dortmund",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
