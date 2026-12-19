@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T17:30:21Z",
+  "updated": "2026-12-19T18:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "landriscina",
-      "traffic": "200+",
+      "name": "atucha",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "osasuna - villarreal",
-      "traffic": "200+",
+      "name": "diego sinagra",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "enzo fernández",
+      "name": "fiesta",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "rb leipzig - dortmund",
-      "traffic": "500+",
+      "name": "hull city",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "city",
-      "traffic": "500+",
+      "name": "posiciones de manchester city contra hull city",
+      "traffic": "5000+",
       "rank": 5
+    },
+    {
+      "name": "luis landriscina",
+      "traffic": "5000+",
+      "rank": 6
+    },
+    {
+      "name": "osasuna - villarreal",
+      "traffic": "500+",
+      "rank": 7
+    },
+    {
+      "name": "milan",
+      "traffic": "500+",
+      "rank": 8
+    },
+    {
+      "name": "rb leipzig - dortmund",
+      "traffic": "1000+",
+      "rank": 9
     },
     {
       "name": "sassuolo contra parma fc",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "liverpool - tottenham",
-      "traffic": "2000+",
-      "rank": 7
-    },
-    {
-      "name": "posiciones de sassuolo contra parma fc",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "milan - como",
-      "traffic": "2000+",
-      "rank": 9
-    },
-    {
-      "name": "casamiento de tini",
-      "traffic": "200+",
       "rank": 10
     }
   ]
