@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T19:00:18Z",
+  "updated": "2026-12-19T19:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "marcelo tinelli",
-      "traffic": "100+",
+      "name": "serie a",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "lata galletitas terrabusi 115 años",
-      "traffic": "100+",
+      "name": "bundesliga",
+      "traffic": "2000+",
       "rank": 2
     },
     {
-      "name": "la nacion",
-      "traffic": "1000+",
+      "name": "condena",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "liverpool fc contra tottenham",
+      "name": "barcelona - real sociedad",
       "traffic": "2000+",
       "rank": 4
     },
     {
-      "name": "milan vs",
-      "traffic": "500+",
+      "name": "roma - juventus",
+      "traffic": "1000+",
       "rank": 5
     },
     {
-      "name": "atucha",
-      "traffic": "200+",
+      "name": "garnacho",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "diego sinagra",
-      "traffic": "100+",
+      "name": "como fc",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "hull city",
-      "traffic": "100+",
+      "name": "madryn vs colon",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "posiciones de manchester city contra hull city",
-      "traffic": "5000+",
+      "name": "burgos - girona",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "luis landriscina",
-      "traffic": "20000+",
+      "name": "gustavo alvarez",
+      "traffic": "100+",
       "rank": 10
     }
   ]
