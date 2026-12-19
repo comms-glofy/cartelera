@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-18T23:30:20Z",
+  "updated": "2026-12-19T00:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "julián santero",
-      "traffic": "100+",
+      "name": "la velada del año",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "velada del año",
-      "traffic": "100+",
+      "name": "raptors - warriors",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "geneviève bujold",
-      "traffic": "100+",
+      "name": "julián santero",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "cristina fernández de kirchner",
+      "name": "geneviève bujold",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "cadena nacional",
-      "traffic": "1000+",
+      "name": "cristina fernández de kirchner",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "belgrano vs river",
-      "traffic": "100+",
+      "name": "cadena nacional",
+      "traffic": "200+",
       "rank": 6
+    },
+    {
+      "name": "belgrano vs river",
+      "traffic": "500+",
+      "rank": 7
     },
     {
       "name": "clima tucumán",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "luli gonzalez",
-      "traffic": "500+",
       "rank": 8
     },
     {
@@ -49,8 +49,8 @@
       "rank": 9
     },
     {
-      "name": "twitch",
-      "traffic": "1000+",
+      "name": "cami mayan",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
