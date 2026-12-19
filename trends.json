@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T19:30:17Z",
+  "updated": "2026-12-19T19:42:35Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "serie a",
-      "traffic": "1000+",
+      "name": "roma fc",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "bundesliga",
-      "traffic": "2000+",
+      "name": "fondo monetario internacional",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "condena",
-      "traffic": "200+",
+      "name": "barco",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "barcelona - real sociedad",
-      "traffic": "2000+",
+      "name": "serie a",
+      "traffic": "1000+",
       "rank": 4
+    },
+    {
+      "name": "condena",
+      "traffic": "500+",
+      "rank": 5
+    },
+    {
+      "name": "barcelona - real sociedad",
+      "traffic": "5000+",
+      "rank": 6
     },
     {
       "name": "roma - juventus",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "garnacho",
       "traffic": "100+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "como fc",
       "traffic": "500+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "madryn vs colon",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "burgos - girona",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "gustavo alvarez",
-      "traffic": "100+",
       "rank": 10
     }
   ]
