@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T00:47:26Z",
+  "updated": "2026-12-19T01:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "ariel lijo",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
+      "name": "spurs - bulls",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "celtics - jazz",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
       "name": "delicia mamani",
       "traffic": "100+",
-      "rank": 1
+      "rank": 4
     },
     {
       "name": "daniel osvaldo",
       "traffic": "100+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "flor vigna",
       "traffic": "500+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "adios apache",
-      "traffic": "1000+",
-      "rank": 4
+      "traffic": "2000+",
+      "rank": 7
     },
     {
       "name": "wizards - knicks",
       "traffic": "200+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "emiliano vecchio",
       "traffic": "20000+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "amoníaco",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "raptors - warriors",
-      "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "julián santero",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "geneviève bujold",
-      "traffic": "500+",
       "rank": 10
     }
   ]
