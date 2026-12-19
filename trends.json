@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T14:00:36Z",
+  "updated": "2026-12-19T14:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima san luis",
-      "traffic": "200+",
+      "name": "manchester city - hull city",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "sevilla - racing de santander",
-      "traffic": "500+",
+      "name": "leverkusen - frankfurt",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "carolina baldini",
+      "name": "sassuolo - parma",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "martín menem",
-      "traffic": "200+",
+      "name": "dolarización",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "brentford - newcastle",
-      "traffic": "2000+",
+      "name": "birmingham city - west ham",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "cumpleaños de wanda nara",
+      "name": "clima san luis",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "estado de inundación cerca de río paraná",
-      "traffic": "500+",
+      "name": "cecilia bolocco",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "felicidades película netflix",
-      "traffic": "500+",
+      "name": "sevilla - racing de santander",
+      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "alerta roja",
-      "traffic": "1000+",
+      "name": "carolina baldini",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "x",
-      "traffic": "1000+",
+      "name": "martín menem",
+      "traffic": "500+",
       "rank": 10
     }
   ]
