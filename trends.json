@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T03:00:20Z",
+  "updated": "2026-12-19T03:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "warriors",
-      "traffic": "100+",
+      "name": "brunenger accidente",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "china",
-      "traffic": "100+",
+      "name": "recopa sudamericana",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "alvaro montoro",
+      "name": "warriors",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "heat - clippers",
+      "name": "china",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "whitecaps - new england",
-      "traffic": "200+",
+      "name": "alvaro montoro",
+      "traffic": "100+",
       "rank": 5
+    },
+    {
+      "name": "heat - clippers",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "whitecaps - new england",
+      "traffic": "500+",
+      "rank": 7
     },
     {
       "name": "indio solari",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "loteria de santa fe",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "timberwolves - lakers",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "hornets - thunder",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "argentina vs francia",
-      "traffic": "200+",
+      "name": "timberwolves - lakers",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
