@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T19:42:35Z",
+  "updated": "2026-12-19T20:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "roma fc",
-      "traffic": "200+",
+      "name": "deportivo madryn - colón",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "fondo monetario internacional",
-      "traffic": "100+",
+      "name": "posiciones de rb leipzig contra borussia dortmund",
+      "traffic": "200+",
       "rank": 2
+    },
+    {
+      "name": "roma vs juventus",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "san juan",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "lilia lemoine",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "horacio rosatti",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "roma fc",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "fondo monetario internacional",
+      "traffic": "200+",
+      "rank": 8
     },
     {
       "name": "barco",
       "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "serie a",
-      "traffic": "1000+",
-      "rank": 4
+      "rank": 9
     },
     {
       "name": "condena",
       "traffic": "500+",
-      "rank": 5
-    },
-    {
-      "name": "barcelona - real sociedad",
-      "traffic": "5000+",
-      "rank": 6
-    },
-    {
-      "name": "roma - juventus",
-      "traffic": "1000+",
-      "rank": 7
-    },
-    {
-      "name": "garnacho",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "como fc",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "madryn vs colon",
-      "traffic": "200+",
       "rank": 10
     }
   ]
