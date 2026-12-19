@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T18:30:19Z",
+  "updated": "2026-12-19T19:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "la nacion",
-      "traffic": "1000+",
+      "name": "marcelo tinelli",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "milan vs",
-      "traffic": "200+",
+      "name": "lata galletitas terrabusi 115 años",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "atucha",
-      "traffic": "100+",
+      "name": "la nacion",
+      "traffic": "1000+",
       "rank": 3
+    },
+    {
+      "name": "liverpool fc contra tottenham",
+      "traffic": "2000+",
+      "rank": 4
+    },
+    {
+      "name": "milan vs",
+      "traffic": "500+",
+      "rank": 5
+    },
+    {
+      "name": "atucha",
+      "traffic": "200+",
+      "rank": 6
     },
     {
       "name": "diego sinagra",
       "traffic": "100+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "hull city",
       "traffic": "100+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "posiciones de manchester city contra hull city",
       "traffic": "5000+",
-      "rank": 6
-    },
-    {
-      "name": "luis landriscina",
-      "traffic": "10000+",
-      "rank": 7
-    },
-    {
-      "name": "osasuna - villarreal",
-      "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "milan",
-      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "rb leipzig - dortmund",
-      "traffic": "2000+",
+      "name": "luis landriscina",
+      "traffic": "20000+",
       "rank": 10
     }
   ]
