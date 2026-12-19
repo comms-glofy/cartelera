@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T20:00:19Z",
+  "updated": "2026-12-19T20:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "deportivo madryn - colón",
-      "traffic": "500+",
+      "name": "coto",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "posiciones de rb leipzig contra borussia dortmund",
-      "traffic": "200+",
+      "name": "copa de francia",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "nicolás tagliafico",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "felicidades pelicula",
+      "traffic": "500+",
+      "rank": 4
+    },
+    {
+      "name": "deportivo madryn - colón",
+      "traffic": "5000+",
+      "rank": 5
+    },
+    {
+      "name": "posiciones de rb leipzig contra borussia dortmund",
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "roma vs juventus",
       "traffic": "200+",
-      "rank": 3
-    },
-    {
-      "name": "san juan",
-      "traffic": "100+",
-      "rank": 4
-    },
-    {
-      "name": "lilia lemoine",
-      "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "horacio rosatti",
-      "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "roma fc",
-      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "fondo monetario internacional",
+      "name": "san juan",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "barco",
+      "name": "lilia lemoine",
       "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "condena",
-      "traffic": "500+",
+      "name": "horacio rosatti",
+      "traffic": "100+",
       "rank": 10
     }
   ]
