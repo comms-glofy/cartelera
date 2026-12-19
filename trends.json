@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T15:30:19Z",
+  "updated": "2026-12-19T15:59:44Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "tini",
+      "name": "galatasaray - alanyaspor",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "valencia c. f. - rcd espanyol",
-      "traffic": "500+",
+      "name": "bournemouth",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "recoleta",
+      "name": "scarlett johansson",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "leeds - fulham",
-      "traffic": "500+",
+      "name": "tini",
+      "traffic": "200+",
       "rank": 4
+    },
+    {
+      "name": "valencia c. f. - rcd espanyol",
+      "traffic": "1000+",
+      "rank": 5
+    },
+    {
+      "name": "recoleta",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "leeds - fulham",
+      "traffic": "1000+",
+      "rank": 7
     },
     {
       "name": "manchester city - hull city",
       "traffic": "10000+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "leverkusen - frankfurt",
       "traffic": "500+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "sassuolo - parma",
       "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "dolarización",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "birmingham city - west ham",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "clima san luis",
-      "traffic": "200+",
       "rank": 10
     }
   ]
