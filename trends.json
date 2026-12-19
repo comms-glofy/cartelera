@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T23:00:23Z",
+  "updated": "2026-12-19T23:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "el litoral",
-      "traffic": "100+",
+      "name": "hornets - trail blazers",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "colom",
-      "traffic": "100+",
+      "name": "loteria de santa fe",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "supercopa argentina",
-      "traffic": "100+",
+      "name": "river versus belgrano",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "river plate - belgrano",
-      "traffic": "200000+",
+      "name": "once caldas - américa",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "lago superior",
+      "name": "el litoral",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "posiciones de fc barcelona contra real sociedad",
-      "traffic": "5000+",
+      "name": "supercopa argentina",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "lucas beltrán",
-      "traffic": "500+",
+      "name": "colom",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "colo",
-      "traffic": "200+",
+      "name": "river plate - belgrano",
+      "traffic": "200000+",
       "rank": 8
     },
     {
-      "name": "nazareno solis",
-      "traffic": "100+",
+      "name": "lago superior",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "enero",
-      "traffic": "200+",
+      "name": "lucas beltrán",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
