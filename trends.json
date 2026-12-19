@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T14:30:21Z",
+  "updated": "2026-12-19T15:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "manchester city - hull city",
-      "traffic": "1000+",
+      "name": "tini",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "leverkusen - frankfurt",
+      "name": "valencia c. f. - rcd espanyol",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "sassuolo - parma",
-      "traffic": "200+",
+      "name": "recoleta",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "dolarización",
-      "traffic": "100+",
+      "name": "leeds - fulham",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "birmingham city - west ham",
-      "traffic": "100+",
+      "name": "manchester city - hull city",
+      "traffic": "5000+",
       "rank": 5
     },
     {
-      "name": "clima san luis",
+      "name": "leverkusen - frankfurt",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "cecilia bolocco",
-      "traffic": "100+",
+      "name": "sassuolo - parma",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "sevilla - racing de santander",
-      "traffic": "1000+",
+      "name": "dolarización",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "carolina baldini",
-      "traffic": "200+",
+      "name": "birmingham city - west ham",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "martín menem",
-      "traffic": "500+",
+      "name": "clima san luis",
+      "traffic": "200+",
       "rank": 10
     }
   ]
