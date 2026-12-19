@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T09:00:23Z",
+  "updated": "2026-12-19T09:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "alerta roja",
+      "name": "felicidades película netflix",
       "traffic": "500+",
       "rank": 1
     },
     {
+      "name": "alerta roja",
+      "traffic": "500+",
+      "rank": 2
+    },
+    {
       "name": "clima trelew",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "gaspi",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "knockout",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "grizzlies - rockets",
       "traffic": "100+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "delicia mamani desaparecida",
       "traffic": "2000+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "recopa sudamericana",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "china",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "alvaro montoro",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "heat - clippers",
-      "traffic": "200+",
       "rank": 10
     }
   ]
