@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T00:00:21Z",
+  "updated": "2026-12-19T00:30:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "la velada del año",
-      "traffic": "200+",
+      "name": "flor vigna",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "raptors - warriors",
+      "name": "wizards - knicks",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "julián santero",
-      "traffic": "200+",
+      "name": "amoníaco",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "geneviève bujold",
-      "traffic": "200+",
+      "name": "la velada del año",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "cristina fernández de kirchner",
-      "traffic": "200+",
+      "name": "raptors - warriors",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "cadena nacional",
+      "name": "julián santero",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "belgrano vs river",
-      "traffic": "500+",
+      "name": "velada del año",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "clima tucumán",
-      "traffic": "100+",
+      "name": "geneviève bujold",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "el tiempo en san miguel de tucumán",
-      "traffic": "100+",
+      "name": "cristina fernández de kirchner",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "cami mayan",
-      "traffic": "2000+",
+      "name": "belgrano vs river",
+      "traffic": "500+",
       "rank": 10
     }
   ]
