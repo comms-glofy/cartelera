@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-19T04:30:22Z",
+  "updated": "2026-12-19T05:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "grizzlies - rockets",
+      "name": "alerta roja",
       "traffic": "100+",
       "rank": 1
     },
     {
+      "name": "clima trelew",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "knockout",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "grizzlies - rockets",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
       "name": "delicia mamani desaparecida",
       "traffic": "1000+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "brunenger accidente",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "recopa sudamericana",
       "traffic": "200+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "china",
       "traffic": "200+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "alvaro montoro",
       "traffic": "100+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "heat - clippers",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "whitecaps - new england",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "indio solari",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "loteria de santa fe",
-      "traffic": "100+",
       "rank": 10
     }
   ]
