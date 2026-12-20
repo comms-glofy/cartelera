@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-20T05:00:20Z",
+  "updated": "2026-12-20T05:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "racing",
-      "traffic": "100+",
+      "name": "sampacho",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "20 de diciembre",
+      "name": "racing",
       "traffic": "100+",
       "rank": 2
     },
     {
+      "name": "20 de diciembre",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
       "name": "miniserie",
       "traffic": "500+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "luli gonzalez",
       "traffic": "1000+",
-      "rank": 4
-    },
-    {
-      "name": "bills - bears",
-      "traffic": "100+",
       "rank": 5
     },
     {
