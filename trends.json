@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-20T12:00:24Z",
+  "updated": "2026-12-20T12:30:35Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "fiorentina - bolonia",
-      "traffic": "1000+",
+      "name": "alerta meteorológica",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "martín migueles",
-      "traffic": "200+",
+      "name": "la nueva provincia",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "inundación",
-      "traffic": "100+",
+      "name": "fiorentina",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "lluvia",
+      "name": "fiorentina - bolonia",
       "traffic": "2000+",
       "rank": 4
     },
     {
+      "name": "martín migueles",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "inundación",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "lluvia",
+      "traffic": "2000+",
+      "rank": 7
+    },
+    {
       "name": "confederación general del trabajo de la república argentina",
       "traffic": "200+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "nicolás otamendi",
       "traffic": "1000+",
-      "rank": 6
-    },
-    {
-      "name": "a",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "clima concordia",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "sampacho",
-      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "racing",
+      "name": "a",
       "traffic": "200+",
       "rank": 10
     }
