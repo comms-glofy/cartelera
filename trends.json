@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-20T12:30:35Z",
+  "updated": "2026-12-20T13:00:37Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "alerta meteorológica",
-      "traffic": "500+",
+      "name": "boxeo",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "la nueva provincia",
-      "traffic": "100+",
+      "name": "asignación universal por hijo",
+      "traffic": "2000+",
       "rank": 2
     },
     {
-      "name": "fiorentina",
+      "name": "fiorentina contra bologna fc",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "fiorentina - bolonia",
-      "traffic": "2000+",
+      "name": "alerta meteorológica",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "martín migueles",
+      "name": "la nueva provincia",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "inundación",
+      "name": "fiorentina",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "lluvia",
+      "name": "fiorentina - bolonia",
       "traffic": "2000+",
       "rank": 7
     },
     {
-      "name": "confederación general del trabajo de la república argentina",
-      "traffic": "200+",
+      "name": "martín migueles",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "nicolás otamendi",
-      "traffic": "1000+",
+      "name": "inundación",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "a",
-      "traffic": "200+",
+      "name": "lluvia",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
