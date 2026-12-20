@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-20T09:00:33Z",
+  "updated": "2026-12-20T09:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "a",
-      "traffic": "200+",
+      "name": "nicolás otamendi",
+      "traffic": "500+",
       "rank": 1
+    },
+    {
+      "name": "a",
+      "traffic": "1000+",
+      "rank": 2
     },
     {
       "name": "clima concordia",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "sampacho",
       "traffic": "500+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "racing",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "20 de diciembre",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "bom",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "miniserie",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "luli gonzalez",
       "traffic": "1000+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "tamara pettinato",
       "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "río mapocho",
-      "traffic": "100+",
       "rank": 10
     }
   ]
