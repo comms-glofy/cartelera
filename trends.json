@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-20T03:30:22Z",
+  "updated": "2026-12-20T04:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "20 de diciembre",
+      "name": "racing",
       "traffic": "100+",
       "rank": 1
     },
     {
+      "name": "daniel betancourth",
+      "traffic": "500+",
+      "rank": 2
+    },
+    {
+      "name": "20 de diciembre",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
       "name": "miniserie",
       "traffic": "200+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "luli gonzalez",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "bills - bears",
       "traffic": "100+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "río mapocho",
       "traffic": "100+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "nuggets - lakers",
-      "traffic": "1000+",
-      "rank": 6
+      "traffic": "2000+",
+      "rank": 8
     },
     {
       "name": "cayetano",
       "traffic": "2000+",
-      "rank": 7
-    },
-    {
-      "name": "lautaro rivero",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "fuerzas armadas",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "pampita",
+      "name": "lautaro rivero",
       "traffic": "200+",
       "rank": 10
     }
