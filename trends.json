@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-20T14:02:01Z",
+  "updated": "2026-12-20T14:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "cristian auguadra",
+      "name": "torino - cagliari",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "sunderland afc - crystal palace",
+      "name": "venezia - monza",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "nottingham forest - everton",
-      "traffic": "200+",
+      "name": "nochebuena",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "brighton - ipswich",
-      "traffic": "200+",
+      "name": "lampedusa",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "rayo vallecano - málaga",
-      "traffic": "200+",
+      "name": "cristian auguadra",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "el destape web",
-      "traffic": "2000+",
+      "name": "sunderland afc - crystal palace",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "asignación universal por hijo",
-      "traffic": "5000+",
+      "name": "nottingham forest - everton",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "fiorentina contra bologna fc",
+      "name": "brighton - ipswich",
       "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "la nueva provincia",
-      "traffic": "200+",
+      "name": "rayo vallecano - málaga",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "concurso",
-      "traffic": "100+",
+      "name": "el destape web",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
