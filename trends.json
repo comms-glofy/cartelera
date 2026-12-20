@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-20T16:12:28Z",
+  "updated": "2026-12-20T16:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "monza fc",
-      "traffic": "100+",
+      "name": "posiciones de rayo vallecano contra málaga cf",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "arsenal - manchester united",
-      "traffic": "2000+",
+      "name": "monza fc",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "arsenal - manchester united",
+      "traffic": "5000+",
+      "rank": 3
     },
     {
       "name": "paris fc",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "everton",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "al-nassr - al-kholood club",
-      "traffic": "1000+",
-      "rank": 5
+      "traffic": "2000+",
+      "rank": 6
+    },
+    {
+      "name": "crystal palace",
+      "traffic": "200+",
+      "rank": 7
     },
     {
       "name": "bahía blanca",
       "traffic": "100+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "perro",
       "traffic": "1000+",
-      "rank": 7
-    },
-    {
-      "name": "friburgo - stuttgart",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "la página millonaria",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "lyon - as nancy lorraine",
+      "name": "friburgo - stuttgart",
       "traffic": "200+",
       "rank": 10
     }
