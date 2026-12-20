@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-20T01:30:19Z",
+  "updated": "2026-12-20T01:39:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "estatua",
-      "traffic": "1000+",
+      "name": "cayetano",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "fuerzas armadas",
+      "name": "nuggets - lakers",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "pampita",
-      "traffic": "100+",
+      "name": "lautaro rivero",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "martinez quarta",
-      "traffic": "500+",
+      "name": "estatua",
+      "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "betancourt",
+      "name": "fuerzas armadas",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "matías gazzani",
+      "name": "quiniela nocturna",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "juan cruz yacopini",
+      "name": "pampita",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "nfl",
+      "name": "martinez quarta",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "mavericks - bulls",
+      "name": "betancourt",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "quiniela nacional nocturna",
-      "traffic": "1000+",
+      "name": "matías gazzani",
+      "traffic": "200+",
       "rank": 10
     }
   ]
