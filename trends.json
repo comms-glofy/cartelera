@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-20T11:30:21Z",
+  "updated": "2026-12-20T12:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
       "name": "fiorentina - bolonia",
-      "traffic": "200+",
+      "traffic": "1000+",
       "rank": 1
     },
     {
       "name": "martín migueles",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "lluvia",
-      "traffic": "1000+",
+      "name": "inundación",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "confederación general del trabajo de la república argentina",
-      "traffic": "100+",
+      "name": "lluvia",
+      "traffic": "2000+",
       "rank": 4
+    },
+    {
+      "name": "confederación general del trabajo de la república argentina",
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "nicolás otamendi",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "a",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "clima concordia",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "sampacho",
-      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "racing",
-      "traffic": "200+",
+      "name": "sampacho",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "20 de diciembre",
+      "name": "racing",
       "traffic": "200+",
       "rank": 10
     }
