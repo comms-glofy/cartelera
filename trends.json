@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:00:36Z",
+  "updated": "2026-12-20T03:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -29,8 +29,8 @@
       "rank": 5
     },
     {
-      "name": "felicidades",
-      "traffic": "500+",
+      "name": "nuggets - lakers",
+      "traffic": "1000+",
       "rank": 6
     },
     {
@@ -39,18 +39,18 @@
       "rank": 7
     },
     {
-      "name": "nuggets - lakers",
-      "traffic": "1000+",
-      "rank": 8
-    },
-    {
       "name": "lautaro rivero",
       "traffic": "200+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "fuerzas armadas",
       "traffic": "500+",
+      "rank": 9
+    },
+    {
+      "name": "pampita",
+      "traffic": "200+",
       "rank": 10
     }
   ]
