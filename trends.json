@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-20T14:30:18Z",
+  "updated": "2026-12-20T15:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "torino - cagliari",
-      "traffic": "100+",
+      "name": "lyon - as nancy lorraine",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "venezia - monza",
-      "traffic": "200+",
+      "name": "stellenbosch fc - mamelodi sundowns",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "nochebuena",
-      "traffic": "100+",
+      "name": "celta de vigo - atlético madrid",
+      "traffic": "2000+",
       "rank": 3
     },
     {
-      "name": "lampedusa",
+      "name": "paso de la patria",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "cristian auguadra",
-      "traffic": "100+",
+      "name": "franco mastantuono",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "sunderland afc - crystal palace",
-      "traffic": "500+",
+      "name": "torino - cagliari",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "nottingham forest - everton",
+      "name": "venezia - monza",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "brighton - ipswich",
-      "traffic": "500+",
+      "name": "nochebuena",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "rayo vallecano - málaga",
-      "traffic": "500+",
+      "name": "lampedusa",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "el destape web",
-      "traffic": "2000+",
+      "name": "cristian auguadra",
+      "traffic": "200+",
       "rank": 10
     }
   ]
