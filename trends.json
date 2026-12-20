@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-20T20:30:16Z",
+  "updated": "2026-12-20T21:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "caniggia",
+      "traffic": "500+",
+      "rank": 1
+    },
+    {
+      "name": "club atlético newell's old boys",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "precio dolar hoy",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "copa argentina 2027",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "nets - wizards",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "arsenal de sarandi",
+      "traffic": "1000+",
+      "rank": 6
+    },
+    {
+      "name": "napoli vs",
+      "traffic": "100+",
+      "rank": 7
+    },
+    {
       "name": "farid chaâl",
       "traffic": "100+",
-      "rank": 1
+      "rank": 8
     },
     {
       "name": "schalke 04",
       "traffic": "200+",
-      "rank": 2
-    },
-    {
-      "name": "posiciones de alavés contra elche c. f.",
-      "traffic": "200+",
-      "rank": 3
-    },
-    {
-      "name": "deportivo - real madrid",
-      "traffic": "10000+",
-      "rank": 4
-    },
-    {
-      "name": "atalanta - napoli",
-      "traffic": "2000+",
-      "rank": 5
-    },
-    {
-      "name": "psv",
-      "traffic": "500+",
-      "rank": 6
-    },
-    {
-      "name": "raúl padovani murió",
-      "traffic": "10000+",
-      "rank": 7
-    },
-    {
-      "name": "mauricio macri",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "atalanta",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "batistuta",
+      "name": "posiciones de alavés contra elche c. f.",
       "traffic": "200+",
       "rank": 10
     }
