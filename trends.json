@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-20T01:00:23Z",
+  "updated": "2026-12-20T01:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "mavericks - bulls",
-      "traffic": "200+",
+      "name": "estatua",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "otamendi",
+      "name": "fuerzas armadas",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "quiniela nacional nocturna",
-      "traffic": "500+",
+      "name": "pampita",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "daniel betancourt",
-      "traffic": "100+",
+      "name": "martinez quarta",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "hawks - magic",
-      "traffic": "100+",
+      "name": "betancourt",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "neel nanda",
-      "traffic": "100+",
+      "name": "matías gazzani",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "andrada",
-      "traffic": "200+",
+      "name": "juan cruz yacopini",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "partidos de hoy river",
-      "traffic": "100+",
+      "name": "nfl",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "river vs boca",
-      "traffic": "5000+",
+      "name": "mavericks - bulls",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "ryan gosling",
-      "traffic": "200+",
+      "name": "quiniela nacional nocturna",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
