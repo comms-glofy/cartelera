@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-20T00:30:21Z",
+  "updated": "2026-12-20T01:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "ryan gosling",
+      "name": "mavericks - bulls",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "supercopa internacional",
+      "name": "otamendi",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "gran san juan",
-      "traffic": "200+",
+      "name": "quiniela nacional nocturna",
+      "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "lucas martínez quarta",
+      "name": "daniel betancourt",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "elisa carrió",
+      "name": "hawks - magic",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "ángel correa",
-      "traffic": "1000+",
+      "name": "neel nanda",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "centurion",
+      "name": "andrada",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "almada",
-      "traffic": "200+",
+      "name": "partidos de hoy river",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "olave",
-      "traffic": "200+",
+      "name": "river vs boca",
+      "traffic": "5000+",
       "rank": 9
     },
     {
-      "name": "marcos acuña",
-      "traffic": "500+",
+      "name": "ryan gosling",
+      "traffic": "200+",
       "rank": 10
     }
   ]
