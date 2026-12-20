@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-20T17:00:23Z",
+  "updated": "2026-12-20T17:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "al nassr",
-      "traffic": "500+",
+      "name": "genoa - udinese",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "fc union berlin - hoffenheim",
+      "name": "alavés - elche c. f.",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "besiktas",
-      "traffic": "100+",
+      "name": "posiciones de venezia football club contra ac monza",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "premier",
+      "name": "al nassr",
       "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "ajax",
+      "name": "fc union berlin - hoffenheim",
       "traffic": "200+",
       "rank": 5
     },
     {
+      "name": "besiktas",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "premier",
+      "traffic": "500+",
+      "rank": 7
+    },
+    {
+      "name": "ajax",
+      "traffic": "200+",
+      "rank": 8
+    },
+    {
       "name": "ricardo zielinski",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "posiciones de rayo vallecano contra málaga cf",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "río uruguay",
-      "traffic": "10000+",
-      "rank": 8
-    },
-    {
-      "name": "monza fc",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "arsenal - manchester united",
-      "traffic": "10000+",
       "rank": 10
     }
   ]
