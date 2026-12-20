@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-20T13:00:37Z",
+  "updated": "2026-12-20T13:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "boxeo",
+      "name": "rayo vallecano - málaga",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "asignación universal por hijo",
+      "name": "el destape web",
       "traffic": "2000+",
       "rank": 2
     },
     {
-      "name": "fiorentina contra bologna fc",
-      "traffic": "200+",
+      "name": "asignación universal por hijo",
+      "traffic": "2000+",
       "rank": 3
     },
     {
-      "name": "alerta meteorológica",
+      "name": "fiorentina contra bologna fc",
       "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "la nueva provincia",
-      "traffic": "100+",
+      "name": "alerta meteorológica",
+      "traffic": "1000+",
       "rank": 5
     },
     {
-      "name": "fiorentina",
+      "name": "la nueva provincia",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "fiorentina - bolonia",
-      "traffic": "2000+",
+      "name": "concurso",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "martín migueles",
-      "traffic": "100+",
+      "name": "fiorentina",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "inundación",
-      "traffic": "200+",
+      "name": "fiorentina - bolonia",
+      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "lluvia",
-      "traffic": "2000+",
+      "name": "martín migueles",
+      "traffic": "200+",
       "rank": 10
     }
   ]
