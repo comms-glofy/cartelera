@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-21T14:00:22Z",
+  "updated": "2026-12-21T14:30:40Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "taquilla",
+      "name": "anmat",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "juan pablo baylac",
+      "name": "elías gómez",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "tini stoessel",
-      "traffic": "500+",
+      "name": "cbc",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "feriados 2027",
-      "traffic": "500+",
+      "name": "openai",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "servicio meteorológico",
-      "traffic": "2000+",
+      "name": "taquilla",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "movistar arena",
-      "traffic": "2000+",
+      "name": "juan pablo baylac",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "bcra",
+      "name": "tini stoessel",
       "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "torneo federal a",
-      "traffic": "200+",
+      "name": "feriados 2027",
+      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "bom",
-      "traffic": "500+",
+      "name": "servicio meteorológico",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "denuncia",
-      "traffic": "500+",
+      "name": "movistar arena",
+      "traffic": "5000+",
       "rank": 10
     }
   ]
