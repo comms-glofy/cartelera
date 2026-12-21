@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-21T12:30:22Z",
+  "updated": "2026-12-21T13:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "denuncia",
-      "traffic": "200+",
+      "name": "servicio meteorológico",
+      "traffic": "500+",
       "rank": 1
+    },
+    {
+      "name": "movistar arena",
+      "traffic": "1000+",
+      "rank": 2
+    },
+    {
+      "name": "bcra",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "torneo federal a",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "denuncia",
+      "traffic": "500+",
+      "rank": 5
     },
     {
       "name": "boletin oficial",
       "traffic": "200+",
-      "rank": 2
+      "rank": 6
     },
     {
       "name": "daniel betancourth",
       "traffic": "500+",
-      "rank": 3
+      "rank": 7
     },
     {
       "name": "abc",
-      "traffic": "1000+",
-      "rank": 4
+      "traffic": "2000+",
+      "rank": 8
     },
     {
       "name": "frankie valli",
       "traffic": "200+",
-      "rank": 5
+      "rank": 9
     },
     {
       "name": "televisión",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "clima quilmes",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "boxeo",
-      "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "asueto 24 y 31 de diciembre 2026",
-      "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "clima",
-      "traffic": "1000000+",
       "rank": 10
     }
   ]
