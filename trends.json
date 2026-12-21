@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-21T17:00:24Z",
+  "updated": "2026-12-21T17:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "trabzonspor",
+      "name": "paso de la patria",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "2026",
-      "traffic": "500+",
+      "name": "al ittihad - al-shabab",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "moria casán",
-      "traffic": "200+",
+      "name": "pavón",
+      "traffic": "2000+",
       "rank": 3
     },
     {
-      "name": "martín migueles",
+      "name": "trabzonspor",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "moratoria",
+      "name": "2026",
       "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "fausto vera",
+      "name": "moria casán",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "potencia mundial",
+      "name": "martín migueles",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "ciberataque",
-      "traffic": "2000+",
+      "name": "moratoria",
+      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "bancor",
+      "name": "fausto vera",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "anmat",
-      "traffic": "100+",
+      "name": "potencia mundial",
+      "traffic": "200+",
       "rank": 10
     }
   ]
