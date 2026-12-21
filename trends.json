@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-21T18:30:23Z",
+  "updated": "2026-12-21T19:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "rio ave - benfica",
-      "traffic": "500+",
+      "name": "san juan",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "radio con vos",
+      "name": "denisse gonzález",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "paulo ferrari",
-      "traffic": "200+",
+      "name": "asociación del fútbol argentino",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "marcos acuña",
+      "name": "diego barroetavena",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "paso de la patria",
-      "traffic": "200+",
+      "name": "rio ave - benfica",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "al ittihad - al-shabab",
-      "traffic": "500+",
+      "name": "bercovich",
+      "traffic": "2000+",
       "rank": 6
     },
     {
-      "name": "pavón",
-      "traffic": "200+",
+      "name": "paulo ferrari",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "trabzonspor",
+      "name": "marcos acuña",
       "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "2026",
-      "traffic": "2000+",
+      "name": "paso de la patria",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "moria casán",
-      "traffic": "200+",
+      "name": "al ittihad - al-shabab",
+      "traffic": "500+",
       "rank": 10
     }
   ]
