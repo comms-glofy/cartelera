@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-21T18:00:29Z",
+  "updated": "2026-12-21T18:30:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "paulo ferrari",
-      "traffic": "200+",
+      "name": "rio ave - benfica",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "marcos acuña",
+      "name": "radio con vos",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "paso de la patria",
-      "traffic": "100+",
+      "name": "paulo ferrari",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "al ittihad - al-shabab",
+      "name": "marcos acuña",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "pavón",
-      "traffic": "2000+",
+      "name": "paso de la patria",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "trabzonspor",
+      "name": "al ittihad - al-shabab",
       "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "2026",
-      "traffic": "1000+",
+      "name": "pavón",
+      "traffic": "200+",
       "rank": 7
+    },
+    {
+      "name": "trabzonspor",
+      "traffic": "500+",
+      "rank": 8
+    },
+    {
+      "name": "2026",
+      "traffic": "2000+",
+      "rank": 9
     },
     {
       "name": "moria casán",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "martín migueles",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "moratoria",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
