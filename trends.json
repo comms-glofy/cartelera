@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-21T16:00:24Z",
+  "updated": "2026-12-21T16:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "potencia mundial",
+      "name": "martín migueles",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "dolar blue hoy",
-      "traffic": "2000+",
+      "name": "moratoria",
+      "traffic": "500+",
       "rank": 2
+    },
+    {
+      "name": "fausto vera",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "potencia mundial",
+      "traffic": "100+",
+      "rank": 4
     },
     {
       "name": "ciberataque",
       "traffic": "2000+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "bancor",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "anmat",
       "traffic": "100+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "openai",
-      "traffic": "500+",
-      "rank": 6
-    },
-    {
-      "name": "cbc",
-      "traffic": "500+",
-      "rank": 7
+      "traffic": "1000+",
+      "rank": 8
     },
     {
       "name": "elías gómez",
       "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "taquilla",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "juan pablo baylac",
-      "traffic": "2000+",
+      "name": "cbc",
+      "traffic": "500+",
       "rank": 10
     }
   ]
