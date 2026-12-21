@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-21T10:30:20Z",
+  "updated": "2026-12-21T11:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "smn",
-      "traffic": "500+",
+      "name": "boxeo",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "clima",
-      "traffic": "100000+",
+      "name": "asueto 24 y 31 de diciembre 2026",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "tiempo",
-      "traffic": "20000+",
+      "name": "temperatura buenos aires",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "weather",
-      "traffic": "500+",
+      "name": "clima",
+      "traffic": "1000000+",
       "rank": 4
     },
     {
       "name": "accuweather",
-      "traffic": "2000+",
-      "rank": 5
-    },
-    {
-      "name": "pronostico mar del plata",
       "traffic": "500+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "pronostico rosario",
       "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "clima mar del plata",
+      "traffic": "500+",
       "rank": 7
     },
     {
@@ -44,13 +44,13 @@
       "rank": 8
     },
     {
-      "name": "el tiempo en rosario",
-      "traffic": "100+",
+      "name": "clima merlo",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "clima merlo",
-      "traffic": "200+",
+      "name": "clima hoy",
+      "traffic": "5000+",
       "rank": 10
     }
   ]
