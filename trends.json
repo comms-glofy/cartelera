@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21T13:30:19Z",
+  "updated": "2026-12-21T14:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "tini stoessel",
-      "traffic": "500+",
+      "name": "taquilla",
+      "traffic": "100+",
       "rank": 1
     },
     {
@@ -14,43 +14,43 @@
       "rank": 2
     },
     {
-      "name": "feriados 2027",
+      "name": "tini stoessel",
       "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "servicio meteorológico",
-      "traffic": "100+",
+      "name": "feriados 2027",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "movistar arena",
+      "name": "servicio meteorológico",
       "traffic": "2000+",
       "rank": 5
     },
     {
-      "name": "bcra",
-      "traffic": "500+",
+      "name": "movistar arena",
+      "traffic": "2000+",
       "rank": 6
     },
     {
-      "name": "torneo federal a",
-      "traffic": "100+",
+      "name": "bcra",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "bom",
+      "name": "torneo federal a",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "denuncia",
+      "name": "bom",
       "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "boletin oficial",
-      "traffic": "200+",
+      "name": "denuncia",
+      "traffic": "500+",
       "rank": 10
     }
   ]
