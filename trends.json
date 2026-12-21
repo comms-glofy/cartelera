@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-21T21:30:30Z",
+  "updated": "2026-12-21T22:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "el niño",
-      "traffic": "2000+",
+      "name": "belgrano cargas",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "cotizacion del dolar",
-      "traffic": "5000+",
+      "name": "película de superhéroes",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "intendente de paso de la patria",
-      "traffic": "500+",
+      "name": "porto vs",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "posiciones de rio ave contra benfica",
+      "name": "sandra pettovello",
       "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "chelsea",
+      "name": "el niño",
       "traffic": "2000+",
       "rank": 5
     },
     {
-      "name": "alysson",
-      "traffic": "200+",
+      "name": "cotizacion del dolar",
+      "traffic": "5000+",
       "rank": 6
     },
     {
-      "name": "lockheed martin f-16 fighting falcon",
-      "traffic": "200+",
+      "name": "intendente de paso de la patria",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "aston villa",
-      "traffic": "200+",
+      "name": "posiciones de rio ave contra benfica",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "opus 5.6",
-      "traffic": "200+",
+      "name": "alysson",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "avión",
-      "traffic": "100+",
+      "name": "lockheed martin f-16 fighting falcon",
+      "traffic": "500+",
       "rank": 10
     }
   ]
