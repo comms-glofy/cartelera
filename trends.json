@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-21T15:00:21Z",
+  "updated": "2026-12-21T15:30:34Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "ciberataque",
-      "traffic": "200+",
+      "name": "dolar blue hoy",
+      "traffic": "2000+",
       "rank": 1
+    },
+    {
+      "name": "ciberataque",
+      "traffic": "500+",
+      "rank": 2
     },
     {
       "name": "bancor",
       "traffic": "200+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "anmat",
       "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "cbc",
-      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "elías gómez",
-      "traffic": "200+",
+      "name": "openai",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "openai",
-      "traffic": "200+",
+      "name": "cbc",
+      "traffic": "500+",
       "rank": 6
+    },
+    {
+      "name": "elías gómez",
+      "traffic": "500+",
+      "rank": 7
     },
     {
       "name": "taquilla",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "juan pablo baylac",
-      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "tini stoessel",
-      "traffic": "1000+",
+      "name": "juan pablo baylac",
+      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "feriados 2027",
-      "traffic": "1000+",
+      "name": "tini stoessel",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
