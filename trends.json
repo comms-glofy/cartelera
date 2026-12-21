@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-21T14:30:40Z",
+  "updated": "2026-12-21T15:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "anmat",
-      "traffic": "100+",
+      "name": "ciberataque",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "elías gómez",
+      "name": "bancor",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "cbc",
-      "traffic": "200+",
+      "name": "anmat",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "openai",
+      "name": "cbc",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "taquilla",
-      "traffic": "100+",
+      "name": "elías gómez",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "juan pablo baylac",
-      "traffic": "500+",
+      "name": "openai",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "tini stoessel",
-      "traffic": "1000+",
+      "name": "taquilla",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "feriados 2027",
+      "name": "juan pablo baylac",
       "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "servicio meteorológico",
+      "name": "tini stoessel",
       "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "movistar arena",
-      "traffic": "5000+",
+      "name": "feriados 2027",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
