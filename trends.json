@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-21T09:30:21Z",
+  "updated": "2026-12-21T10:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "el clima",
-      "traffic": "100+",
+      "name": "clima mar del plata",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "clima hoy",
-      "traffic": "1000+",
+      "name": "el tiempo en rosario",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "pronostico",
-      "traffic": "2000+",
+      "name": "clima buenos aires",
+      "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "clima de hoy",
-      "traffic": "100+",
+      "name": "clima hoy",
+      "traffic": "2000+",
       "rank": 4
     },
     {
-      "name": "contexto",
+      "name": "clima moreno",
       "traffic": "100+",
       "rank": 5
     },
     {
+      "name": "pronostico",
+      "traffic": "2000+",
+      "rank": 6
+    },
+    {
+      "name": "clima de hoy",
+      "traffic": "100+",
+      "rank": 7
+    },
+    {
+      "name": "contexto",
+      "traffic": "200+",
+      "rank": 8
+    },
+    {
       "name": "temblor tucuman",
       "traffic": "5000+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "lance henriksen",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "loto",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "clippers - pacers",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "betano",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
