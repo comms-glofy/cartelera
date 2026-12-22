@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-22T08:30:40Z",
+  "updated": "2026-12-22T09:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "nfl",
+      "name": "ciberataque supermercados",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "clippers - nuggets",
-      "traffic": "500+",
+      "name": "nfl",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "roblox replay 2026",
+      "name": "clippers - nuggets",
       "traffic": "500+",
       "rank": 3
     },
     {
+      "name": "roblox replay 2026",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
       "name": "mauro icardi",
       "traffic": "1000+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "nacho viale",
       "traffic": "500+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "lakers - pacers",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "detención",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "daniel tinayre",
-      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "fuego",
+      "name": "roblox replay",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "consejo de seguridad de las naciones unidas",
-      "traffic": "100+",
+      "name": "daniel tinayre",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
