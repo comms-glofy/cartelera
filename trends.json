@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-22T12:30:21Z",
+  "updated": "2026-12-22T13:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "tormenta de nieve",
+      "name": "del sud",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "poder judicial",
-      "traffic": "100+",
+      "name": "tormenta de nieve",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "poder judicial santa fe",
+      "name": "poder judicial",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "aire de santa fe",
+      "name": "poder judicial santa fe",
       "traffic": "200+",
       "rank": 4
     },
     {
+      "name": "aire de santa fe",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
       "name": "taller",
       "traffic": "2000+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "fuga de capitales",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "decreto",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "weather",
       "traffic": "500+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "clima",
       "traffic": "100000+",
-      "rank": 9
-    },
-    {
-      "name": "el tiempo en rosario",
-      "traffic": "200+",
       "rank": 10
     }
   ]
