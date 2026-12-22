@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-22T13:00:24Z",
+  "updated": "2026-12-22T13:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "del sud",
-      "traffic": "100+",
+      "name": "clima corrientes",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "tormenta de nieve",
+      "name": "fausto vera",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "poder judicial",
-      "traffic": "200+",
+      "name": "del sud",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "poder judicial santa fe",
+      "name": "tormenta de nieve",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "aire de santa fe",
-      "traffic": "100+",
+      "name": "poder judicial",
+      "traffic": "200+",
       "rank": 5
+    },
+    {
+      "name": "poder judicial santa fe",
+      "traffic": "200+",
+      "rank": 6
     },
     {
       "name": "taller",
       "traffic": "2000+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "fuga de capitales",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "decreto",
       "traffic": "500+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "weather",
       "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "clima",
-      "traffic": "100000+",
       "rank": 10
     }
   ]
