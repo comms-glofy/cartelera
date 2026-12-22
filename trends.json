@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-22T11:30:22Z",
+  "updated": "2026-12-22T12:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "aire de santa fe",
+      "name": "poder judicial",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "taller",
-      "traffic": "1000+",
+      "name": "poder judicial santa fe",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "fuga de capitales",
-      "traffic": "200+",
+      "name": "aire de santa fe",
+      "traffic": "100+",
       "rank": 3
+    },
+    {
+      "name": "taller",
+      "traffic": "1000+",
+      "rank": 4
+    },
+    {
+      "name": "fuga de capitales",
+      "traffic": "500+",
+      "rank": 5
     },
     {
       "name": "decreto",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "la capital",
       "traffic": "100+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "weather",
       "traffic": "500+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "clima",
       "traffic": "100000+",
-      "rank": 7
-    },
-    {
-      "name": "el tiempo en rosario",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "rosario3",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "nfl",
+      "name": "el tiempo en rosario",
       "traffic": "200+",
       "rank": 10
     }
