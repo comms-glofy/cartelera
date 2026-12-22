@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-22T01:00:19Z",
+  "updated": "2026-12-22T01:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "nancy pazos",
-      "traffic": "500+",
+      "name": "tiago palacios",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "spurs - bucks",
+      "name": "el trece en vivo",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "clima mar del plata",
-      "traffic": "1000+",
+      "name": "el once",
+      "traffic": "200+",
       "rank": 3
+    },
+    {
+      "name": "fideicomiso",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "spurs - bucks",
+      "traffic": "500+",
+      "rank": 5
+    },
+    {
+      "name": "nancy pazos",
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "heat - bulls",
       "traffic": "200+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "el once digital",
       "traffic": "100+",
-      "rank": 5
+      "rank": 8
+    },
+    {
+      "name": "clima mar del plata",
+      "traffic": "1000+",
+      "rank": 9
     },
     {
       "name": "mirtha legrand",
       "traffic": "1000+",
-      "rank": 6
-    },
-    {
-      "name": "premios olimpia 2026",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "quiniela nacional nocturna de hoy 21 hs",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "mila kunis",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "cadena nacional",
-      "traffic": "500+",
       "rank": 10
     }
   ]
