@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-22T19:00:20Z",
+  "updated": "2026-12-22T19:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "martín varsavsky",
+      "name": "gustavo del prete",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "alberto poletti",
-      "traffic": "100+",
+      "name": "braga - académico de viseu futebol clube",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "quinielas de hoy en vivo",
-      "traffic": "1000+",
+      "name": "atenas de rio cuarto",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "chris hemsworth",
-      "traffic": "200+",
+      "name": "martín varsavsky",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "clima catamarca",
+      "name": "alberto poletti",
       "traffic": "100+",
       "rank": 5
     },
     {
+      "name": "quinielas de hoy en vivo",
+      "traffic": "1000+",
+      "rank": 6
+    },
+    {
+      "name": "chris hemsworth",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "clima catamarca",
+      "traffic": "100+",
+      "rank": 8
+    },
+    {
       "name": "noche de los shoppings",
       "traffic": "100+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "cotizacion dolar blue hoy",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "fenerbahçe - 24 erzincanspor",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "primera división de argentina",
-      "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "entradas river inter miami",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
