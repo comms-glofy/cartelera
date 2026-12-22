@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-22T11:00:22Z",
+  "updated": "2026-12-22T11:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "fuga de capitales",
-      "traffic": "200+",
+      "name": "aire de santa fe",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "decreto",
-      "traffic": "500+",
+      "name": "taller",
+      "traffic": "1000+",
       "rank": 2
+    },
+    {
+      "name": "fuga de capitales",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "decreto",
+      "traffic": "200+",
+      "rank": 4
     },
     {
       "name": "la capital",
       "traffic": "100+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "weather",
       "traffic": "500+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "clima",
       "traffic": "100000+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "el tiempo en rosario",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "enero",
-      "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "rosario3",
-      "traffic": "200+",
-      "rank": 8
+      "traffic": "500+",
+      "rank": 9
     },
     {
       "name": "nfl",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "clippers - nuggets",
-      "traffic": "500+",
       "rank": 10
     }
   ]
