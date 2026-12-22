@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-22T23:00:17Z",
+  "updated": "2026-12-22T23:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima tucuman",
-      "traffic": "1000+",
+      "name": "la niña",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "veto",
-      "traffic": "1000+",
+      "name": "reforma",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "22 de diciembre",
-      "traffic": "100000+",
+      "name": "comercio",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "empleado",
-      "traffic": "200+",
+      "name": "playstation store",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "diego latorre",
-      "traffic": "200+",
+      "name": "luna llena diciembre 2026",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "claudio tapia",
-      "traffic": "200+",
+      "name": "edwin van der sar",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "muere richard portnow",
-      "traffic": "500+",
+      "name": "rauw alejandro",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "quiniela de hoy",
+      "name": "clima tucuman",
       "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "islas malvinas",
-      "traffic": "2000+",
+      "name": "veto",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "rodrigo rey",
-      "traffic": "200+",
+      "name": "22 de diciembre",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
