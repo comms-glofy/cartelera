@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-22T10:00:22Z",
+  "updated": "2026-12-22T10:30:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "tiempo en rosario",
-      "traffic": "5000+",
+      "name": "fuga de capitales",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "nfl",
-      "traffic": "200+",
+      "name": "la capital",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "clippers - nuggets",
+      "name": "weather",
       "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "roblox replay 2026",
-      "traffic": "200+",
+      "name": "clima",
+      "traffic": "100000+",
       "rank": 4
     },
     {
-      "name": "mauro icardi",
-      "traffic": "1000+",
+      "name": "nfl",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "nacho viale",
+      "name": "clippers - nuggets",
       "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "lakers - pacers",
-      "traffic": "2000+",
+      "name": "roblox replay 2026",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "detención",
-      "traffic": "200+",
+      "name": "mauro icardi",
+      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "moria casan",
-      "traffic": "200+",
+      "name": "nacho viale",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "roblox replay",
-      "traffic": "200+",
+      "name": "lakers - pacers",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
