@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-22T07:00:24Z",
+  "updated": "2026-12-22T07:30:40Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "nfl",
-      "traffic": "200+",
-      "rank": 1
-    },
-    {
       "name": "clippers - nuggets",
       "traffic": "500+",
-      "rank": 2
+      "rank": 1
     },
     {
       "name": "roblox replay 2026",
       "traffic": "500+",
-      "rank": 3
+      "rank": 2
     },
     {
       "name": "mauro icardi",
       "traffic": "1000+",
-      "rank": 4
+      "rank": 3
     },
     {
       "name": "nacho viale",
       "traffic": "500+",
-      "rank": 5
+      "rank": 4
     },
     {
       "name": "lakers - pacers",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "detención",
       "traffic": "200+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "daniel tinayre",
       "traffic": "1000+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "fuego",
       "traffic": "200+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "consejo de seguridad de las naciones unidas",
       "traffic": "100+",
+      "rank": 9
+    },
+    {
+      "name": "nave de xuxa",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
