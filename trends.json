@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-22T22:00:20Z",
+  "updated": "2026-12-22T22:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "claudio tapia",
-      "traffic": "200+",
+      "name": "clima tucuman",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "diego latorre",
-      "traffic": "100+",
+      "name": "veto",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "quiniela de hoy",
-      "traffic": "2000+",
+      "name": "empleado",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "muere richard portnow",
+      "name": "claudio tapia",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "islas malvinas",
-      "traffic": "1000+",
+      "name": "diego latorre",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "rodrigo rey",
-      "traffic": "100+",
+      "name": "muere richard portnow",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "sporting cp",
-      "traffic": "200+",
+      "name": "smn caba",
+      "traffic": "100000+",
       "rank": 7
     },
     {
-      "name": "sporting lisboa",
-      "traffic": "200+",
+      "name": "quiniela de hoy",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "tormenta invernal",
-      "traffic": "100+",
+      "name": "desregulación",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "serie de televisión",
-      "traffic": "100+",
+      "name": "islas malvinas",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
