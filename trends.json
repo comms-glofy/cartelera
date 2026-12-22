@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-22T02:30:21Z",
+  "updated": "2026-12-22T03:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "moria casan",
-      "traffic": "1000+",
+      "name": "lakers - pacers",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "premios olimpia",
+      "name": "detención",
       "traffic": "100+",
       "rank": 2
     },
     {
+      "name": "moria casan",
+      "traffic": "1000+",
+      "rank": 3
+    },
+    {
       "name": "susana gimenez",
       "traffic": "10000+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "roblox replay",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "name": "daniel tinayre",
+      "traffic": "1000+",
+      "rank": 6
     },
     {
       "name": "fuego",
       "traffic": "100+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "consejo de seguridad de las naciones unidas",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "nave de xuxa",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "canal 13",
-      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "timberwolves - suns",
-      "traffic": "100+",
+      "name": "nave de xuxa",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "la cámpora",
-      "traffic": "200+",
+      "name": "canal 13",
+      "traffic": "500+",
       "rank": 10
     }
   ]
