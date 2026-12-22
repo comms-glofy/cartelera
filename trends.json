@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-22T17:00:24Z",
+  "updated": "2026-12-22T17:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "fixture liga argentina",
-      "traffic": "1000+",
+      "name": "vestido tini",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "cristian medina",
-      "traffic": "200+",
+      "name": "temperatura tucuman",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "river vs inter de miami",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "rodrigo de paul",
+      "traffic": "1000+",
+      "rank": 4
+    },
+    {
+      "name": "fixture liga argentina",
+      "traffic": "1000+",
+      "rank": 5
     },
     {
       "name": "entrevista milei rosemblat",
       "traffic": "200+",
-      "rank": 3
-    },
-    {
-      "name": "de paul",
-      "traffic": "100+",
-      "rank": 4
-    },
-    {
-      "name": "river id",
-      "traffic": "2000+",
-      "rank": 5
-    },
-    {
-      "name": "jana maradona",
-      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "clima salta",
+      "name": "cristian medina",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "spider-man: brand new day",
-      "traffic": "100+",
+      "name": "river id",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "tn",
-      "traffic": "500+",
+      "name": "sorteo copa argentina 2027",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "c5n",
-      "traffic": "100+",
+      "name": "clima salta",
+      "traffic": "500+",
       "rank": 10
     }
   ]
