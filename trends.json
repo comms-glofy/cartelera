@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-22T14:00:21Z",
+  "updated": "2026-12-22T14:30:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "factura",
+      "name": "christian horner",
       "traffic": "100+",
       "rank": 1
     },
     {
+      "name": "riesgo de inundación repentina",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "carmen barbieri",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "factura",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
       "name": "naufragio",
       "traffic": "100+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "clima corrientes",
       "traffic": "500+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "fausto vera",
       "traffic": "200+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "del sud",
       "traffic": "200+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "tormenta de nieve",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "poder judicial",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "aire de santa fe",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "taller",
-      "traffic": "5000+",
       "rank": 9
     },
     {
-      "name": "fuga de capitales",
-      "traffic": "2000+",
+      "name": "poder judicial",
+      "traffic": "200+",
       "rank": 10
     }
   ]
