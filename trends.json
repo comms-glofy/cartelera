@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-23T21:30:19Z",
+  "updated": "2026-12-23T22:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "mauricio pochettino",
+      "name": "autopista córdoba - rosario",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "santilli",
+      "name": "icardi a river",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "miguel ángel pichetto",
-      "traffic": "100+",
+      "name": "mauricio pochettino",
+      "traffic": "200+",
       "rank": 3
+    },
+    {
+      "name": "santilli",
+      "traffic": "100+",
+      "rank": 4
     },
     {
       "name": "clima trelew",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "name": "agua y saneamientos argentinos",
+      "traffic": "100+",
+      "rank": 6
     },
     {
       "name": "apagón eléctrico",
       "traffic": "5000+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "caja de retiros, jubilaciones y pensiones de las policías de la provincia de buenos aires",
-      "traffic": "200+",
-      "rank": 6
+      "traffic": "500+",
+      "rank": 8
     },
     {
       "name": "tondela - sport lisboa e benfica \"b\"",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "la noche de los shopping",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "faustino oro",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "basura",
-      "traffic": "100+",
+      "name": "la noche de los shopping",
+      "traffic": "200+",
       "rank": 10
     }
   ]
