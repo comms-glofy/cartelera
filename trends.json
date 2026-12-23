@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-23T11:00:31Z",
+  "updated": "2026-12-23T11:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "estado de inundación cerca de río paraná",
-      "traffic": "200+",
+      "name": "aldo osorio",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "domingo cavallo",
-      "traffic": "100+",
+      "name": "jorge bocacci",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "paro de colectivos en córdoba",
+      "name": "estado de inundación cerca de río paraná",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "quien gano en es mi sueño",
-      "traffic": "2000+",
+      "name": "domingo cavallo",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "el clima hoy",
-      "traffic": "100+",
+      "name": "el tiempo en mar del plata",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "tiempo en rosario",
-      "traffic": "500+",
+      "name": "paro de colectivos en córdoba",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "pronostico",
-      "traffic": "2000+",
+      "name": "tiempo en rosario",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "clima hoy",
+      "name": "pronostico",
       "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "clima de hoy",
-      "traffic": "100+",
+      "name": "clima hoy",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "tiempo de hoy",
-      "traffic": "200+",
+      "name": "pronostico del tiempo",
+      "traffic": "500+",
       "rank": 10
     }
   ]
