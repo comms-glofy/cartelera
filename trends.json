@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:30:22Z",
+  "updated": "2026-12-23T06:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -9,48 +9,48 @@
       "rank": 1
     },
     {
-      "name": "javier milei cadena nacional",
-      "traffic": "5000+",
-      "rank": 2
-    },
-    {
       "name": "christmas 2026",
-      "traffic": "500+",
-      "rank": 3
+      "traffic": "1000+",
+      "rank": 2
     },
     {
       "name": "radar",
       "traffic": "200+",
-      "rank": 4
+      "rank": 3
     },
     {
       "name": "clima bahia blanca",
       "traffic": "500+",
-      "rank": 5
+      "rank": 4
     },
     {
       "name": "reconquista hoy",
       "traffic": "200+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "reconquista noticias",
       "traffic": "100+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "navidad",
       "traffic": "20000+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "warriors - mavericks",
-      "traffic": "1000+",
-      "rank": 9
+      "traffic": "2000+",
+      "rank": 8
     },
     {
       "name": "di carlo",
       "traffic": "200+",
+      "rank": 9
+    },
+    {
+      "name": "red bull racing",
+      "traffic": "100+",
       "rank": 10
     }
   ]
