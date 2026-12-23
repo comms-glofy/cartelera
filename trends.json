@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-23T11:30:19Z",
+  "updated": "2026-12-23T12:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "aldo osorio",
+      "name": "diputado",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "jorge bocacci",
+      "name": "aldo osorio",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "estado de inundación cerca de río paraná",
-      "traffic": "200+",
+      "name": "jorge bocacci",
+      "traffic": "500+",
       "rank": 3
+    },
+    {
+      "name": "estado de inundación cerca de río paraná",
+      "traffic": "500+",
+      "rank": 4
     },
     {
       "name": "domingo cavallo",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "el tiempo en mar del plata",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "paro de colectivos en córdoba",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "tiempo en rosario",
-      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "pronostico",
-      "traffic": "1000+",
+      "name": "tiempo en rosario",
+      "traffic": "100+",
       "rank": 8
+    },
+    {
+      "name": "pronostico",
+      "traffic": "2000+",
+      "rank": 9
     },
     {
       "name": "clima hoy",
       "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "pronostico del tiempo",
-      "traffic": "500+",
       "rank": 10
     }
   ]
