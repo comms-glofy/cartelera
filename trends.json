@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-23T15:00:21Z",
+  "updated": "2026-12-23T15:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "entre ríos",
-      "traffic": "100+",
+      "name": "dia",
+      "traffic": "200+",
       "rank": 1
+    },
+    {
+      "name": "entre ríos",
+      "traffic": "500+",
+      "rank": 2
     },
     {
       "name": "consejo de la magistratura de la ciudad autónoma de buenos aires",
       "traffic": "200+",
-      "rank": 2
-    },
-    {
-      "name": "akira santillan",
-      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "kim jong-un",
+      "name": "akira santillan",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "accidente cerebrovascular",
+      "name": "kim jong-un",
       "traffic": "200+",
       "rank": 5
     },
     {
+      "name": "accidente cerebrovascular",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
       "name": "perú",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "kike teruel",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "accidente panamericana",
       "traffic": "500+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "carlos rotondi",
       "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "el cronista",
-      "traffic": "200+",
       "rank": 10
     }
   ]
