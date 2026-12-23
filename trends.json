@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-23T05:00:24Z",
+  "updated": "2026-12-23T05:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "fixture futbol argentino",
+      "traffic": "1000+",
+      "rank": 1
+    },
+    {
       "name": "javier milei cadena nacional",
       "traffic": "5000+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "christmas 2026",
       "traffic": "500+",
-      "rank": 2
-    },
-    {
-      "name": "radar",
-      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "reconquista hoy",
+      "name": "radar",
       "traffic": "200+",
       "rank": 4
     },
@@ -29,28 +29,28 @@
       "rank": 5
     },
     {
-      "name": "reconquista noticias",
-      "traffic": "100+",
+      "name": "reconquista hoy",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "navidad",
-      "traffic": "10000+",
+      "name": "reconquista noticias",
+      "traffic": "100+",
       "rank": 7
+    },
+    {
+      "name": "navidad",
+      "traffic": "20000+",
+      "rank": 8
     },
     {
       "name": "warriors - mavericks",
       "traffic": "1000+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "di carlo",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "red bull racing",
-      "traffic": "100+",
       "rank": 10
     }
   ]
