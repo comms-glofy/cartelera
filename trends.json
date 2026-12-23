@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:00:30Z",
+  "updated": "2026-12-23T13:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -10,12 +10,12 @@
     },
     {
       "name": "carlos rotondi",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 2
     },
     {
       "name": "ricardo degoumois",
-      "traffic": "500+",
+      "traffic": "100+",
       "rank": 3
     },
     {
@@ -24,33 +24,33 @@
       "rank": 4
     },
     {
-      "name": "juez",
+      "name": "el cronista",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "sindicato",
-      "traffic": "100+",
+      "name": "juez",
+      "traffic": "200+",
       "rank": 6
+    },
+    {
+      "name": "sindicato",
+      "traffic": "200+",
+      "rank": 7
     },
     {
       "name": "diputado",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "río gualeguaychú",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "aldo osorio",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "jorge bocacci",
-      "traffic": "2000+",
+      "name": "aldo osorio",
+      "traffic": "500+",
       "rank": 10
     }
   ]
