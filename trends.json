@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-23T09:00:36Z",
+  "updated": "2026-12-23T09:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "pronostico",
-      "traffic": "1000+",
+      "name": "el clima hoy",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "clima hoy",
+      "name": "tiempo en rosario",
       "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "clima de hoy",
-      "traffic": "100+",
+      "name": "pronostico",
+      "traffic": "2000+",
       "rank": 3
     },
     {
-      "name": "tiempo hoy",
+      "name": "clima hoy",
       "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "pronóstico",
+      "name": "el tiempo",
       "traffic": "20000+",
       "rank": 5
     },
     {
-      "name": "clima necochea",
-      "traffic": "100+",
+      "name": "clima de hoy",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "clima mar del plata",
-      "traffic": "500+",
+      "name": "ley",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "fixture futbol argentino",
-      "traffic": "1000+",
+      "name": "clima san luis",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "christmas 2026",
-      "traffic": "2000+",
+      "name": "clima necochea",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "radar",
-      "traffic": "200+",
+      "name": "blanco",
+      "traffic": "100+",
       "rank": 10
     }
   ]
