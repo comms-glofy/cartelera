@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-23T01:00:21Z",
+  "updated": "2026-12-23T01:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "puma rodriguez",
+      "name": "thunder - pistons",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "el trece tv",
-      "traffic": "500+",
+      "name": "puma rodriguez",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "quiniela nacional nocturna",
-      "traffic": "2000+",
+      "name": "hija",
+      "traffic": "500+",
       "rank": 3
+    },
+    {
+      "name": "el trece tv",
+      "traffic": "1000+",
+      "rank": 4
     },
     {
       "name": "martín marinucci",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "name": "loteria nacional nocturna",
+      "traffic": "2000+",
+      "rank": 6
     },
     {
       "name": "clima rio cuarto",
       "traffic": "200+",
-      "rank": 5
+      "rank": 7
+    },
+    {
+      "name": "milton giménez",
+      "traffic": "100+",
+      "rank": 8
     },
     {
       "name": "edesur cortes",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "avellaneda",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "wizards - raptors",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "clima moreno",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "la niña",
-      "traffic": "500+",
       "rank": 10
     }
   ]
