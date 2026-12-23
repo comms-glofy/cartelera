@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-23T14:00:42Z",
+  "updated": "2026-12-23T14:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "kim jong-un",
+      "name": "akira santillan",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "perú",
+      "name": "kim jong-un",
       "traffic": "100+",
       "rank": 2
     },
@@ -19,17 +19,17 @@
       "rank": 3
     },
     {
-      "name": "accidente panamericana",
-      "traffic": "200+",
+      "name": "perú",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "carlos rotondi",
+      "name": "accidente panamericana",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "san juan",
+      "name": "carlos rotondi",
       "traffic": "200+",
       "rank": 6
     },
@@ -39,18 +39,18 @@
       "rank": 7
     },
     {
+      "name": "san juan",
+      "traffic": "200+",
+      "rank": 8
+    },
+    {
       "name": "ricardo degoumois",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "juez",
       "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "sindicato",
-      "traffic": "200+",
       "rank": 10
     }
   ]
