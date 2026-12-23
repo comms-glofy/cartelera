@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-23T06:30:21Z",
+  "updated": "2026-12-23T06:59:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "fixture futbol argentino",
-      "traffic": "1000+",
+      "name": "clima mar del plata",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "christmas 2026",
+      "name": "fixture futbol argentino",
       "traffic": "1000+",
       "rank": 2
     },
     {
+      "name": "christmas 2026",
+      "traffic": "1000+",
+      "rank": 3
+    },
+    {
       "name": "radar",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "clima bahia blanca",
       "traffic": "500+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "reconquista hoy",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "reconquista noticias",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "navidad",
       "traffic": "20000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "warriors - mavericks",
       "traffic": "2000+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "di carlo",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "red bull racing",
-      "traffic": "100+",
       "rank": 10
     }
   ]
