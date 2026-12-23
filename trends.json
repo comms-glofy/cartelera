@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-23T22:30:19Z",
+  "updated": "2026-12-23T23:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "christian horner",
+      "name": "vix index",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "autopista córdoba - rosario",
-      "traffic": "100+",
+      "name": "sebastián ortega",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "icardi a river",
-      "traffic": "100+",
+      "name": "mauro icardi a river",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "mauricio pochettino",
-      "traffic": "200+",
+      "name": "s&p 500",
+      "traffic": "100+",
       "rank": 4
+    },
+    {
+      "name": "el destape",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "christian horner",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
+      "name": "autopista córdoba - rosario",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "mauricio pochettino",
+      "traffic": "500+",
+      "rank": 8
     },
     {
       "name": "santilli",
       "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "miguel ángel pichetto",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "agua y saneamientos argentinos",
-      "traffic": "100+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "clima trelew",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "apagón eléctrico",
-      "traffic": "5000+",
-      "rank": 9
-    },
-    {
-      "name": "caja de retiros, jubilaciones y pensiones de las policías de la provincia de buenos aires",
-      "traffic": "500+",
       "rank": 10
     }
   ]
