@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-23T13:30:19Z",
+  "updated": "2026-12-23T14:00:42Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "accidente panamericana",
+      "name": "kim jong-un",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "carlos rotondi",
-      "traffic": "200+",
+      "name": "perú",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "ricardo degoumois",
+      "name": "accidente cerebrovascular",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "san juan",
-      "traffic": "100+",
+      "name": "accidente panamericana",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "el cronista",
+      "name": "carlos rotondi",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "juez",
+      "name": "san juan",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "sindicato",
+      "name": "el cronista",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "diputado",
-      "traffic": "500+",
+      "name": "ricardo degoumois",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "río gualeguaychú",
-      "traffic": "100+",
+      "name": "juez",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "aldo osorio",
-      "traffic": "500+",
+      "name": "sindicato",
+      "traffic": "200+",
       "rank": 10
     }
   ]
