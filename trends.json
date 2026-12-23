@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-23T10:30:24Z",
+  "updated": "2026-12-23T11:00:31Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "paro de colectivos en córdoba",
-      "traffic": "100+",
+      "name": "estado de inundación cerca de río paraná",
+      "traffic": "200+",
       "rank": 1
+    },
+    {
+      "name": "domingo cavallo",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "paro de colectivos en córdoba",
+      "traffic": "200+",
+      "rank": 3
     },
     {
       "name": "quien gano en es mi sueño",
       "traffic": "2000+",
-      "rank": 2
+      "rank": 4
+    },
+    {
+      "name": "el clima hoy",
+      "traffic": "100+",
+      "rank": 5
     },
     {
       "name": "tiempo en rosario",
       "traffic": "500+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "pronostico",
-      "traffic": "20000+",
-      "rank": 4
-    },
-    {
-      "name": "el tiempo hoy",
-      "traffic": "1000+",
-      "rank": 5
+      "traffic": "2000+",
+      "rank": 7
     },
     {
       "name": "clima hoy",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "clima de hoy",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "ley",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "clima san luis",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "clima necochea",
-      "traffic": "100+",
+      "name": "tiempo de hoy",
+      "traffic": "200+",
       "rank": 10
     }
   ]
