@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-23T02:00:21Z",
+  "updated": "2026-12-23T02:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "cacín",
-      "traffic": "100+",
+      "name": "clint eastwood de que murio",
+      "traffic": "500+",
       "rank": 1
+    },
+    {
+      "name": "precio dólar blue",
+      "traffic": "500+",
+      "rank": 2
+    },
+    {
+      "name": "milei palermo",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "cacín",
+      "traffic": "200+",
+      "rank": 4
     },
     {
       "name": "clima santa rosa",
       "traffic": "100+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "victoria villarruel",
       "traffic": "500+",
-      "rank": 3
-    },
-    {
-      "name": "josé luis rodríguez",
-      "traffic": "500+",
-      "rank": 4
-    },
-    {
-      "name": "thunder - pistons",
-      "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "puma rodriguez",
-      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "hija",
+      "name": "josé luis rodríguez",
       "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "el trece tv",
+      "name": "ricky maravilla",
       "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "el trece",
-      "traffic": "200+",
+      "name": "thunder - pistons",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "martín marinucci",
+      "name": "puma rodriguez",
       "traffic": "200+",
       "rank": 10
     }
