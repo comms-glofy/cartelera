@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:30:20Z",
+  "updated": "2026-12-23T20:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -20,17 +20,17 @@
     },
     {
       "name": "hernán coronel",
-      "traffic": "200+",
+      "traffic": "500+",
       "rank": 4
     },
     {
       "name": "descubrimiento",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 5
     },
     {
       "name": "estado de inundación cerca de río gualeguay",
-      "traffic": "2000+",
+      "traffic": "1000+",
       "rank": 6
     },
     {
@@ -39,18 +39,18 @@
       "rank": 7
     },
     {
+      "name": "contexto",
+      "traffic": "500+",
+      "rank": 8
+    },
+    {
       "name": "el liberal",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "temperatura tucuman",
       "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "olympiacos",
-      "traffic": "200+",
       "rank": 10
     }
   ]
