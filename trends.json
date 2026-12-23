@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:45:18Z",
+  "updated": "2026-12-23T15:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -9,48 +9,48 @@
       "rank": 1
     },
     {
+      "name": "consejo de la magistratura de la ciudad autónoma de buenos aires",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
       "name": "akira santillan",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "kim jong-un",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "accidente cerebrovascular",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "perú",
       "traffic": "100+",
-      "rank": 5
+      "rank": 6
+    },
+    {
+      "name": "kike teruel",
+      "traffic": "200+",
+      "rank": 7
     },
     {
       "name": "accidente panamericana",
-      "traffic": "200+",
-      "rank": 6
+      "traffic": "500+",
+      "rank": 8
     },
     {
       "name": "carlos rotondi",
       "traffic": "500+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "el cronista",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "san juan",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "ricardo degoumois",
-      "traffic": "100+",
       "rank": 10
     }
   ]
