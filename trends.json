@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-23T18:30:22Z",
+  "updated": "2026-12-23T19:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "estado de inundación cerca de río gualeguay",
-      "traffic": "1000+",
+      "name": "descubrimiento",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "gobierno",
-      "traffic": "200+",
+      "name": "estado de inundación cerca de río gualeguay",
+      "traffic": "1000+",
       "rank": 2
+    },
+    {
+      "name": "gobierno",
+      "traffic": "500+",
+      "rank": 3
     },
     {
       "name": "el liberal",
       "traffic": "100+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "temperatura tucuman",
       "traffic": "1000+",
-      "rank": 4
-    },
-    {
-      "name": "diario panorama",
-      "traffic": "500+",
       "rank": 5
     },
     {
       "name": "olympiacos",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 6
+    },
+    {
+      "name": "que pasa salta",
+      "traffic": "100+",
+      "rank": 7
     },
     {
       "name": "corte de luz jujuy",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "corte de luz",
       "traffic": "2000+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "clima neuquen",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "cliff booth",
-      "traffic": "100+",
       "rank": 10
     }
   ]
