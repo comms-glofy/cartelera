@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-23T08:00:22Z",
+  "updated": "2026-12-23T08:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "clima san luis",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
       "name": "clima santa fe",
       "traffic": "500+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "clima necochea",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "clima mar del plata",
       "traffic": "500+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "fixture futbol argentino",
       "traffic": "1000+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "christmas 2026",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "radar",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "clima bahia blanca",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "reconquista hoy",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "reconquista noticias",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "navidad",
-      "traffic": "20000+",
       "rank": 10
     }
   ]
