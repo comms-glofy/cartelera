@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-23T02:30:20Z",
+  "updated": "2026-12-23T03:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clint eastwood de que murio",
-      "traffic": "500+",
+      "name": "red bull racing",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "di carlo",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "clint eastwood de que murio",
+      "traffic": "1000+",
+      "rank": 3
     },
     {
       "name": "precio dólar blue",
       "traffic": "500+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "milei palermo",
       "traffic": "100+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "cacín",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "clima santa rosa",
       "traffic": "100+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "victoria villarruel",
       "traffic": "500+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "josé luis rodríguez",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "ricky maravilla",
       "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "thunder - pistons",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "puma rodriguez",
-      "traffic": "200+",
       "rank": 10
     }
   ]
