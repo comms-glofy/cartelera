@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-23T17:00:23Z",
+  "updated": "2026-12-23T17:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "la página millonaria",
-      "traffic": "100+",
+      "name": "clima salta",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "nazareno casero",
+      "name": "premios olimpia",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "scott eastwood",
+      "name": "iván delfino",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "acf fiorentina",
+      "name": "evangelina anderson",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "supercopa de arabia saudita",
+      "name": "marco materazzi",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "clima jujuy",
+      "name": "la página millonaria",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "cristian auguadra",
-      "traffic": "200+",
+      "name": "nazareno casero",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "superluna",
-      "traffic": "100+",
+      "name": "acf fiorentina",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "china coronavirus mers",
-      "traffic": "100+",
+      "name": "supercopa de arabia saudita",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "al-ahli saudi - al-nassr",
-      "traffic": "5000+",
+      "name": "clima jujuy",
+      "traffic": "100+",
       "rank": 10
     }
   ]
