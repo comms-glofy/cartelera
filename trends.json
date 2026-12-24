@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T18:00:32Z",
+  "updated": "2026-12-24T18:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "quiniela chaqueña",
+      "name": "juan román riquelme",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "anaclet wamba",
-      "traffic": "200+",
+      "name": "vendedor ambulante",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "trabzonspor - sebat gençlikspor",
+      "name": "beşiktaş - eskişehirspor",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "harry potter",
-      "traffic": "200+",
+      "name": "quiniela chaqueña",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "todo noticias",
-      "traffic": "20000+",
+      "name": "anaclet wamba",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "harry potter serie",
+      "name": "trabzonspor - sebat gençlikspor",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "quiniela en vivo",
-      "traffic": "10000+",
+      "name": "harry potter",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "meteorología",
-      "traffic": "2000+",
+      "name": "todo noticias",
+      "traffic": "10000+",
       "rank": 8
     },
     {
-      "name": "sky",
-      "traffic": "200+",
+      "name": "campo de hielo sur",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "goztepe",
-      "traffic": "100+",
+      "name": "harry potter serie",
+      "traffic": "500+",
       "rank": 10
     }
   ]
