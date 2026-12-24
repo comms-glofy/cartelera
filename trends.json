@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T09:00:24Z",
+  "updated": "2026-12-24T09:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "bet365",
-      "traffic": "200+",
+      "name": "automovilismo",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "clima santa rosa",
+      "name": "china coronavirus mers",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "russell hoult",
-      "traffic": "200+",
+      "name": "clima concordia",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "kings - mavericks",
+      "name": "bet365",
       "traffic": "200+",
       "rank": 4
     },
     {
+      "name": "clima santa rosa",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "russell hoult",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "kings - mavericks",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
       "name": "georgina melatini",
       "traffic": "200+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "thanos",
       "traffic": "100+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "clippers - warriors",
       "traffic": "1000+",
-      "rank": 7
-    },
-    {
-      "name": "lakers - nuggets",
-      "traffic": "2000+",
-      "rank": 8
-    },
-    {
-      "name": "leandro bolmaro",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "suns - pacers",
-      "traffic": "200+",
       "rank": 10
     }
   ]
