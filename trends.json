@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:30:36Z",
+  "updated": "2026-12-24T18:00:32Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -10,7 +10,7 @@
     },
     {
       "name": "anaclet wamba",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 2
     },
     {
@@ -20,37 +20,37 @@
     },
     {
       "name": "harry potter",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 4
+    },
+    {
+      "name": "todo noticias",
+      "traffic": "20000+",
+      "rank": 5
     },
     {
       "name": "harry potter serie",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "quiniela en vivo",
-      "traffic": "5000+",
-      "rank": 6
+      "traffic": "10000+",
+      "rank": 7
     },
     {
       "name": "meteorología",
       "traffic": "2000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "sky",
-      "traffic": "100+",
-      "rank": 8
+      "traffic": "200+",
+      "rank": 9
     },
     {
       "name": "goztepe",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "quiniela de mendoza",
-      "traffic": "200+",
       "rank": 10
     }
   ]
