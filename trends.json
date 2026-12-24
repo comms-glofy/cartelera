@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-24T04:00:23Z",
+  "updated": "2026-12-24T04:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "thanos",
+      "name": "russell hoult",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "clippers - warriors",
-      "traffic": "500+",
+      "name": "kings - mavericks",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "surf",
-      "traffic": "100+",
+      "name": "georgina melatini",
+      "traffic": "200+",
       "rank": 3
+    },
+    {
+      "name": "thanos",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "clippers - warriors",
+      "traffic": "500+",
+      "rank": 5
     },
     {
       "name": "lakers - nuggets",
       "traffic": "1000+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "leandro bolmaro",
       "traffic": "200+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "suns - pacers",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "el tiempo en san miguel de tucumán",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "nicolás otamendi",
-      "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "luck ra",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "quiniela de tucuman",
+      "name": "nicolás otamendi",
       "traffic": "1000+",
       "rank": 10
     }
