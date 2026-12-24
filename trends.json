@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-24T03:30:20Z",
+  "updated": "2026-12-24T04:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clippers - warriors",
-      "traffic": "200+",
+      "name": "thanos",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "clippers - warriors",
+      "traffic": "500+",
+      "rank": 2
     },
     {
       "name": "surf",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "lakers - nuggets",
-      "traffic": "500+",
-      "rank": 3
+      "traffic": "1000+",
+      "rank": 4
     },
     {
       "name": "leandro bolmaro",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "suns - pacers",
       "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "el tiempo en san miguel de tucumán",
-      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "quiniela de tucumán de hoy",
+      "name": "el tiempo en san miguel de tucumán",
       "traffic": "100+",
       "rank": 7
     },
