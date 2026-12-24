@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:00:24Z",
+  "updated": "2026-12-24T10:30:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -10,7 +10,7 @@
     },
     {
       "name": "clima tandil",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 2
     },
     {
@@ -19,37 +19,37 @@
       "rank": 3
     },
     {
-      "name": "clima concordia",
+      "name": "angel de brito lam",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "bet365",
-      "traffic": "200+",
+      "name": "clima concordia",
+      "traffic": "100+",
       "rank": 5
+    },
+    {
+      "name": "bet365",
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "clima santa rosa",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "russell hoult",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "kings - mavericks",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "georgina melatini",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "thanos",
+      "name": "georgina melatini",
       "traffic": "100+",
       "rank": 10
     }
