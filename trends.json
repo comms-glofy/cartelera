@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T20:00:23Z",
+  "updated": "2026-12-24T20:26:48Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "quiniela matutina",
-      "traffic": "100+",
+      "name": "premios olimpia",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "vehículo",
-      "traffic": "500+",
+      "name": "quiniela matutina",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "vehículo",
+      "traffic": "1000+",
+      "rank": 3
     },
     {
       "name": "franco colapinto",
       "traffic": "500+",
-      "rank": 3
-    },
-    {
-      "name": "escuela",
-      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "muerte",
-      "traffic": "200+",
+      "name": "copa de turquía",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "juan román riquelme",
+      "name": "escuela",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "vendedor ambulante",
-      "traffic": "500+",
+      "name": "muerte",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "beşiktaş - eskişehirspor",
+      "name": "juan román riquelme",
       "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "quiniela chaqueña",
-      "traffic": "100+",
+      "name": "vendedor ambulante",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "anaclet wamba",
-      "traffic": "200+",
+      "name": "que hora es en españa",
+      "traffic": "500+",
       "rank": 10
     }
   ]
