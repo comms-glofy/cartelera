@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:00:19Z",
+  "updated": "2026-12-24T17:30:36Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -9,33 +9,33 @@
       "rank": 1
     },
     {
+      "name": "anaclet wamba",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
       "name": "trabzonspor - sebat gençlikspor",
       "traffic": "200+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "harry potter",
       "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "harry potter serie",
-      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "quiniela en vivo",
-      "traffic": "10000+",
+      "name": "harry potter serie",
+      "traffic": "200+",
       "rank": 5
+    },
+    {
+      "name": "quiniela en vivo",
+      "traffic": "5000+",
+      "rank": 6
     },
     {
       "name": "meteorología",
       "traffic": "2000+",
-      "rank": 6
-    },
-    {
-      "name": "goztepe",
-      "traffic": "100+",
       "rank": 7
     },
     {
@@ -44,13 +44,13 @@
       "rank": 8
     },
     {
-      "name": "quiniela de mendoza",
-      "traffic": "200+",
+      "name": "goztepe",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "agua",
-      "traffic": "100+",
+      "name": "quiniela de mendoza",
+      "traffic": "200+",
       "rank": 10
     }
   ]
