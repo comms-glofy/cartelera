@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T15:30:37Z",
+  "updated": "2026-12-24T16:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "agua",
-      "traffic": "100+",
+      "name": "meteorología",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "josé luis rodríguez el puma",
+      "name": "goztepe",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "vuelo",
-      "traffic": "1000+",
+      "name": "sky",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "charlie sheen",
+      "name": "quiniela de mendoza",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "squishy",
+      "name": "agua",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "superávit económico",
+      "name": "josé luis rodríguez el puma",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "sam altman",
-      "traffic": "100+",
+      "name": "vuelo",
+      "traffic": "2000+",
       "rank": 7
     },
     {
-      "name": "moneda",
+      "name": "charlie sheen",
       "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "bcra",
-      "traffic": "1000+",
+      "name": "squishy",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "combustible",
-      "traffic": "1000+",
+      "name": "mensaje de navidad",
+      "traffic": "100+",
       "rank": 10
     }
   ]
