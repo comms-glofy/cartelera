@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T14:30:24Z",
+  "updated": "2026-12-24T14:45:36Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "superávit económico",
-      "traffic": "100+",
+      "name": "charlie sheen",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "sam altman",
+      "name": "squishy",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "moneda",
-      "traffic": "200+",
+      "name": "superávit económico",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "bcra",
-      "traffic": "500+",
+      "name": "sam altman",
+      "traffic": "100+",
       "rank": 4
+    },
+    {
+      "name": "moneda",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "bcra",
+      "traffic": "1000+",
+      "rank": 6
     },
     {
       "name": "combustible",
       "traffic": "500+",
-      "rank": 5
-    },
-    {
-      "name": "impuesto",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "ruta nacional 12",
-      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "grido",
+      "name": "impuesto",
       "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "resistencia",
-      "traffic": "200+",
+      "name": "ruta nacional 12",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "murió georgina melatini",
-      "traffic": "2000+",
+      "name": "grido",
+      "traffic": "500+",
       "rank": 10
     }
   ]
