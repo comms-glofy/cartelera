@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T23:00:24Z",
+  "updated": "2026-12-24T23:30:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "temperatura",
+      "name": "frío",
       "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "colo barco",
+      "name": "plaga",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "puente general belgrano",
+      "name": "copa sudamericana",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "allanamiento",
+      "name": "moria",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "gordo dan",
-      "traffic": "100+",
+      "name": "javier milei",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "s&p 500",
-      "traffic": "100+",
+      "name": "temperatura",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "papel moneda",
-      "traffic": "500+",
+      "name": "colo barco",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "club atlético newell's old boys",
+      "name": "puente general belgrano",
       "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "yersiplast",
-      "traffic": "500+",
+      "name": "allanamiento",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "promedio industrial dow jones",
-      "traffic": "100+",
+      "name": "gordo dan",
+      "traffic": "200+",
       "rank": 10
     }
   ]
