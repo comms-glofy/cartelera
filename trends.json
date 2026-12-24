@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-24T21:00:19Z",
+  "updated": "2026-12-24T21:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "christian horner",
+      "name": "matías biscay",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "fabricio bustos",
-      "traffic": "100+",
+      "name": "christian horner",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "premios olimpia",
+      "name": "fabricio bustos",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "quiniela matutina",
-      "traffic": "100+",
+      "name": "premios olimpia",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "vehículo",
-      "traffic": "1000+",
+      "name": "quiniela matutina",
+      "traffic": "100+",
       "rank": 5
+    },
+    {
+      "name": "vehículo",
+      "traffic": "2000+",
+      "rank": 6
     },
     {
       "name": "franco colapinto",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "copa de turquía",
       "traffic": "100+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "escuela",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "muerte",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "juan román riquelme",
+      "name": "muerte",
       "traffic": "500+",
       "rank": 10
     }
