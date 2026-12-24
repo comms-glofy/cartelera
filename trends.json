@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-24T20:30:19Z",
+  "updated": "2026-12-24T21:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "premios olimpia",
-      "traffic": "1000+",
+      "name": "christian horner",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "quiniela matutina",
+      "name": "fabricio bustos",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "vehículo",
-      "traffic": "1000+",
+      "name": "premios olimpia",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "franco colapinto",
-      "traffic": "500+",
+      "name": "quiniela matutina",
+      "traffic": "100+",
       "rank": 4
+    },
+    {
+      "name": "vehículo",
+      "traffic": "1000+",
+      "rank": 5
+    },
+    {
+      "name": "franco colapinto",
+      "traffic": "1000+",
+      "rank": 6
     },
     {
       "name": "copa de turquía",
       "traffic": "100+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "escuela",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "muerte",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "juan román riquelme",
-      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "vendedor ambulante",
+      "name": "muerte",
       "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "que hora es en españa",
+      "name": "juan román riquelme",
       "traffic": "500+",
       "rank": 10
     }
