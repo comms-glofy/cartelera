@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T15:00:21Z",
+  "updated": "2026-12-24T15:30:37Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "vuelo",
-      "traffic": "200+",
+      "name": "agua",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "josé luis rodríguez el puma",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "vuelo",
+      "traffic": "1000+",
+      "rank": 3
     },
     {
       "name": "charlie sheen",
       "traffic": "200+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "squishy",
       "traffic": "100+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "superávit económico",
-      "traffic": "100+",
-      "rank": 4
+      "traffic": "200+",
+      "rank": 6
     },
     {
       "name": "sam altman",
       "traffic": "100+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "moneda",
       "traffic": "500+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "bcra",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "combustible",
       "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "impuesto",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "ruta nacional 12",
-      "traffic": "100+",
       "rank": 10
     }
   ]
