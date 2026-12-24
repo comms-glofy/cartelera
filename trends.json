@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T04:30:17Z",
+  "updated": "2026-12-24T05:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "russell hoult",
+      "name": "clima santiago del estero",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "kings - mavericks",
+      "name": "russell hoult",
       "traffic": "100+",
       "rank": 2
     },
     {
+      "name": "kings - mavericks",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
       "name": "georgina melatini",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "thanos",
       "traffic": "100+",
-      "rank": 4
-    },
-    {
-      "name": "clippers - warriors",
-      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "lakers - nuggets",
+      "name": "clippers - warriors",
       "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "leandro bolmaro",
-      "traffic": "200+",
+      "name": "lakers - nuggets",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "suns - pacers",
+      "name": "leandro bolmaro",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "el tiempo en san miguel de tucumán",
-      "traffic": "100+",
+      "name": "suns - pacers",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "nicolás otamendi",
-      "traffic": "1000+",
+      "name": "el tiempo en san miguel de tucumán",
+      "traffic": "100+",
       "rank": 10
     }
   ]
