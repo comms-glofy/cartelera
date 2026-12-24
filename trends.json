@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-23T23:30:18Z",
+  "updated": "2026-12-24T00:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "enzo diaz",
-      "traffic": "100+",
+      "name": "atleta",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "cher",
-      "traffic": "100+",
+      "name": "vea",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "gordo de navidad 2026",
+      "name": "enzo díaz",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "vix index",
+      "name": "miguel merentiel",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "sebastián ortega",
-      "traffic": "200+",
+      "name": "cher",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "asociación bancaria",
-      "traffic": "500+",
+      "name": "vix index",
+      "traffic": "100+",
       "rank": 6
+    },
+    {
+      "name": "sebastián ortega",
+      "traffic": "500+",
+      "rank": 7
     },
     {
       "name": "mauro icardi a river",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "s&p 500",
-      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "el destape",
-      "traffic": "100+",
+      "name": "asociación bancaria",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "christian horner",
+      "name": "s&p 500",
       "traffic": "100+",
       "rank": 10
     }
