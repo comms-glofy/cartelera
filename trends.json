@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T12:30:35Z",
+  "updated": "2026-12-24T13:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "murió georgina melatini",
-      "traffic": "500+",
+      "name": "resistencia",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "sorteo lotería",
+      "name": "murió georgina melatini",
       "traffic": "1000+",
       "rank": 2
     },
     {
-      "name": "24 de diciembre",
-      "traffic": "100+",
+      "name": "sorteo lotería",
+      "traffic": "1000+",
       "rank": 3
     },
     {
-      "name": "tomás aranda",
+      "name": "24 de diciembre",
       "traffic": "200+",
       "rank": 4
     },
     {
+      "name": "tomás aranda",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
       "name": "automovilismo",
       "traffic": "500+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "clima tandil",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "china coronavirus mers",
       "traffic": "100+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "angel de brito lam",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "clima concordia",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "google",
-      "traffic": "200+",
       "rank": 10
     }
   ]
