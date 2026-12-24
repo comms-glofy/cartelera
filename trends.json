@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T19:00:23Z",
+  "updated": "2026-12-24T19:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "muerte",
-      "traffic": "200+",
+      "name": "escuela",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "juan román riquelme",
-      "traffic": "100+",
+      "name": "muerte",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "vendedor ambulante",
+      "name": "juan román riquelme",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "beşiktaş - eskişehirspor",
+      "name": "vendedor ambulante",
       "traffic": "200+",
       "rank": 4
     },
     {
+      "name": "beşiktaş - eskişehirspor",
+      "traffic": "500+",
+      "rank": 5
+    },
+    {
       "name": "quiniela chaqueña",
       "traffic": "100+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "anaclet wamba",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "trabzonspor - sebat gençlikspor",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "harry potter",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "todo noticias",
-      "traffic": "10000+",
       "rank": 9
     },
     {
-      "name": "campo de hielo sur",
-      "traffic": "500+",
+      "name": "todo noticias",
+      "traffic": "5000+",
       "rank": 10
     }
   ]
