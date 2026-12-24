@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T14:00:25Z",
+  "updated": "2026-12-24T14:30:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "moneda",
-      "traffic": "200+",
+      "name": "superávit económico",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "bcra",
-      "traffic": "500+",
+      "name": "sam altman",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "impuesto",
+      "name": "moneda",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "combustible",
-      "traffic": "200+",
+      "name": "bcra",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "ruta nacional 12",
-      "traffic": "100+",
+      "name": "combustible",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "resistencia",
+      "name": "impuesto",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "murió georgina melatini",
-      "traffic": "1000+",
+      "name": "ruta nacional 12",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "sorteo lotería",
-      "traffic": "1000+",
+      "name": "grido",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "tomás aranda",
-      "traffic": "500+",
+      "name": "resistencia",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "automovilismo",
-      "traffic": "1000+",
+      "name": "murió georgina melatini",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
