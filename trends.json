@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T11:00:25Z",
+  "updated": "2026-12-24T11:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "quini 6 tu jugada",
+      "name": "24 de diciembre",
       "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "clima tandil",
-      "traffic": "200+",
+      "name": "quini 6 tu jugada",
+      "traffic": "1000+",
       "rank": 2
+    },
+    {
+      "name": "tomás aranda",
+      "traffic": "100+",
+      "rank": 3
     },
     {
       "name": "automovilismo",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 4
+    },
+    {
+      "name": "clima tandil",
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "china coronavirus mers",
       "traffic": "100+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "angel de brito lam",
-      "traffic": "100+",
-      "rank": 5
+      "traffic": "200+",
+      "rank": 7
     },
     {
       "name": "clima concordia",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "bet365",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "clima santa rosa",
-      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "russell hoult",
+      "name": "google",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "kings - mavericks",
-      "traffic": "200+",
+      "name": "bet365",
+      "traffic": "500+",
       "rank": 10
     }
   ]
