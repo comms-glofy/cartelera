@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T01:00:23Z",
+  "updated": "2026-12-24T01:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "quiniela nocturna",
-      "traffic": "200+",
+      "name": "76ers - rockets",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "celtics - trail blazers",
+      "name": "quini 6 de hoy",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "heat - bulls",
+      "name": "brad pitt",
       "traffic": "200+",
       "rank": 3
     },
     {
+      "name": "quiniela nocturna",
+      "traffic": "500+",
+      "rank": 4
+    },
+    {
+      "name": "celtics - trail blazers",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "heat - bulls",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
       "name": "hawks - pistons",
       "traffic": "100+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "quiniela mendoza",
       "traffic": "100+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "quiniela",
       "traffic": "5000+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "quinielas de hoy",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "loteria nacional",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "wizards - cavaliers",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "nets - spurs",
-      "traffic": "500+",
       "rank": 10
     }
   ]
