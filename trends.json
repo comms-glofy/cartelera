@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T14:45:36Z",
+  "updated": "2026-12-24T15:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "charlie sheen",
+      "name": "vuelo",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "squishy",
-      "traffic": "100+",
+      "name": "charlie sheen",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "superávit económico",
+      "name": "squishy",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "sam altman",
+      "name": "superávit económico",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "moneda",
-      "traffic": "200+",
+      "name": "sam altman",
+      "traffic": "100+",
       "rank": 5
+    },
+    {
+      "name": "moneda",
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "bcra",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "combustible",
-      "traffic": "500+",
-      "rank": 7
+      "traffic": "1000+",
+      "rank": 8
     },
     {
       "name": "impuesto",
       "traffic": "500+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "ruta nacional 12",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "grido",
-      "traffic": "500+",
       "rank": 10
     }
   ]
