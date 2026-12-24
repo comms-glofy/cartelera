@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T02:00:22Z",
+  "updated": "2026-12-24T02:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "quiniela de tucuman",
-      "traffic": "500+",
+      "name": "quiniela de tucumán de hoy",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "loteria de santa fe",
-      "traffic": "500+",
+      "name": "el tiempo en san miguel de tucumán",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "nicolás otamendi",
+      "traffic": "500+",
+      "rank": 3
+    },
+    {
+      "name": "luck ra",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "quiniela de tucuman",
+      "traffic": "1000+",
+      "rank": 5
     },
     {
       "name": "clima tucuman",
       "traffic": "2000+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "parque pereyra iraola",
       "traffic": "200+",
-      "rank": 4
+      "rank": 7
+    },
+    {
+      "name": "loteria de santa fe",
+      "traffic": "500+",
+      "rank": 8
     },
     {
       "name": "knicks - jazz",
       "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "76ers - rockets",
-      "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "celtics - trail blazers",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "heat - bulls",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "hawks - pistons",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "quiniela mendoza",
-      "traffic": "100+",
+      "name": "76ers - rockets",
+      "traffic": "200+",
       "rank": 10
     }
   ]
