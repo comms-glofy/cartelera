@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T13:30:22Z",
+  "updated": "2026-12-24T14:00:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "ruta nacional 12",
-      "traffic": "100+",
+      "name": "moneda",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "super luna llena",
+      "name": "bcra",
       "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "resistencia",
-      "traffic": "100+",
+      "name": "impuesto",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "murió georgina melatini",
-      "traffic": "1000+",
+      "name": "combustible",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "sorteo lotería",
-      "traffic": "1000+",
+      "name": "ruta nacional 12",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "tomás aranda",
+      "name": "resistencia",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "automovilismo",
+      "name": "murió georgina melatini",
       "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "clima tandil",
-      "traffic": "200+",
+      "name": "sorteo lotería",
+      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "china coronavirus mers",
-      "traffic": "100+",
+      "name": "tomás aranda",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "angel de brito lam",
-      "traffic": "200+",
+      "name": "automovilismo",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
