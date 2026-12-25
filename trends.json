@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-25T18:00:22Z",
+  "updated": "2026-12-25T18:30:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "terremoto",
+      "name": "funes mori",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "pronostico",
-      "traffic": "2000+",
+      "name": "martin migueles",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "pronóstico",
-      "traffic": "500+",
+      "name": "from",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "secretaría de inteligencia",
+      "name": "club atlético colón",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "carlos espeleta",
-      "traffic": "2000+",
+      "name": "río de janeiro",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "daniel radcliffe",
+      "name": "multas provincia",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "clima bariloche",
-      "traffic": "100+",
+      "name": "terremoto",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "nba",
-      "traffic": "500+",
+      "name": "secretaría de inteligencia",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "nba hoy",
-      "traffic": "100+",
+      "name": "pronostico",
+      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "clima bahia blanca",
+      "name": "pronóstico",
       "traffic": "500+",
       "rank": 10
     }
