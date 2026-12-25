@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-25T16:00:19Z",
+  "updated": "2026-12-25T16:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "pity alvarez",
-      "traffic": "500+",
+      "name": "club social y deportivo madryn",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "fuga de gas",
+      "name": "clima necochea",
       "traffic": "100+",
       "rank": 2
     },
     {
+      "name": "pity alvarez",
+      "traffic": "1000+",
+      "rank": 3
+    },
+    {
+      "name": "fuga de gas",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
       "name": "nfl",
       "traffic": "100+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "despegar",
       "traffic": "500+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "club atlético independiente",
       "traffic": "500+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "pronostico mar del plata",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "ámbar de benedictis",
       "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "patrice evra",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "crimen",
-      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "línea sarmiento",
-      "traffic": "2000+",
+      "name": "patrice evra",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
