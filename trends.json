@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-25T00:00:20Z",
+  "updated": "2026-12-25T00:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "tiempo de mañana",
-      "traffic": "200000+",
+      "name": "reino unido",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "tiempo mañana",
-      "traffic": "10000+",
+      "name": "clima para amanhã",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "weather tomorrow",
-      "traffic": "1000+",
+      "name": "tiempo tucuman",
+      "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "frío",
-      "traffic": "500+",
+      "name": "dalma maradona",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "plaga",
+      "name": "clima salta",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "copa sudamericana",
-      "traffic": "200+",
+      "name": "hantavirus",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "moria",
-      "traffic": "100+",
+      "name": "tiempo de mañana",
+      "traffic": "200000+",
       "rank": 7
     },
     {
-      "name": "javier milei",
-      "traffic": "200+",
+      "name": "tiempo mañana",
+      "traffic": "20000+",
       "rank": 8
     },
     {
-      "name": "temperatura",
-      "traffic": "2000+",
+      "name": "weather tomorrow",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "colo barco",
-      "traffic": "500+",
+      "name": "frío",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
