@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-25T21:00:25Z",
+  "updated": "2026-12-25T21:30:31Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "soledad aquino",
+      "name": "barra brava independiente",
       "traffic": "200+",
       "rank": 1
     },
     {
+      "name": "soledad aquino",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
       "name": "agustín ruberto",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "netflix",
       "traffic": "500+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "airbnb",
       "traffic": "200+",
-      "rank": 4
-    },
-    {
-      "name": "san antonio spurs",
-      "traffic": "100+",
       "rank": 5
     },
     {
@@ -44,13 +44,13 @@
       "rank": 8
     },
     {
-      "name": "barra de independiente",
-      "traffic": "100+",
+      "name": "celtics - heat",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "celtics - heat",
-      "traffic": "1000+",
+      "name": "jumanji",
+      "traffic": "100+",
       "rank": 10
     }
   ]
