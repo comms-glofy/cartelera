@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-25T20:30:21Z",
+  "updated": "2026-12-25T21:00:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
       "name": "soledad aquino",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 1
     },
     {
@@ -24,33 +24,33 @@
       "rank": 4
     },
     {
-      "name": "x men",
+      "name": "san antonio spurs",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "miguel angel robles actor venezolano",
-      "traffic": "200+",
+      "name": "x men",
+      "traffic": "100+",
       "rank": 6
+    },
+    {
+      "name": "miguel angel robles actor venezolano",
+      "traffic": "500+",
+      "rank": 7
     },
     {
       "name": "hbomax",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "barra de independiente",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "celtics - heat",
       "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "jumanji",
-      "traffic": "100+",
       "rank": 10
     }
   ]
