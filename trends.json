@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-25T11:30:21Z",
+  "updated": "2026-12-25T12:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "el destape",
+      "traffic": "500+",
+      "rank": 1
+    },
+    {
+      "name": "pagina 12",
+      "traffic": "2000+",
+      "rank": 2
+    },
+    {
+      "name": "minuto uno",
+      "traffic": "500+",
+      "rank": 3
+    },
+    {
       "name": "tormenta",
       "traffic": "1000+",
-      "rank": 1
+      "rank": 4
+    },
+    {
+      "name": "inundación",
+      "traffic": "100+",
+      "rank": 5
     },
     {
       "name": "google",
       "traffic": "500+",
-      "rank": 2
+      "rank": 6
     },
     {
       "name": "a",
       "traffic": "200+",
-      "rank": 3
+      "rank": 7
     },
     {
       "name": "peliculas",
       "traffic": "200+",
-      "rank": 4
+      "rank": 8
     },
     {
       "name": "roblox",
       "traffic": "2000+",
-      "rank": 5
-    },
-    {
-      "name": "mala fama",
-      "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "abeto.app",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "rodrigo",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "play 5",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "pronostico santa fe",
+      "name": "mala fama",
       "traffic": "100+",
       "rank": 10
     }
