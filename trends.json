@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-25T05:30:19Z",
+  "updated": "2026-12-25T06:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
       "name": "peliculas",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 1
     },
     {
       "name": "roblox",
-      "traffic": "500+",
+      "traffic": "1000+",
       "rank": 2
     },
     {
@@ -29,27 +29,27 @@
       "rank": 5
     },
     {
-      "name": "pronostico santa fe",
-      "traffic": "100+",
-      "rank": 6
-    },
-    {
       "name": "árbol",
       "traffic": "500+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "el",
       "traffic": "1000+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "cuenta regresiva",
       "traffic": "1000+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "radio en vivo",
+      "traffic": "200+",
+      "rank": 9
+    },
+    {
+      "name": "cadena 3 en vivo",
       "traffic": "200+",
       "rank": 10
     }
