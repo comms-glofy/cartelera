@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-25T01:00:23Z",
+  "updated": "2026-12-25T01:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "sensación térmica",
-      "traffic": "2000+",
+      "name": "brad pitt",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "clima tucuman",
+      "name": "luna llena",
       "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "reino unido",
-      "traffic": "200+",
+      "name": "sensación térmica",
+      "traffic": "2000+",
       "rank": 3
     },
     {
-      "name": "clima para amanhã",
-      "traffic": "100+",
+      "name": "el tiempo en san miguel de tucumán",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "dalma maradona",
+      "name": "reino unido",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "clima salta",
-      "traffic": "200+",
+      "name": "clima para amanhã",
+      "traffic": "100+",
       "rank": 6
+    },
+    {
+      "name": "clima salta",
+      "traffic": "500+",
+      "rank": 7
+    },
+    {
+      "name": "dalma maradona",
+      "traffic": "500+",
+      "rank": 8
+    },
+    {
+      "name": "cohetes",
+      "traffic": "100+",
+      "rank": 9
     },
     {
       "name": "hantavirus",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "tiempo de mañana",
-      "traffic": "200000+",
-      "rank": 8
-    },
-    {
-      "name": "tiempo mañana",
-      "traffic": "20000+",
-      "rank": 9
-    },
-    {
-      "name": "weather tomorrow",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
