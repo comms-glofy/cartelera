@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-25T14:30:18Z",
+  "updated": "2026-12-25T14:59:13Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "club atlético independiente",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
+      "name": "pronostico mar del plata",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "el dia",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "ámbar de benedictis",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
       "name": "patrice evra",
       "traffic": "200+",
-      "rank": 1
+      "rank": 5
     },
     {
       "name": "crimen",
       "traffic": "2000+",
-      "rank": 2
-    },
-    {
-      "name": "lali espósito",
-      "traffic": "2000+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "línea sarmiento",
-      "traffic": "1000+",
-      "rank": 4
+      "traffic": "2000+",
+      "rank": 7
+    },
+    {
+      "name": "lali espósito",
+      "traffic": "500+",
+      "rank": 8
     },
     {
       "name": "faustino oro premios olimpia",
       "traffic": "1000+",
-      "rank": 5
-    },
-    {
-      "name": "la capital",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "formosa",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "club ferro carril oeste",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "infobae",
-      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "salta",
-      "traffic": "100+",
+      "name": "pedro rosemblat javier milei entrevista",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
