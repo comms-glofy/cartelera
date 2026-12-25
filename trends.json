@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-25T02:30:21Z",
+  "updated": "2026-12-25T03:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "moria casan",
+      "name": "cronica en vivo",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "cronica",
-      "traffic": "100+",
+      "name": "cadena 3",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "luisana lopilato",
+      "name": "antonio banderas",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "de paul",
-      "traffic": "1000+",
+      "name": "eagles - texans",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "ricky martin",
-      "traffic": "100+",
+      "name": "shakira",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "bruce willis",
-      "traffic": "500+",
+      "name": "accidente",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "brad pitt",
+      "name": "moria casan",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "luna llena",
-      "traffic": "1000+",
+      "name": "radio",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "fernet",
+      "name": "cronica",
       "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "sensación térmica",
-      "traffic": "5000+",
+      "name": "dua lipa",
+      "traffic": "100+",
       "rank": 10
     }
   ]
