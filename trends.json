@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-25T13:30:22Z",
+  "updated": "2026-12-25T14:00:35Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "club ferro carril oeste",
-      "traffic": "100+",
+      "name": "línea sarmiento",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "infobae",
+      "name": "faustino oro premios olimpia",
       "traffic": "1000+",
       "rank": 2
     },
     {
-      "name": "salta",
+      "name": "la capital",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "contexto tucuman",
-      "traffic": "100+",
+      "name": "club ferro carril oeste",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "luis novaresio",
-      "traffic": "200+",
+      "name": "infobae",
+      "traffic": "2000+",
       "rank": 5
     },
     {
-      "name": "el once",
+      "name": "contexto tucuman",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "la nueva provincia",
-      "traffic": "200+",
+      "name": "salta",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "la nueva",
+      "name": "luis novaresio",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "la nacion",
-      "traffic": "500+",
+      "name": "clarín",
+      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "lanacion",
+      "name": "lmneuquen",
       "traffic": "100+",
       "rank": 10
     }
