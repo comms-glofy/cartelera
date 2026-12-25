@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-25T23:00:21Z",
+  "updated": "2026-12-25T23:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima mendoza",
-      "traffic": "100+",
+      "name": "fórmula 1",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "mauro arambarri",
+      "name": "quentin grimes",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "irán",
-      "traffic": "500+",
+      "name": "clima mendoza",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "broncos - bills",
-      "traffic": "500+",
+      "name": "mauro arambarri",
+      "traffic": "200+",
       "rank": 4
+    },
+    {
+      "name": "irán",
+      "traffic": "100+",
+      "rank": 5
     },
     {
       "name": "antonela roccuzzo",
       "traffic": "500+",
-      "rank": 5
-    },
-    {
-      "name": "fútbol",
-      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "misil",
-      "traffic": "200+",
+      "name": "fútbol",
+      "traffic": "500+",
       "rank": 7
+    },
+    {
+      "name": "misil",
+      "traffic": "500+",
+      "rank": 8
     },
     {
       "name": "knicks contra spurs",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "club sportivo independiente rivadavia",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "lakers - 76ers",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
