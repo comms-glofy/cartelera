@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-25T10:00:23Z",
+  "updated": "2026-12-25T10:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "google",
+      "name": "a",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "a",
+      "name": "peliculas",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "peliculas",
-      "traffic": "200+",
-      "rank": 3
-    },
-    {
       "name": "roblox",
       "traffic": "2000+",
-      "rank": 4
+      "rank": 3
     },
     {
       "name": "mala fama",
       "traffic": "100+",
-      "rank": 5
+      "rank": 4
     },
     {
       "name": "abeto.app",
       "traffic": "200+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "rodrigo",
       "traffic": "200+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "play 5",
       "traffic": "200+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "pronostico santa fe",
       "traffic": "100+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "árbol",
+      "traffic": "500+",
+      "rank": 9
+    },
+    {
+      "name": "el",
       "traffic": "500+",
       "rank": 10
     }
