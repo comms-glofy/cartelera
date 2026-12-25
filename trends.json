@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-24T23:30:23Z",
+  "updated": "2026-12-25T00:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "tiempo de mañana",
+      "traffic": "200000+",
+      "rank": 1
+    },
+    {
+      "name": "tiempo mañana",
+      "traffic": "10000+",
+      "rank": 2
+    },
+    {
+      "name": "weather tomorrow",
+      "traffic": "1000+",
+      "rank": 3
+    },
+    {
       "name": "frío",
       "traffic": "500+",
-      "rank": 1
+      "rank": 4
     },
     {
       "name": "plaga",
       "traffic": "200+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "copa sudamericana",
-      "traffic": "100+",
-      "rank": 3
+      "traffic": "200+",
+      "rank": 6
     },
     {
       "name": "moria",
       "traffic": "100+",
-      "rank": 4
-    },
-    {
-      "name": "javier milei",
-      "traffic": "500+",
-      "rank": 5
-    },
-    {
-      "name": "temperatura",
-      "traffic": "1000+",
-      "rank": 6
-    },
-    {
-      "name": "colo barco",
-      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "puente general belgrano",
-      "traffic": "100+",
+      "name": "javier milei",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "allanamiento",
-      "traffic": "100+",
+      "name": "temperatura",
+      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "gordo dan",
-      "traffic": "200+",
+      "name": "colo barco",
+      "traffic": "500+",
       "rank": 10
     }
   ]
