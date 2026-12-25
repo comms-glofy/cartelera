@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-25T15:00:22Z",
+  "updated": "2026-12-25T15:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "club atlético independiente",
+      "name": "nfl",
       "traffic": "100+",
       "rank": 1
     },
     {
+      "name": "despegar",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "club atlético independiente",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
       "name": "pronostico mar del plata",
       "traffic": "100+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "el dia",
       "traffic": "100+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "ámbar de benedictis",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "patrice evra",
-      "traffic": "200+",
-      "rank": 5
+      "traffic": "500+",
+      "rank": 7
     },
     {
       "name": "crimen",
-      "traffic": "2000+",
-      "rank": 6
+      "traffic": "1000+",
+      "rank": 8
+    },
+    {
+      "name": "actor clint eastwood murio",
+      "traffic": "100+",
+      "rank": 9
     },
     {
       "name": "línea sarmiento",
       "traffic": "2000+",
-      "rank": 7
-    },
-    {
-      "name": "lali espósito",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "faustino oro premios olimpia",
-      "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "pedro rosemblat javier milei entrevista",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
