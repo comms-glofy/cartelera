@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-25T12:00:21Z",
+  "updated": "2026-12-25T12:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "el destape",
-      "traffic": "500+",
+      "name": "la nueva",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "pagina 12",
-      "traffic": "2000+",
+      "name": "la nacion",
+      "traffic": "200+",
       "rank": 2
+    },
+    {
+      "name": "pagina 12",
+      "traffic": "1000+",
+      "rank": 3
     },
     {
       "name": "minuto uno",
       "traffic": "500+",
-      "rank": 3
-    },
-    {
-      "name": "tormenta",
-      "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "inundación",
-      "traffic": "100+",
+      "name": "tormenta",
+      "traffic": "2000+",
       "rank": 5
+    },
+    {
+      "name": "inundación",
+      "traffic": "200+",
+      "rank": 6
     },
     {
       "name": "google",
       "traffic": "500+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "a",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "peliculas",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "roblox",
       "traffic": "2000+",
-      "rank": 9
-    },
-    {
-      "name": "mala fama",
-      "traffic": "100+",
       "rank": 10
     }
   ]
