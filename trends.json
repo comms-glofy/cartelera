@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-25T12:30:21Z",
+  "updated": "2026-12-25T13:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "luis novaresio",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
+      "name": "el once",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
       "name": "la nueva",
       "traffic": "100+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "la nacion",
       "traffic": "200+",
-      "rank": 2
+      "rank": 4
+    },
+    {
+      "name": "lanacion",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "el destape",
+      "traffic": "100+",
+      "rank": 6
     },
     {
       "name": "pagina 12",
-      "traffic": "1000+",
-      "rank": 3
+      "traffic": "2000+",
+      "rank": 7
     },
     {
       "name": "minuto uno",
       "traffic": "500+",
-      "rank": 4
+      "rank": 8
     },
     {
       "name": "tormenta",
       "traffic": "2000+",
-      "rank": 5
+      "rank": 9
     },
     {
       "name": "inundación",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "google",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "a",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "peliculas",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "roblox",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
