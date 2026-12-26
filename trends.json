@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-26T16:30:17Z",
+  "updated": "2026-12-26T17:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "celtic",
-      "traffic": "100+",
+      "name": "hull city - liverpool",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "west ham",
+      "name": "rayo",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "norbert putnam",
-      "traffic": "100+",
+      "name": "celtic",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "rockstar",
+      "name": "west ham",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "san martín de los andes",
+      "name": "norbert putnam",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "united airlines",
+      "name": "rockstar",
       "traffic": "200+",
       "rank": 6
     },
     {
+      "name": "san martín de los andes",
+      "traffic": "100+",
+      "rank": 7
+    },
+    {
+      "name": "united airlines",
+      "traffic": "200+",
+      "rank": 8
+    },
+    {
       "name": "jetsmart",
       "traffic": "500+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "cerrillos",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "clima posadas",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "jimena barón",
-      "traffic": "10000+",
       "rank": 10
     }
   ]
