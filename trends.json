@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-26T15:00:24Z",
+  "updated": "2026-12-26T15:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "fulham - brighton",
-      "traffic": "500+",
+      "name": "cerrillos",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "ipswich - brentford",
+      "name": "clima posadas",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "everton - sunderland afc",
-      "traffic": "200+",
+      "name": "fulham - brighton",
+      "traffic": "1000+",
       "rank": 3
     },
     {
-      "name": "tottenham - bournemouth",
-      "traffic": "1000+",
+      "name": "ipswich - brentford",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "quiniela chaqueña",
-      "traffic": "200+",
+      "name": "everton - sunderland afc",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "quiniela",
+      "name": "tottenham - bournemouth",
       "traffic": "2000+",
       "rank": 6
     },
     {
-      "name": "anses",
-      "traffic": "10000+",
+      "name": "quiniela chaqueña",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "aston villa contra leeds",
-      "traffic": "2000+",
+      "name": "club brujas - charleroi",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "que pasa salta",
-      "traffic": "200+",
+      "name": "anses",
+      "traffic": "10000+",
       "rank": 9
     },
     {
-      "name": "j. k. rowling",
-      "traffic": "500+",
+      "name": "quiniela de hoy",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
