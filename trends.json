@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-26T10:30:24Z",
+  "updated": "2026-12-26T11:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "la gaceta",
-      "traffic": "500+",
+      "name": "estado de inundación cerca de río gualeguay",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "contexto tucuman",
-      "traffic": "100+",
+      "name": "perfil",
+      "traffic": "200+",
       "rank": 2
+    },
+    {
+      "name": "la gaceta",
+      "traffic": "200+",
+      "rank": 3
     },
     {
       "name": "clima salta",
       "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "clima tucuman",
-      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "clima santiago del estero",
+      "name": "contexto tucuman",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "viento",
+      "name": "contexto",
       "traffic": "1000+",
       "rank": 6
     },
     {
+      "name": "clima santiago del estero",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "viento",
+      "traffic": "1000+",
+      "rank": 8
+    },
+    {
       "name": "warriors - nuggets",
       "traffic": "2000+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "bel powley",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "cuba",
-      "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "julia roberts",
-      "traffic": "500+",
       "rank": 10
     }
   ]
