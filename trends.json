@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-26T09:00:21Z",
+  "updated": "2026-12-26T09:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "diario panorama",
+      "name": "la gaceta",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "clima tucuman",
-      "traffic": "200+",
+      "name": "contexto",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "clima santiago del estero",
+      "name": "diario panorama",
       "traffic": "100+",
       "rank": 3
     },
     {
+      "name": "clima tucuman",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "clima santiago del estero",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
       "name": "viento",
       "traffic": "2000+",
-      "rank": 4
+      "rank": 6
+    },
+    {
+      "name": "cordoba",
+      "traffic": "100+",
+      "rank": 7
     },
     {
       "name": "warriors - nuggets",
       "traffic": "2000+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "bel powley",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "cuba",
-      "traffic": "2000+",
-      "rank": 7
-    },
-    {
-      "name": "julia roberts",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "epec",
-      "traffic": "10000+",
       "rank": 9
     },
     {
-      "name": "brasil",
-      "traffic": "500+",
+      "name": "cuba",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
