@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-26T21:30:20Z",
+  "updated": "2026-12-26T22:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "villa angela",
-      "traffic": "200+",
+      "name": "goleador",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "scott eastwood",
+      "name": "ruta nacional 34",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "sandra bullock",
-      "traffic": "100+",
+      "name": "city",
+      "traffic": "1000+",
       "rank": 3
     },
     {
-      "name": "tobías andrada",
-      "traffic": "100+",
+      "name": "villa angela",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "manchester city football club",
+      "name": "scott eastwood",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "río gualeguaychú",
+      "name": "sandra bullock",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "hawks - hornets",
-      "traffic": "200+",
+      "name": "tobías andrada",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "tierra santa",
-      "traffic": "500+",
+      "name": "río gualeguaychú",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "union saint-gilloise",
-      "traffic": "100+",
+      "name": "hawks - hornets",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "ford",
-      "traffic": "500+",
+      "name": "tierra santa",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
