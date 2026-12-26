@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-26T14:30:18Z",
+  "updated": "2026-12-26T15:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "tottenham - bournemouth",
-      "traffic": "200+",
+      "name": "fulham - brighton",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "quiniela chaqueña",
+      "name": "ipswich - brentford",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "anses",
-      "traffic": "5000+",
+      "name": "everton - sunderland afc",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "quiniela de hoy",
-      "traffic": "2000+",
+      "name": "tottenham - bournemouth",
+      "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "aston villa contra leeds",
-      "traffic": "1000+",
+      "name": "quiniela chaqueña",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "que pasa salta",
-      "traffic": "100+",
+      "name": "quiniela",
+      "traffic": "2000+",
       "rank": 6
     },
     {
-      "name": "j. k. rowling",
-      "traffic": "500+",
+      "name": "anses",
+      "traffic": "10000+",
       "rank": 7
     },
     {
-      "name": "seguro",
-      "traffic": "200+",
+      "name": "aston villa contra leeds",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "paso de la patria",
+      "name": "que pasa salta",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "championship",
-      "traffic": "200+",
+      "name": "j. k. rowling",
+      "traffic": "500+",
       "rank": 10
     }
   ]
