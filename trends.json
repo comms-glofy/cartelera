@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-26T15:30:19Z",
+  "updated": "2026-12-26T16:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "cerrillos",
+      "name": "rockstar",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "clima posadas",
-      "traffic": "200+",
+      "name": "san martín de los andes",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "fulham - brighton",
-      "traffic": "1000+",
+      "name": "j.k. rowling",
+      "traffic": "2000+",
       "rank": 3
     },
     {
-      "name": "ipswich - brentford",
-      "traffic": "500+",
+      "name": "united airlines",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "everton - sunderland afc",
+      "name": "jetsmart",
       "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "tottenham - bournemouth",
-      "traffic": "2000+",
+      "name": "cerrillos",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "quiniela chaqueña",
+      "name": "clima posadas",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "club brujas - charleroi",
-      "traffic": "100+",
+      "name": "fulham - brighton",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "anses",
-      "traffic": "10000+",
+      "name": "everton - sunderland afc",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "quiniela de hoy",
-      "traffic": "2000+",
+      "name": "ipswich - brentford",
+      "traffic": "500+",
       "rank": 10
     }
   ]
