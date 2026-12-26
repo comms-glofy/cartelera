@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-26T11:00:19Z",
+  "updated": "2026-12-26T11:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "estado de inundación cerca de río gualeguay",
-      "traffic": "200+",
+      "name": "alerta roja",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "perfil",
+      "name": "estado de inundación cerca de río gualeguay",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "la gaceta",
+      "name": "perfil",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "clima salta",
+      "name": "escudo de las américas",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "contexto tucuman",
+      "name": "clima salta",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "contexto",
-      "traffic": "1000+",
+      "name": "contexto tucuman",
+      "traffic": "200+",
       "rank": 6
     },
     {
@@ -40,17 +40,17 @@
     },
     {
       "name": "viento",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "rank": 8
+    },
+    {
+      "name": "cordoba",
+      "traffic": "100+",
+      "rank": 9
     },
     {
       "name": "warriors - nuggets",
       "traffic": "2000+",
-      "rank": 9
-    },
-    {
-      "name": "bel powley",
-      "traffic": "200+",
       "rank": 10
     }
   ]
