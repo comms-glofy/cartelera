@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-26T05:00:22Z",
+  "updated": "2026-12-26T05:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
       "name": "viento",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "rank": 1
-    },
-    {
-      "name": "cordoba",
-      "traffic": "100+",
-      "rank": 2
     },
     {
       "name": "warriors - nuggets",
       "traffic": "2000+",
-      "rank": 3
+      "rank": 2
     },
     {
       "name": "bel powley",
       "traffic": "200+",
-      "rank": 4
+      "rank": 3
     },
     {
       "name": "cuba",
       "traffic": "500+",
-      "rank": 5
+      "rank": 4
     },
     {
       "name": "julia roberts",
       "traffic": "500+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "epec",
-      "traffic": "10000+",
-      "rank": 7
+      "traffic": "5000+",
+      "rank": 6
     },
     {
       "name": "brasil",
+      "traffic": "500+",
+      "rank": 7
+    },
+    {
+      "name": "alerta naranja tormentas",
       "traffic": "500+",
       "rank": 8
     },
