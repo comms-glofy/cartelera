@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-26T16:00:19Z",
+  "updated": "2026-12-26T16:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "rockstar",
+      "name": "celtic",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "san martín de los andes",
+      "name": "west ham",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "j.k. rowling",
-      "traffic": "2000+",
+      "name": "norbert putnam",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "united airlines",
+      "name": "rockstar",
       "traffic": "100+",
       "rank": 4
     },
     {
+      "name": "san martín de los andes",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "united airlines",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
       "name": "jetsmart",
       "traffic": "500+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "cerrillos",
       "traffic": "100+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "clima posadas",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "fulham - brighton",
-      "traffic": "2000+",
-      "rank": 8
-    },
-    {
-      "name": "everton - sunderland afc",
-      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "ipswich - brentford",
-      "traffic": "500+",
+      "name": "jimena barón",
+      "traffic": "10000+",
       "rank": 10
     }
   ]
