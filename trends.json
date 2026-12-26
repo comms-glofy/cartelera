@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-26T12:30:19Z",
+  "updated": "2026-12-26T13:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "aston villa",
-      "traffic": "100+",
+      "name": "empleado",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "aston villa - leeds",
-      "traffic": "1000+",
+      "name": "festival",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "carlos presti",
-      "traffic": "200+",
+      "name": "robo",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "alerta roja",
-      "traffic": "1000+",
+      "name": "clorinda",
+      "traffic": "500+",
       "rank": 4
+    },
+    {
+      "name": "pronostico salta",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "aston villa - leeds",
+      "traffic": "2000+",
+      "rank": 6
+    },
+    {
+      "name": "carlos presti",
+      "traffic": "500+",
+      "rank": 7
+    },
+    {
+      "name": "alerta roja",
+      "traffic": "2000+",
+      "rank": 8
     },
     {
       "name": "juan pablo vojvoda",
       "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "estado de inundación cerca de río gualeguay",
-      "traffic": "500+",
-      "rank": 6
-    },
-    {
-      "name": "perfil",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "escudo de las américas",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "clima salta",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "la gaceta",
+      "name": "estado de inundación cerca de río gualeguay",
       "traffic": "500+",
       "rank": 10
     }
