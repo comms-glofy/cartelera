@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-26T22:30:17Z",
+  "updated": "2026-12-26T22:36:52Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "jazz - pacers",
+      "name": "río paraguay",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "macaulay culkin",
-      "traffic": "100+",
+      "name": "jazz - pacers",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "dólar hoy",
+      "name": "macaulay culkin",
       "traffic": "100+",
       "rank": 3
     },
     {
+      "name": "dólar hoy",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
       "name": "goleador",
       "traffic": "1000+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "ruta nacional 34",
       "traffic": "100+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "city",
-      "traffic": "1000+",
-      "rank": 6
+      "traffic": "2000+",
+      "rank": 7
     },
     {
       "name": "villa angela",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "scott eastwood",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "sandra bullock",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "tobías andrada",
+      "name": "sandra bullock",
       "traffic": "100+",
       "rank": 10
     }
