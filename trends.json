@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-26T07:30:20Z",
+  "updated": "2026-12-26T08:00:26Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "viento",
-      "traffic": "2000+",
+      "name": "clima santiago del estero",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "warriors - nuggets",
+      "name": "viento",
       "traffic": "2000+",
       "rank": 2
     },
     {
+      "name": "warriors - nuggets",
+      "traffic": "2000+",
+      "rank": 3
+    },
+    {
       "name": "bel powley",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "cuba",
       "traffic": "1000+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "julia roberts",
       "traffic": "500+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "epec",
       "traffic": "5000+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "brasil",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "gonzalo klusener",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "brad pitt",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "puma rodriguez",
+      "name": "brad pitt",
       "traffic": "200+",
       "rank": 10
     }
