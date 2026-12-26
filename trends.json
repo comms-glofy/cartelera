@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-26T10:00:24Z",
+  "updated": "2026-12-26T10:30:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "contexto tucuman",
-      "traffic": "200+",
+      "name": "la gaceta",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "la gaceta",
-      "traffic": "200+",
+      "name": "contexto tucuman",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "clima salta",
+      "traffic": "100+",
+      "rank": 3
     },
     {
       "name": "clima tucuman",
       "traffic": "500+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "clima santiago del estero",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "viento",
       "traffic": "1000+",
-      "rank": 5
-    },
-    {
-      "name": "cordoba",
-      "traffic": "100+",
       "rank": 6
     },
     {
