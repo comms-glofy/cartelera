@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-26T17:30:17Z",
+  "updated": "2026-12-26T18:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "hull city",
-      "traffic": "100+",
+      "name": "entre ríos",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "hbo max harry potter",
-      "traffic": "1000+",
+      "name": "camión",
+      "traffic": "200+",
       "rank": 2
     },
     {
@@ -24,13 +24,13 @@
       "rank": 4
     },
     {
-      "name": "salario",
-      "traffic": "200+",
+      "name": "lionel messi",
+      "traffic": "1000+",
       "rank": 5
     },
     {
-      "name": "lionel messi",
-      "traffic": "1000+",
+      "name": "salario",
+      "traffic": "200+",
       "rank": 6
     },
     {
@@ -49,7 +49,7 @@
       "rank": 9
     },
     {
-      "name": "west ham",
+      "name": "norbert putnam",
       "traffic": "200+",
       "rank": 10
     }
