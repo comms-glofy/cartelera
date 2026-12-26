@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-26T12:00:23Z",
+  "updated": "2026-12-26T12:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "aston villa - leeds",
-      "traffic": "500+",
+      "name": "aston villa",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "carlos presti",
-      "traffic": "100+",
+      "name": "aston villa - leeds",
+      "traffic": "1000+",
       "rank": 2
+    },
+    {
+      "name": "carlos presti",
+      "traffic": "200+",
+      "rank": 3
     },
     {
       "name": "alerta roja",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "juan pablo vojvoda",
-      "traffic": "100+",
-      "rank": 4
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "estado de inundación cerca de río gualeguay",
       "traffic": "500+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "perfil",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "escudo de las américas",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "clima salta",
-      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "contexto tucuman",
-      "traffic": "200+",
+      "name": "clima salta",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "clima santiago del estero",
-      "traffic": "200+",
+      "name": "la gaceta",
+      "traffic": "500+",
       "rank": 10
     }
   ]
