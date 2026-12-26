@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-26T00:30:19Z",
+  "updated": "2026-12-26T01:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "alerta meteorológica",
-      "traffic": "50000+",
+      "name": "timberwolves - thunder",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "lautaro di lollo",
+      "name": "las nuevas desventuras de cliff booth",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "tasa",
-      "traffic": "500+",
+      "name": "alerta meteorológica",
+      "traffic": "50000+",
       "rank": 3
+    },
+    {
+      "name": "lautaro di lollo",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "tasa",
+      "traffic": "1000+",
+      "rank": 5
     },
     {
       "name": "fórmula 1",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
+    },
+    {
+      "name": "lebron james",
+      "traffic": "5000+",
+      "rank": 7
     },
     {
       "name": "finlandia",
       "traffic": "500+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "quentin grimes",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "clima mendoza",
-      "traffic": "2000+",
-      "rank": 7
-    },
-    {
-      "name": "mauro arambarri",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "irán",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "broncos - bills",
+      "name": "clima mendoza",
       "traffic": "200+",
       "rank": 10
     }
