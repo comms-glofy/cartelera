@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-26T03:30:25Z",
+  "updated": "2026-12-26T04:00:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "cordoba",
-      "traffic": "100+",
+      "name": "viento",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "warriors - nuggets",
-      "traffic": "500+",
+      "name": "cordoba",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "bel powley",
-      "traffic": "100+",
+      "name": "warriors - nuggets",
+      "traffic": "1000+",
       "rank": 3
     },
     {
-      "name": "cuba",
+      "name": "bel powley",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "julia roberts",
-      "traffic": "500+",
+      "name": "cuba",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "epec",
-      "traffic": "5000+",
+      "name": "julia roberts",
+      "traffic": "500+",
       "rank": 6
+    },
+    {
+      "name": "epec",
+      "traffic": "10000+",
+      "rank": 7
     },
     {
       "name": "brasil",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "gonzalo klusener",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "brad pitt",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "puma rodriguez",
+      "name": "brad pitt",
       "traffic": "200+",
       "rank": 10
     }
