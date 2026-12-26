@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-26T22:00:20Z",
+  "updated": "2026-12-26T22:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "goleador",
-      "traffic": "1000+",
+      "name": "jazz - pacers",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "ruta nacional 34",
+      "name": "macaulay culkin",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "city",
-      "traffic": "1000+",
+      "name": "dólar hoy",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "villa angela",
-      "traffic": "200+",
+      "name": "goleador",
+      "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "scott eastwood",
+      "name": "ruta nacional 34",
       "traffic": "100+",
       "rank": 5
     },
     {
+      "name": "city",
+      "traffic": "1000+",
+      "rank": 6
+    },
+    {
+      "name": "villa angela",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "scott eastwood",
+      "traffic": "200+",
+      "rank": 8
+    },
+    {
       "name": "sandra bullock",
       "traffic": "100+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "tobías andrada",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "río gualeguaychú",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "hawks - hornets",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "tierra santa",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
