@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-26T03:00:20Z",
+  "updated": "2026-12-26T03:30:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "warriors - nuggets",
-      "traffic": "200+",
+      "name": "cordoba",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "warriors - nuggets",
+      "traffic": "500+",
+      "rank": 2
     },
     {
       "name": "bel powley",
       "traffic": "100+",
-      "rank": 2
-    },
-    {
-      "name": "corte de luz en cordoba",
-      "traffic": "500+",
       "rank": 3
-    },
-    {
-      "name": "julia roberts",
-      "traffic": "500+",
-      "rank": 4
     },
     {
       "name": "cuba",
       "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "julia roberts",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "corte de luz cordoba",
-      "traffic": "2000+",
+      "name": "epec",
+      "traffic": "5000+",
       "rank": 6
     },
     {
-      "name": "cadena 3",
-      "traffic": "50000+",
+      "name": "brasil",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "corte de luz",
-      "traffic": "1000+",
+      "name": "gonzalo klusener",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "brasil",
+      "name": "brad pitt",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "gonzalo klusener",
-      "traffic": "100+",
+      "name": "puma rodriguez",
+      "traffic": "200+",
       "rank": 10
     }
   ]
