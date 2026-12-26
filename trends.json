@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-26T21:00:20Z",
+  "updated": "2026-12-26T21:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "hawks - hornets",
+      "name": "villa angela",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "tierra santa",
-      "traffic": "500+",
+      "name": "scott eastwood",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "union saint-gilloise",
+      "name": "sandra bullock",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "avión cisterna",
+      "name": "tobías andrada",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "ford",
-      "traffic": "200+",
+      "name": "manchester city football club",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "javier milei",
-      "traffic": "500+",
+      "name": "río gualeguaychú",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "mocoretá",
+      "name": "hawks - hornets",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "puerto reconquista",
-      "traffic": "100+",
+      "name": "tierra santa",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "nancy dupláa",
-      "traffic": "1000+",
+      "name": "union saint-gilloise",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "autopista panamericana",
-      "traffic": "1000+",
+      "name": "ford",
+      "traffic": "500+",
       "rank": 10
     }
   ]
