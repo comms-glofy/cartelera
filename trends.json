@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-26T14:00:20Z",
+  "updated": "2026-12-26T14:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "anses",
-      "traffic": "5000+",
+      "name": "tottenham - bournemouth",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "quiniela de hoy",
-      "traffic": "500+",
+      "name": "quiniela chaqueña",
+      "traffic": "200+",
       "rank": 2
+    },
+    {
+      "name": "anses",
+      "traffic": "5000+",
+      "rank": 3
+    },
+    {
+      "name": "quiniela de hoy",
+      "traffic": "2000+",
+      "rank": 4
     },
     {
       "name": "aston villa contra leeds",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "que pasa salta",
       "traffic": "100+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "j. k. rowling",
       "traffic": "500+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "seguro",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "paso de la patria",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "championship",
-      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "clima corrientes",
-      "traffic": "100+",
+      "name": "paso de la patria",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "jimena baron",
+      "name": "championship",
       "traffic": "200+",
       "rank": 10
     }
