@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-26T02:30:21Z",
+  "updated": "2026-12-26T03:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "julia roberts",
+      "name": "warriors - nuggets",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "cuba",
+      "name": "bel powley",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "corte de luz cordoba",
-      "traffic": "1000+",
+      "name": "corte de luz en cordoba",
+      "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "corte de luz",
-      "traffic": "1000+",
+      "name": "julia roberts",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "brasil",
+      "name": "cuba",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "brad pitt",
-      "traffic": "200+",
+      "name": "corte de luz cordoba",
+      "traffic": "2000+",
       "rank": 6
+    },
+    {
+      "name": "cadena 3",
+      "traffic": "50000+",
+      "rank": 7
+    },
+    {
+      "name": "corte de luz",
+      "traffic": "1000+",
+      "rank": 8
+    },
+    {
+      "name": "brasil",
+      "traffic": "200+",
+      "rank": 9
     },
     {
       "name": "gonzalo klusener",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "puma rodriguez",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "zonda",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "satoshi nakamoto",
-      "traffic": "500+",
       "rank": 10
     }
   ]
