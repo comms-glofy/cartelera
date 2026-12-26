@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-25T23:30:19Z",
+  "updated": "2026-12-26T00:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "fórmula 1",
-      "traffic": "200+",
+      "name": "tasa",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "quentin grimes",
+      "name": "fórmula 1",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "clima mendoza",
-      "traffic": "200+",
+      "name": "finlandia",
+      "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "mauro arambarri",
+      "name": "quentin grimes",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "irán",
-      "traffic": "100+",
+      "name": "clima mendoza",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "antonela roccuzzo",
-      "traffic": "500+",
+      "name": "mauro arambarri",
+      "traffic": "200+",
       "rank": 6
+    },
+    {
+      "name": "irán",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "broncos - bills",
+      "traffic": "200+",
+      "rank": 8
     },
     {
       "name": "fútbol",
       "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "misil",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "knicks contra spurs",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "club sportivo independiente rivadavia",
-      "traffic": "100+",
+      "name": "antonela roccuzzo",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
