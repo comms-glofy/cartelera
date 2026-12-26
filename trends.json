@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-26T20:00:22Z",
+  "updated": "2026-12-26T20:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "nancy dupláa",
+      "name": "ford",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "autopista panamericana",
-      "traffic": "200+",
+      "name": "javier milei",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "fuego",
-      "traffic": "100+",
+      "name": "mocoretá",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "newcastle - manchester city",
-      "traffic": "5000+",
+      "name": "puerto reconquista",
+      "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "terremoto",
-      "traffic": "1000+",
+      "name": "nancy dupláa",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "maximiliano zalazar",
+      "name": "autopista panamericana",
       "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "alberdi",
+      "name": "fuego",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "wizards - trail blazers",
-      "traffic": "500+",
+      "name": "newcastle - manchester city",
+      "traffic": "10000+",
       "rank": 8
     },
     {
-      "name": "fernando iglesias",
-      "traffic": "200+",
+      "name": "terremoto",
+      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "hija de gualberto ibarreto",
-      "traffic": "100+",
+      "name": "maximiliano zalazar",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
