@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-26T23:30:22Z",
+  "updated": "2026-12-27T00:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "miguel merentiel",
+      "name": "playstation store",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "mauricio pochettino",
+      "name": "samuele esposito",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "selección de fútbol de inglaterra",
-      "traffic": "100+",
+      "name": "nets - pelicans",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "río dulce",
-      "traffic": "100+",
+      "name": "miguel merentiel",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "ciclón",
+      "name": "mauricio pochettino",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "álex arce",
+      "name": "selección de fútbol de inglaterra",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "buque de guerra",
-      "traffic": "200+",
+      "name": "río dulce",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "río paraguay",
-      "traffic": "200+",
+      "name": "ciclón",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "jazz - pacers",
+      "name": "álex arce",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "macaulay culkin",
-      "traffic": "200+",
+      "name": "buque de guerra",
+      "traffic": "500+",
       "rank": 10
     }
   ]
