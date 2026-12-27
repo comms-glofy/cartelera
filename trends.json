@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-27T00:30:22Z",
+  "updated": "2026-12-27T01:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "recoleta",
-      "traffic": "200+",
+      "name": "alerta roja tormentas",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "magic - raptors",
-      "traffic": "200+",
+      "name": "emilia mernes",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "serie de televisión",
+      "name": "recoleta",
       "traffic": "200+",
       "rank": 3
     },
     {
+      "name": "magic - raptors",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "serie de televisión",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "corrupción",
+      "traffic": "100+",
+      "rank": 6
+    },
+    {
       "name": "masterchef celebrity argentina",
       "traffic": "100+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "paula bernini",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "playstation store",
       "traffic": "500+",
-      "rank": 6
-    },
-    {
-      "name": "samuele esposito",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "nets - pelicans",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "miguel merentiel",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "mauricio pochettino",
-      "traffic": "500+",
+      "name": "samuele esposito",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
