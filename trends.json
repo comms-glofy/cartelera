@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-27T21:00:22Z",
+  "updated": "2026-12-27T21:30:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "fuerza aérea de los estados unidos",
-      "traffic": "100+",
+      "name": "reino unido",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "mercado cambiario",
+      "name": "río paraguay",
       "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "tomás aranda",
+      "name": "fuerza aérea de los estados unidos",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "aerolíneas argentinas",
-      "traffic": "200+",
+      "name": "mercado cambiario",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "rockets - thunder",
-      "traffic": "200+",
+      "name": "tomás aranda",
+      "traffic": "100+",
       "rank": 5
+    },
+    {
+      "name": "aerolíneas argentinas",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "rockets - thunder",
+      "traffic": "500+",
+      "rank": 7
     },
     {
       "name": "martín demichelis",
       "traffic": "500+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "lily collins",
-      "traffic": "100+",
-      "rank": 7
+      "traffic": "200+",
+      "rank": 9
     },
     {
       "name": "six kings slam",
       "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "meteored",
-      "traffic": "5000+",
-      "rank": 9
-    },
-    {
-      "name": "club sport emelec",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
