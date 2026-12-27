@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-27T12:00:23Z",
+  "updated": "2026-12-27T12:30:33Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "la capital",
+      "name": "guardameta",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "el dia",
+      "name": "alpine f1 team",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "festival",
-      "traffic": "100+",
+      "name": "la voz del interior",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "inflación",
+      "name": "la capital",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "lmneuquen",
+      "name": "mansión",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "exportación",
+      "name": "el dia",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "fábrica",
-      "traffic": "100+",
+      "name": "festival",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "bel powley",
+      "name": "inflación",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "clippers - grizzlies",
-      "traffic": "500+",
+      "name": "lmneuquen",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "la nación",
-      "traffic": "500+",
+      "name": "exportación",
+      "traffic": "100+",
       "rank": 10
     }
   ]
