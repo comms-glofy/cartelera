@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-27T17:30:19Z",
+  "updated": "2026-12-27T18:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "juana viale",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
       "name": "jetsmart",
       "traffic": "500+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "genk",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "evacuación",
-      "traffic": "200+",
-      "rank": 3
+      "traffic": "500+",
+      "rank": 4
     },
     {
       "name": "joão pedro",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "hábito",
       "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "al nassr",
-      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "dia de los inocentes",
-      "traffic": "200+",
+      "name": "al nassr",
+      "traffic": "2000+",
       "rank": 7
     },
     {
-      "name": "manchester united - nottingham forest",
-      "traffic": "20000+",
+      "name": "saqueo",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "2025",
-      "traffic": "500+",
+      "name": "manchester united vs",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "enzo francescoli",
+      "name": "dia de los inocentes",
       "traffic": "200+",
       "rank": 10
     }
