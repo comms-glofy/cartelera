@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-27T16:30:21Z",
+  "updated": "2026-12-27T17:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "dia de los inocentes",
-      "traffic": "100+",
+      "name": "evacuación",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "manchester united - nottingham forest",
-      "traffic": "5000+",
+      "name": "man united",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "2025",
-      "traffic": "200+",
+      "name": "joão pedro",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "enzo francescoli",
+      "name": "hábito",
       "traffic": "100+",
       "rank": 4
     },
     {
+      "name": "dia de los inocentes",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "manchester united - nottingham forest",
+      "traffic": "10000+",
+      "rank": 6
+    },
+    {
+      "name": "2025",
+      "traffic": "500+",
+      "rank": 7
+    },
+    {
+      "name": "enzo francescoli",
+      "traffic": "200+",
+      "rank": 8
+    },
+    {
       "name": "al-nassr - al wasl",
       "traffic": "5000+",
-      "rank": 5
+      "rank": 9
     },
     {
       "name": "golpe de estado",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "anderlecht",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "chelsea",
-      "traffic": "5000+",
-      "rank": 8
-    },
-    {
-      "name": "san miguel de tucumán",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "estafa",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
