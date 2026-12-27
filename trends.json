@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-27T20:00:23Z",
+  "updated": "2026-12-27T20:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "martín demichelis",
+      "name": "rockets - thunder",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "lily collins",
-      "traffic": "100+",
+      "name": "martín demichelis",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "six kings slam",
+      "name": "lily collins",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "meteored",
-      "traffic": "2000+",
+      "name": "six kings slam",
+      "traffic": "100+",
       "rank": 4
+    },
+    {
+      "name": "meteored",
+      "traffic": "5000+",
+      "rank": 5
     },
     {
       "name": "club sport emelec",
       "traffic": "1000+",
-      "rank": 5
-    },
-    {
-      "name": "lisandro martínez",
-      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "manchester",
+      "name": "lisandro martínez",
       "traffic": "100+",
       "rank": 7
     },
@@ -45,12 +45,12 @@
     },
     {
       "name": "posiciones de al-nassr contra al wasl",
-      "traffic": "5000+",
+      "traffic": "2000+",
       "rank": 9
     },
     {
       "name": "precio dolar hoy",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 10
     }
   ]
