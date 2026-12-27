@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-27T21:30:23Z",
+  "updated": "2026-12-27T22:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "reino unido",
-      "traffic": "200+",
+      "name": "chiefs - 49ers",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "ana rosenfeld",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "reino unido",
+      "traffic": "500+",
+      "rank": 3
+    },
+    {
+      "name": "gastón edul",
+      "traffic": "200+",
+      "rank": 4
     },
     {
       "name": "río paraguay",
       "traffic": "500+",
-      "rank": 2
-    },
-    {
-      "name": "fuerza aérea de los estados unidos",
-      "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "mercado cambiario",
-      "traffic": "500+",
-      "rank": 4
-    },
-    {
-      "name": "tomás aranda",
-      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "aerolíneas argentinas",
+      "name": "fuerza aérea de los estados unidos",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "rockets - thunder",
+      "name": "mercado cambiario",
       "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "martín demichelis",
-      "traffic": "500+",
+      "name": "tomás aranda",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "lily collins",
+      "name": "aerolíneas argentinas",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "six kings slam",
-      "traffic": "100+",
+      "name": "rockets - thunder",
+      "traffic": "500+",
       "rank": 10
     }
   ]
