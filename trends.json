@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-27T17:00:23Z",
+  "updated": "2026-12-27T17:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "evacuación",
-      "traffic": "200+",
+      "name": "jetsmart",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "man united",
+      "name": "genk",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "joão pedro",
-      "traffic": "100+",
+      "name": "evacuación",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "hábito",
+      "name": "joão pedro",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "dia de los inocentes",
+      "name": "hábito",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "manchester united - nottingham forest",
-      "traffic": "10000+",
+      "name": "al nassr",
+      "traffic": "1000+",
       "rank": 6
+    },
+    {
+      "name": "dia de los inocentes",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "manchester united - nottingham forest",
+      "traffic": "20000+",
+      "rank": 8
     },
     {
       "name": "2025",
       "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "enzo francescoli",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "al-nassr - al wasl",
-      "traffic": "5000+",
       "rank": 9
     },
     {
-      "name": "golpe de estado",
+      "name": "enzo francescoli",
       "traffic": "200+",
       "rank": 10
     }
