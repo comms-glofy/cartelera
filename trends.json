@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-27T02:30:15Z",
+  "updated": "2026-12-27T03:00:37Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "johnny galecki",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
       "name": "2027",
       "traffic": "1000+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "noticia",
       "traffic": "500+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "mavericks - suns",
-      "traffic": "200+",
-      "rank": 3
+      "traffic": "500+",
+      "rank": 4
     },
     {
       "name": "pablo moyano",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "reglamento",
-      "traffic": "100+",
-      "rank": 5
+      "traffic": "200+",
+      "rank": 6
     },
     {
       "name": "poceada chaqueña",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "loteria nacional nocturna de hoy",
-      "traffic": "2000+",
-      "rank": 7
+      "traffic": "100+",
+      "rank": 8
     },
     {
       "name": "bulls - pistons",
       "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "alerta roja tormentas",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "emilia mernes",
-      "traffic": "200+",
+      "name": "alerta roja tormentas",
+      "traffic": "500+",
       "rank": 10
     }
   ]
