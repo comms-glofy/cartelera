@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-27T02:12:34Z",
+  "updated": "2026-12-27T02:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "noticia",
-      "traffic": "200+",
+      "name": "2027",
+      "traffic": "1000+",
       "rank": 1
+    },
+    {
+      "name": "noticia",
+      "traffic": "500+",
+      "rank": 2
     },
     {
       "name": "mavericks - suns",
       "traffic": "200+",
-      "rank": 2
-    },
-    {
-      "name": "poceada chaqueña",
-      "traffic": "1000+",
       "rank": 3
     },
     {
@@ -29,28 +29,28 @@
       "rank": 5
     },
     {
-      "name": "loteria nacional nocturna de hoy",
-      "traffic": "100+",
+      "name": "poceada chaqueña",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "bulls - pistons",
-      "traffic": "200+",
+      "name": "loteria nacional nocturna de hoy",
+      "traffic": "2000+",
       "rank": 7
+    },
+    {
+      "name": "bulls - pistons",
+      "traffic": "500+",
+      "rank": 8
     },
     {
       "name": "alerta roja tormentas",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "emilia mernes",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "recoleta",
-      "traffic": "500+",
       "rank": 10
     }
   ]
