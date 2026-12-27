@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-27T12:30:33Z",
+  "updated": "2026-12-27T13:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "guardameta",
+      "name": "miami",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "alpine f1 team",
-      "traffic": "100+",
+      "name": "guardameta",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "la voz del interior",
-      "traffic": "200+",
+      "name": "alpine f1 team",
+      "traffic": "100+",
       "rank": 3
     },
     {
       "name": "la capital",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 4
     },
     {
       "name": "mansión",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 5
     },
     {
       "name": "el dia",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 6
     },
     {
@@ -44,13 +44,13 @@
       "rank": 8
     },
     {
-      "name": "lmneuquen",
-      "traffic": "100+",
+      "name": "exportación",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "exportación",
-      "traffic": "100+",
+      "name": "fábrica",
+      "traffic": "200+",
       "rank": 10
     }
   ]
