@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-27T16:00:27Z",
+  "updated": "2026-12-27T16:27:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "manchester united - nottingham forest",
-      "traffic": "2000+",
+      "name": "dia de los inocentes",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "manchester united - nottingham forest",
+      "traffic": "5000+",
+      "rank": 2
     },
     {
       "name": "2025",
       "traffic": "200+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "enzo francescoli",
       "traffic": "100+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "al-nassr - al wasl",
-      "traffic": "2000+",
-      "rank": 4
+      "traffic": "5000+",
+      "rank": 5
     },
     {
       "name": "golpe de estado",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "anderlecht",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "chelsea",
-      "traffic": "2000+",
-      "rank": 7
+      "traffic": "5000+",
+      "rank": 8
     },
     {
       "name": "san miguel de tucumán",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "estafa",
       "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "hilary swank",
-      "traffic": "100+",
       "rank": 10
     }
   ]
