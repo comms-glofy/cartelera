@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-27T23:00:23Z",
+  "updated": "2026-12-27T23:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "frío",
-      "traffic": "500+",
+      "name": "funcionario público",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "jorge marcolli",
-      "traffic": "200+",
+      "name": "jonatan gómez",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "fp 7",
+      "name": "deportivo riestra",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "alexis mac allister",
-      "traffic": "200+",
+      "name": "telekino 2460",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "fernando alonso",
+      "name": "ester exposito",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "playa",
+      "name": "knicks - nets",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "brian aguirre",
-      "traffic": "100+",
+      "name": "frío",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "epidemia",
-      "traffic": "100+",
+      "name": "jorge marcolli",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "línea mitre",
+      "name": "fp 7",
       "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "corte suprema",
-      "traffic": "100+",
+      "name": "alexis mac allister",
+      "traffic": "200+",
       "rank": 10
     }
   ]
