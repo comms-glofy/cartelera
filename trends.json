@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-27T15:00:23Z",
+  "updated": "2026-12-27T15:30:28Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "golpe de estado",
-      "traffic": "100+",
+      "name": "al-nassr - al wasl",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "anderlecht",
+      "name": "golpe de estado",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "chelsea",
-      "traffic": "1000+",
+      "name": "anderlecht",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "san miguel de tucumán",
-      "traffic": "100+",
+      "name": "chelsea",
+      "traffic": "2000+",
       "rank": 4
+    },
+    {
+      "name": "san miguel de tucumán",
+      "traffic": "200+",
+      "rank": 5
     },
     {
       "name": "estafa",
       "traffic": "500+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "hilary swank",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "miniserie",
-      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "nicolás cachanosky",
+      "name": "miniserie",
       "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "horóscopo",
+      "name": "nicolás cachanosky",
       "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "miami",
+      "name": "horóscopo",
       "traffic": "500+",
       "rank": 10
     }
