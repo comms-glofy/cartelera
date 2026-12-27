@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-27T20:53:17Z",
+  "updated": "2026-12-27T21:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "fuerza aérea de los estados unidos",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
       "name": "mercado cambiario",
       "traffic": "500+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "tomás aranda",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "aerolíneas argentinas",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "rockets - thunder",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "martín demichelis",
-      "traffic": "200+",
-      "rank": 5
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "lily collins",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "six kings slam",
       "traffic": "100+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "meteored",
       "traffic": "5000+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "club sport emelec",
       "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "marcus rashford",
-      "traffic": "100+",
       "rank": 10
     }
   ]
