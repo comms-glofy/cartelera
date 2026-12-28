@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-28T23:00:35Z",
+  "updated": "2026-12-28T23:30:33Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "jorge martínez",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
+      "name": "vacaciones",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "cristian tarragona",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "carlos retegui enfermedad",
+      "traffic": "2000+",
+      "rank": 4
+    },
+    {
+      "name": "bono de 200 soles por el fenómeno del niño",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
       "name": "club atlético central córdoba",
       "traffic": "100+",
-      "rank": 1
+      "rank": 6
     },
     {
       "name": "moneda",
       "traffic": "200+",
-      "rank": 2
-    },
-    {
-      "name": "julian quiñones",
-      "traffic": "500+",
-      "rank": 3
-    },
-    {
-      "name": "globe soccer awards",
-      "traffic": "100+",
-      "rank": 4
-    },
-    {
-      "name": "porto vs",
-      "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "parque provincial presidente sarmiento",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "hacker",
-      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "mauro icardi",
-      "traffic": "20000+",
+      "name": "julian quiñones",
+      "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "china coronavirus mers",
+      "name": "globe soccer awards",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "club atlético river plate",
-      "traffic": "5000+",
+      "name": "porto vs",
+      "traffic": "200+",
       "rank": 10
     }
   ]
