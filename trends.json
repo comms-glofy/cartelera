@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-28T14:30:21Z",
+  "updated": "2026-12-28T15:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "manuel cuesta morúa",
-      "traffic": "200+",
+      "name": "avenida general paz",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "dólar estadounidense",
-      "traffic": "200+",
+      "name": "michael jai white",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "multa",
+      "name": "manuel cuesta morúa",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "keanu reeves",
-      "traffic": "200+",
+      "name": "dólar estadounidense",
+      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "elsa pataky",
-      "traffic": "200+",
+      "name": "multa",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "río gualeguaychú",
+      "name": "keanu reeves",
       "traffic": "200+",
       "rank": 6
     },
     {
+      "name": "elsa pataky",
+      "traffic": "500+",
+      "rank": 7
+    },
+    {
+      "name": "río gualeguaychú",
+      "traffic": "200+",
+      "rank": 8
+    },
+    {
       "name": "chapa retegui",
       "traffic": "10000+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "trump cuba",
       "traffic": "2000+",
-      "rank": 8
-    },
-    {
-      "name": "julian palacios",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "federico gomes gerth",
-      "traffic": "500+",
       "rank": 10
     }
   ]
