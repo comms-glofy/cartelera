@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-28T20:00:21Z",
+  "updated": "2026-12-28T20:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "club atlético san lorenzo de almagro",
-      "traffic": "100+",
+      "name": "porto - nacional",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "mercado de fichajes",
-      "traffic": "100+",
+      "name": "mateo del blanco",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "río limay",
+      "name": "martin pepa",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "álvaro montoro",
+      "name": "gil vicente",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "quiniela de mendoza",
-      "traffic": "200+",
+      "name": "club atlético san lorenzo de almagro",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "renato sanches",
-      "traffic": "200+",
+      "name": "mercado de fichajes",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "gran premio de arabia saudita",
-      "traffic": "100+",
+      "name": "río limay",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "masterchef celebrity argentina",
-      "traffic": "200+",
+      "name": "avión",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "cotización dólar blue",
-      "traffic": "2000+",
+      "name": "álvaro montoro",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "marítimo - braga",
-      "traffic": "500+",
+      "name": "quiniela de mendoza",
+      "traffic": "200+",
       "rank": 10
     }
   ]
