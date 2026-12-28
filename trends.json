@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-28T19:30:21Z",
+  "updated": "2026-12-28T20:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "río limay",
+      "name": "club atlético san lorenzo de almagro",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "quiniela de mendoza",
-      "traffic": "200+",
+      "name": "mercado de fichajes",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "álvaro montoro",
+      "name": "río limay",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "renato sanches",
+      "name": "álvaro montoro",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "gran premio de arabia saudita",
-      "traffic": "100+",
+      "name": "quiniela de mendoza",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "masterchef celebrity argentina",
+      "name": "renato sanches",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "cotización dólar blue",
-      "traffic": "2000+",
+      "name": "gran premio de arabia saudita",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "oriana barquet",
-      "traffic": "2000+",
+      "name": "masterchef celebrity argentina",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "stranger things",
-      "traffic": "200+",
+      "name": "cotización dólar blue",
+      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "clima de la ciudad de córdoba",
-      "traffic": "1000+",
+      "name": "marítimo - braga",
+      "traffic": "500+",
       "rank": 10
     }
   ]
