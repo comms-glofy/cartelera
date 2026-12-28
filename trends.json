@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-28T02:00:37Z",
+  "updated": "2026-12-28T02:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "lakers - grizzlies",
-      "traffic": "200+",
+      "name": "corrupción",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "ana rosenfeld accidente",
-      "traffic": "1000+",
+      "name": "belinda",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "morgan freeman",
-      "traffic": "100+",
+      "name": "recopa sudamericana",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "apolo 8",
+      "name": "marley",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "loteria de santa fe",
+      "name": "quini 6 de hoy domingo",
       "traffic": "2000+",
       "rank": 5
     },
     {
-      "name": "río paraná",
-      "traffic": "200+",
+      "name": "lakers - grizzlies",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "warriors - timberwolves",
-      "traffic": "500+",
+      "name": "ana rosenfeld accidente",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "nuggets - pacers",
-      "traffic": "200+",
+      "name": "morgan freeman",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "denosh bennett",
-      "traffic": "100+",
+      "name": "apolo 8",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "armada paraguaya",
-      "traffic": "100+",
+      "name": "río paraná",
+      "traffic": "500+",
       "rank": 10
     }
   ]
