@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-28T13:00:21Z",
+  "updated": "2026-12-28T13:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "elsa pataky",
+      "name": "keanu reeves",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "río gualeguaychú",
-      "traffic": "100+",
+      "name": "elsa pataky",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "cuba donald trump",
-      "traffic": "1000+",
+      "name": "río gualeguaychú",
+      "traffic": "100+",
       "rank": 3
+    },
+    {
+      "name": "chapa retegui",
+      "traffic": "1000+",
+      "rank": 4
+    },
+    {
+      "name": "cuba donald trump",
+      "traffic": "2000+",
+      "rank": 5
     },
     {
       "name": "julian palacios",
       "traffic": "100+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "predicción",
       "traffic": "200+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "uma thurman",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "la capital",
       "traffic": "100+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "instituto de previsión social",
       "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "infobae",
-      "traffic": "10000+",
-      "rank": 9
-    },
-    {
-      "name": "la nacion",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
