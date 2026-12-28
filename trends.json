@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-28T18:00:22Z",
+  "updated": "2026-12-28T18:29:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "stranger things",
-      "traffic": "100+",
+      "name": "cotización dólar blue",
+      "traffic": "2000+",
       "rank": 1
     },
     {
-      "name": "clima de la ciudad de córdoba",
-      "traffic": "200+",
+      "name": "oriana barquet",
+      "traffic": "2000+",
       "rank": 2
+    },
+    {
+      "name": "stranger things",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "clima de la ciudad de córdoba",
+      "traffic": "500+",
+      "rank": 4
     },
     {
       "name": "comercio",
       "traffic": "200+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "fidel castro",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "prófugo",
       "traffic": "500+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "gualeguaychú",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "frío",
       "traffic": "10000+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "hoy es el dia de los inocentes",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "la toretto",
-      "traffic": "10000+",
-      "rank": 9
-    },
-    {
-      "name": "sandra pettovello",
-      "traffic": "5000+",
       "rank": 10
     }
   ]
