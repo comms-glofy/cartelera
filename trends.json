@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-28T14:00:20Z",
+  "updated": "2026-12-28T14:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "dólar estadounidense",
+      "name": "manuel cuesta morúa",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "multa",
+      "name": "dólar estadounidense",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "keanu reeves",
-      "traffic": "100+",
+      "name": "multa",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "elsa pataky",
+      "name": "keanu reeves",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "río gualeguaychú",
+      "name": "elsa pataky",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "chapa retegui",
-      "traffic": "2000+",
+      "name": "río gualeguaychú",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "trump cuba",
-      "traffic": "1000+",
+      "name": "chapa retegui",
+      "traffic": "10000+",
       "rank": 7
+    },
+    {
+      "name": "trump cuba",
+      "traffic": "2000+",
+      "rank": 8
     },
     {
       "name": "julian palacios",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "federico gomes gerth",
       "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "predicción",
-      "traffic": "200+",
       "rank": 10
     }
   ]
