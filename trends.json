@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-28T21:00:35Z",
+  "updated": "2026-12-28T21:30:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "inundación",
-      "traffic": "5000+",
+      "name": "mauro icardi",
+      "traffic": "10000+",
       "rank": 1
     },
     {
-      "name": "dinero en efectivo",
-      "traffic": "200+",
+      "name": "china coronavirus mers",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "club atlético river plate",
+      "traffic": "2000+",
+      "rank": 3
+    },
+    {
+      "name": "clima bahia blanca",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "inundación",
+      "traffic": "1000+",
+      "rank": 5
+    },
+    {
+      "name": "dinero en efectivo",
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "fábrica",
       "traffic": "200+",
-      "rank": 3
+      "rank": 7
+    },
+    {
+      "name": "trabajador doméstico",
+      "traffic": "500+",
+      "rank": 8
     },
     {
       "name": "porto - nacional",
       "traffic": "1000+",
-      "rank": 4
-    },
-    {
-      "name": "mateo del blanco",
-      "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "gil vicente",
-      "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "martin pepa",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "club atlético san lorenzo de almagro",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "mercado de fichajes",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "río limay",
+      "name": "martin pepa",
       "traffic": "200+",
       "rank": 10
     }
