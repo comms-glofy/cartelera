@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-28T10:00:22Z",
+  "updated": "2026-12-28T10:30:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "cuba hoy",
-      "traffic": "200+",
+      "name": "la nacion",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "cnn",
-      "traffic": "100+",
+      "name": "donald trump cuba",
+      "traffic": "200+",
       "rank": 2
+    },
+    {
+      "name": "cuba hoy",
+      "traffic": "500+",
+      "rank": 3
     },
     {
       "name": "milei",
       "traffic": "2000+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "marta fort",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "tsunami meteorológico brasil",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "imanol machuca",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "cuando es el dia de los inocentes",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "gaspi",
       "traffic": "1000+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "mendoza",
       "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "clippers - 76ers",
-      "traffic": "500+",
       "rank": 10
     }
   ]
