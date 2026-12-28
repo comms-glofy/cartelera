@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-28T11:30:21Z",
+  "updated": "2026-12-28T12:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "el liberal",
+      "name": "minuto uno",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "la capital",
+      "name": "predicción",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "instituto de previsión social",
-      "traffic": "200+",
+      "name": "el liberal",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "infobae",
-      "traffic": "5000+",
+      "name": "la capital",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "la nacion",
-      "traffic": "2000+",
+      "name": "instituto de previsión social",
+      "traffic": "1000+",
       "rank": 5
     },
     {
-      "name": "donald trump cuba",
-      "traffic": "500+",
+      "name": "infobae",
+      "traffic": "10000+",
       "rank": 6
     },
     {
-      "name": "noticias",
-      "traffic": "200+",
+      "name": "la nacion",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "cuba hoy",
-      "traffic": "2000+",
+      "name": "pagina 12",
+      "traffic": "1000+",
       "rank": 8
+    },
+    {
+      "name": "cnn",
+      "traffic": "500+",
+      "rank": 9
     },
     {
       "name": "milei",
       "traffic": "2000+",
-      "rank": 9
-    },
-    {
-      "name": "marta fort",
-      "traffic": "200+",
       "rank": 10
     }
   ]
