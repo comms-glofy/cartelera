@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-28T02:30:17Z",
+  "updated": "2026-12-28T03:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "corrupción",
-      "traffic": "100+",
+      "name": "mendoza",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "belinda",
+      "name": "clippers - 76ers",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "recopa sudamericana",
-      "traffic": "200+",
+      "name": "lucas blondel",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "marley",
+      "name": "corrupción",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "quini 6 de hoy domingo",
-      "traffic": "2000+",
+      "name": "belinda",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "lakers - grizzlies",
-      "traffic": "500+",
+      "name": "recopa sudamericana",
+      "traffic": "200+",
       "rank": 6
+    },
+    {
+      "name": "marley",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "quini 6 de hoy domingo",
+      "traffic": "2000+",
+      "rank": 8
+    },
+    {
+      "name": "lakers - grizzlies",
+      "traffic": "1000+",
+      "rank": 9
     },
     {
       "name": "ana rosenfeld accidente",
       "traffic": "1000+",
-      "rank": 7
-    },
-    {
-      "name": "morgan freeman",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "apolo 8",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "río paraná",
-      "traffic": "500+",
       "rank": 10
     }
   ]
