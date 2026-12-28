@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-28T11:00:25Z",
+  "updated": "2026-12-28T11:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "el liberal",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
+      "name": "la capital",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
       "name": "instituto de previsión social",
       "traffic": "200+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "infobae",
       "traffic": "5000+",
-      "rank": 2
-    },
-    {
-      "name": "donald trump cuba",
-      "traffic": "500+",
-      "rank": 3
-    },
-    {
-      "name": "noticias",
-      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "milei",
+      "name": "la nacion",
       "traffic": "2000+",
       "rank": 5
     },
     {
-      "name": "marta fort",
-      "traffic": "200+",
+      "name": "donald trump cuba",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "tsunami meteorológico brasil",
-      "traffic": "1000+",
+      "name": "noticias",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "imanol machuca",
-      "traffic": "100+",
+      "name": "cuba hoy",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "cuando es el dia de los inocentes",
-      "traffic": "200+",
+      "name": "milei",
+      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "gaspi",
-      "traffic": "1000+",
+      "name": "marta fort",
+      "traffic": "200+",
       "rank": 10
     }
   ]
