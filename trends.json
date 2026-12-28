@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-28T16:30:20Z",
+  "updated": "2026-12-28T17:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "el dolar hoy",
-      "traffic": "1000+",
+      "name": "fidel castro",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "prófugo",
-      "traffic": "100+",
+      "name": "el dolar hoy",
+      "traffic": "2000+",
       "rank": 2
     },
     {
-      "name": "gualeguaychú",
+      "name": "prófugo",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "frío",
-      "traffic": "5000+",
+      "name": "gualeguaychú",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "la toretto",
-      "traffic": "500+",
+      "name": "frío",
+      "traffic": "5000+",
       "rank": 5
+    },
+    {
+      "name": "la toretto",
+      "traffic": "1000+",
+      "rank": 6
     },
     {
       "name": "sandra pettovello",
       "traffic": "2000+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "2027",
       "traffic": "5000+",
-      "rank": 7
-    },
-    {
-      "name": "melissa gilbert",
-      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "marco rubio",
+      "name": "melissa gilbert",
       "traffic": "200+",
       "rank": 9
     },
     {
       "name": "facundo herrera",
-      "traffic": "500+",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
