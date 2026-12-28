@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-28T03:30:25Z",
+  "updated": "2026-12-28T04:00:40Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "cuando es el dia de los inocentes",
-      "traffic": "100+",
+      "name": "tsunami meteorológico brasil",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "mendoza",
-      "traffic": "200+",
+      "name": "imanol machuca",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "cuando es el dia de los inocentes",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "mendoza",
+      "traffic": "500+",
+      "rank": 4
     },
     {
       "name": "clippers - 76ers",
       "traffic": "200+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "lucas blondel",
       "traffic": "100+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "corrupción",
       "traffic": "100+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "belinda",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "recopa sudamericana",
       "traffic": "500+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "marley",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "quini 6 de hoy domingo",
-      "traffic": "2000+",
-      "rank": 9
-    },
-    {
-      "name": "lakers - grizzlies",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
