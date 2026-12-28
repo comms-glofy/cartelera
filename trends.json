@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-28T18:30:20Z",
+  "updated": "2026-12-28T19:00:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "renato sanches",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
+      "name": "masterchef celebrity argentina",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
       "name": "cotización dólar blue",
       "traffic": "2000+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "oriana barquet",
       "traffic": "2000+",
-      "rank": 2
-    },
-    {
-      "name": "stranger things",
-      "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "clima de la ciudad de córdoba",
-      "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "comercio",
+      "name": "stranger things",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "fidel castro",
-      "traffic": "200+",
+      "name": "clima de la ciudad de córdoba",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "prófugo",
-      "traffic": "500+",
+      "name": "comercio",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "gualeguaychú",
+      "name": "fidel castro",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "frío",
-      "traffic": "10000+",
+      "name": "prófugo",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "hoy es el dia de los inocentes",
-      "traffic": "200+",
+      "name": "frío",
+      "traffic": "10000+",
       "rank": 10
     }
   ]
