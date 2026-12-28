@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-28T10:30:23Z",
+  "updated": "2026-12-28T11:00:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "la nacion",
-      "traffic": "500+",
+      "name": "instituto de previsión social",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "donald trump cuba",
-      "traffic": "200+",
+      "name": "infobae",
+      "traffic": "5000+",
       "rank": 2
     },
     {
-      "name": "cuba hoy",
+      "name": "donald trump cuba",
       "traffic": "500+",
       "rank": 3
     },
     {
+      "name": "noticias",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
       "name": "milei",
       "traffic": "2000+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "marta fort",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "tsunami meteorológico brasil",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "imanol machuca",
       "traffic": "100+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "cuando es el dia de los inocentes",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "gaspi",
-      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "mendoza",
+      "name": "gaspi",
       "traffic": "1000+",
       "rank": 10
     }
