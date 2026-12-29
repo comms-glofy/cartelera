@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-29T12:30:20Z",
+  "updated": "2026-12-29T13:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "scarlett johansson",
-      "traffic": "100+",
+      "name": "river id",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "unicornio negro brujo mayor de catemaco",
+      "name": "scarlett johansson",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "donald trump cuba hoy",
-      "traffic": "1000+",
+      "name": "unicornio negro brujo mayor de catemaco",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "diego britos abogado",
+      "name": "facundo conte",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "keanu reeves",
+      "name": "diego britos abogado",
       "traffic": "200+",
       "rank": 5
     },
     {
+      "name": "keanu reeves",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
       "name": "unicornio negro",
       "traffic": "500+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "camarones",
       "traffic": "100+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "nuggets - timberwolves",
       "traffic": "1000+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "carlos presti",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "mpox",
-      "traffic": "100+",
       "rank": 10
     }
   ]
