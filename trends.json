@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-29T03:00:24Z",
+  "updated": "2026-12-29T03:30:29Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "mpox",
-      "traffic": "100+",
+      "name": "nuggets - timberwolves",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "agua",
-      "traffic": "100+",
+      "name": "carlos presti",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "boston celtics",
-      "traffic": "100+",
+      "name": "karina mazzocco",
+      "traffic": "1000+",
       "rank": 3
     },
     {
-      "name": "cooperativa",
+      "name": "mpox",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "29 de diciembre",
+      "name": "boston celtics",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "miriam lanzoni",
+      "name": "agua",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "guillermo coppola",
-      "traffic": "500+",
+      "name": "cooperativa",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "mi telefe en vivo",
+      "name": "29 de diciembre",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "suns - warriors",
-      "traffic": "1000+",
+      "name": "miriam lanzoni",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "fuego",
-      "traffic": "200+",
+      "name": "guillermo coppola",
+      "traffic": "500+",
       "rank": 10
     }
   ]
