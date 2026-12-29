@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-29T01:00:28Z",
+  "updated": "2026-12-29T01:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "celtics - cavaliers",
-      "traffic": "200+",
+      "name": "fuego",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "jubilación",
-      "traffic": "2000+",
+      "name": "jason statham",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "la niña",
+      "name": "celtics - cavaliers",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "cronograma",
-      "traffic": "200+",
+      "name": "jubilación",
+      "traffic": "5000+",
       "rank": 4
     },
     {
-      "name": "31 de diciembre",
-      "traffic": "100+",
+      "name": "la niña",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "raptors - pelicans",
+      "name": "cronograma",
       "traffic": "200+",
       "rank": 6
     },
     {
+      "name": "31 de diciembre",
+      "traffic": "100+",
+      "rank": 7
+    },
+    {
+      "name": "raptors - pelicans",
+      "traffic": "500+",
+      "rank": 8
+    },
+    {
       "name": "victoria villarruel",
       "traffic": "20000+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "grand theft auto vi",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "lucas martínez quarta",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "jorge martínez",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
