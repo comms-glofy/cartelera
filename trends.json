@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-29T02:30:19Z",
+  "updated": "2026-12-29T03:00:24Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "agua",
+      "name": "mpox",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "cooperativa",
+      "name": "agua",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "29 de diciembre",
+      "name": "boston celtics",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "miriam lanzoni",
+      "name": "cooperativa",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "guillermo coppola",
-      "traffic": "200+",
+      "name": "29 de diciembre",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "mi telefe en vivo",
-      "traffic": "200+",
+      "name": "miriam lanzoni",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "suns - warriors",
+      "name": "guillermo coppola",
       "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "fuego",
+      "name": "mi telefe en vivo",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "jason statham",
-      "traffic": "200+",
+      "name": "suns - warriors",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "celtics - cavaliers",
-      "traffic": "1000+",
+      "name": "fuego",
+      "traffic": "200+",
       "rank": 10
     }
   ]
