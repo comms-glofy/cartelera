@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-29T07:00:20Z",
+  "updated": "2026-12-29T07:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "unicornio negro",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
       "name": "camarones",
       "traffic": "500+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "guillermo coppola internado",
       "traffic": "1000+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "nuggets - timberwolves",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "carlos presti",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "mpox",
       "traffic": "100+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "agua",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "cooperativa",
       "traffic": "100+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "29 de diciembre",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "miriam lanzoni",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "mi telefe en vivo",
-      "traffic": "200+",
       "rank": 10
     }
   ]
