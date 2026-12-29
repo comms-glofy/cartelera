@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-29T02:02:54Z",
+  "updated": "2026-12-29T02:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "miriam lanzoni",
+      "name": "agua",
       "traffic": "100+",
       "rank": 1
     },
     {
+      "name": "cooperativa",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "29 de diciembre",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "miriam lanzoni",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
       "name": "guillermo coppola",
       "traffic": "200+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "mi telefe en vivo",
       "traffic": "200+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "suns - warriors",
       "traffic": "500+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "fuego",
-      "traffic": "100+",
-      "rank": 5
+      "traffic": "200+",
+      "rank": 8
     },
     {
       "name": "jason statham",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "celtics - cavaliers",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "jubilación",
-      "traffic": "5000+",
-      "rank": 8
-    },
-    {
-      "name": "la niña",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "cronograma",
-      "traffic": "500+",
+      "name": "celtics - cavaliers",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
