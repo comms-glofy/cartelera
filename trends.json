@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T06:00:25Z",
+  "updated": "2026-12-29T06:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -34,23 +34,23 @@
       "rank": 6
     },
     {
-      "name": "julián andrés quiñones",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
       "name": "agua",
       "traffic": "100+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "cooperativa",
       "traffic": "100+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "29 de diciembre",
       "traffic": "200+",
+      "rank": 9
+    },
+    {
+      "name": "miriam lanzoni",
+      "traffic": "100+",
       "rank": 10
     }
   ]
