@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-29T16:00:24Z",
+  "updated": "2026-12-29T16:30:39Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "ripio",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
+      "name": "peaje",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
       "name": "ford",
       "traffic": "200+",
-      "rank": 1
+      "rank": 3
+    },
+    {
+      "name": "uatre",
+      "traffic": "1000+",
+      "rank": 4
     },
     {
       "name": "ander herrera",
       "traffic": "2000+",
-      "rank": 2
-    },
-    {
-      "name": "diego britos abogado asesinado",
-      "traffic": "1000+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "tenis",
       "traffic": "500+",
-      "rank": 4
+      "rank": 6
+    },
+    {
+      "name": "diego britos abogado asesinado",
+      "traffic": "1000+",
+      "rank": 7
     },
     {
       "name": "alina fernández",
       "traffic": "200+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "francisco paoltroni",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "puente",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "scarlett johansson",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "unicornio negro brujo mayor de catemaco",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "facundo conte",
+      "name": "puente",
       "traffic": "500+",
       "rank": 10
     }
