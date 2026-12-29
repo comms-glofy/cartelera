@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-29T17:00:25Z",
+  "updated": "2026-12-29T17:30:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "raul castro",
+      "name": "jorge almirón",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "ripio",
-      "traffic": "200+",
+      "name": "clorinda",
+      "traffic": "10000+",
       "rank": 2
     },
     {
-      "name": "peaje",
-      "traffic": "100+",
+      "name": "bono de 200 soles por el fenómeno del niño consultar con dni",
+      "traffic": "2000+",
       "rank": 3
+    },
+    {
+      "name": "raul castro",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "ripio",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "peaje",
+      "traffic": "200+",
+      "rank": 6
     },
     {
       "name": "ford",
       "traffic": "200+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "uatre",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "ander herrera",
       "traffic": "2000+",
-      "rank": 6
+      "rank": 9
     },
     {
       "name": "diego britos abogado asesinado",
       "traffic": "1000+",
-      "rank": 7
-    },
-    {
-      "name": "tenis",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "alina fernández",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "francisco paoltroni",
-      "traffic": "200+",
       "rank": 10
     }
   ]
