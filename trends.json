@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-29T22:00:19Z",
+  "updated": "2026-12-29T22:30:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "hackeo ripio",
-      "traffic": "1000+",
+      "name": "lluvia",
+      "traffic": "2000+",
       "rank": 1
     },
     {
-      "name": "ivana icardi",
+      "name": "río paraguay",
       "traffic": "200+",
       "rank": 2
     },
     {
+      "name": "hackeo ripio",
+      "traffic": "1000+",
+      "rank": 3
+    },
+    {
+      "name": "ivana icardi",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
       "name": "rulli",
       "traffic": "200+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "camila morrone",
       "traffic": "100+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "city",
-      "traffic": "500+",
-      "rank": 5
+      "traffic": "1000+",
+      "rank": 7
     },
     {
       "name": "benfica vs",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "southampton - west ham",
-      "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "hull city contra leeds",
-      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "rafael nadal",
-      "traffic": "100+",
+      "name": "southampton - west ham",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "everton fc contra manchester city",
-      "traffic": "5000+",
+      "name": "clima junin",
+      "traffic": "100+",
       "rank": 10
     }
   ]
