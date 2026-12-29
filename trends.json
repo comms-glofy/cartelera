@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-29T13:00:24Z",
+  "updated": "2026-12-29T13:30:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "river id",
-      "traffic": "1000+",
+      "name": "puente",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "scarlett johansson",
-      "traffic": "100+",
+      "name": "river id",
+      "traffic": "2000+",
       "rank": 2
+    },
+    {
+      "name": "scarlett johansson",
+      "traffic": "200+",
+      "rank": 3
     },
     {
       "name": "unicornio negro brujo mayor de catemaco",
       "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "facundo conte",
-      "traffic": "200+",
       "rank": 4
     },
     {
@@ -29,28 +29,28 @@
       "rank": 5
     },
     {
-      "name": "keanu reeves",
+      "name": "facundo conte",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "unicornio negro",
+      "name": "keanu reeves",
       "traffic": "500+",
       "rank": 7
     },
     {
+      "name": "unicornio negro",
+      "traffic": "500+",
+      "rank": 8
+    },
+    {
       "name": "camarones",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "nuggets - timberwolves",
       "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "carlos presti",
-      "traffic": "200+",
       "rank": 10
     }
   ]
