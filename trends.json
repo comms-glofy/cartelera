@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-29T20:00:22Z",
+  "updated": "2026-12-29T20:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "premier league",
+      "traffic": "1000+",
+      "rank": 1
+    },
+    {
+      "name": "premier",
+      "traffic": "500+",
+      "rank": 2
+    },
+    {
+      "name": "clima mar del plata",
+      "traffic": "1000+",
+      "rank": 3
+    },
+    {
+      "name": "manuel adorni",
+      "traffic": "500+",
+      "rank": 4
+    },
+    {
       "name": "refinanciación",
       "traffic": "100+",
-      "rank": 1
+      "rank": 5
     },
     {
       "name": "educación secundaria",
       "traffic": "100+",
-      "rank": 2
-    },
-    {
-      "name": "playstation plus",
-      "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "edwin van der sar",
-      "traffic": "100+",
-      "rank": 4
-    },
-    {
-      "name": "everton - manchester city",
-      "traffic": "5000+",
-      "rank": 5
-    },
-    {
-      "name": "hull city",
-      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "calentamiento súbito estratosférico",
-      "traffic": "100+",
+      "name": "playstation plus",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "complejo cultural atlas",
-      "traffic": "500+",
+      "name": "edwin van der sar",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "anthony davis",
-      "traffic": "200+",
+      "name": "everton - manchester city",
+      "traffic": "10000+",
       "rank": 9
     },
     {
-      "name": "bautista kociubinski",
-      "traffic": "100+",
+      "name": "hull city",
+      "traffic": "500+",
       "rank": 10
     }
   ]
