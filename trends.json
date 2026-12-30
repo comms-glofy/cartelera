@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-30T13:30:18Z",
+  "updated": "2026-12-30T14:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "santos fc",
-      "traffic": "100+",
+      "name": "asociación de trabajadores del estado",
+      "traffic": "200+",
       "rank": 1
     },
     {
       "name": "sector público",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 2
     },
     {
       "name": "fuerza aérea",
-      "traffic": "200+",
+      "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "clima tucuman",
+      "name": "diógenes vinicius da silva",
       "traffic": "500+",
       "rank": 4
     },
     {
-      "name": "la voz",
-      "traffic": "100+",
+      "name": "clima tucuman",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "aire de santa fe",
+      "name": "la voz",
       "traffic": "100+",
       "rank": 6
     },
     {
+      "name": "aire de santa fe",
+      "traffic": "100+",
+      "rank": 7
+    },
+    {
       "name": "finanzas",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "clima santiago del estero",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "nicole neumann manu urcera",
       "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "clima posadas",
-      "traffic": "100+",
       "rank": 10
     }
   ]
