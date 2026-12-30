@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-30T11:00:26Z",
+  "updated": "2026-12-30T11:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "finanzas",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
       "name": "clima santiago del estero",
       "traffic": "100+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "nicole neumann manu urcera",
       "traffic": "200+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "clima posadas",
       "traffic": "100+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "clima hoy",
       "traffic": "5000+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "clima buenos aires",
       "traffic": "1000+",
-      "rank": 5
-    },
-    {
-      "name": "tiempo hoy",
-      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "el clima",
+      "name": "clima san juan",
       "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "el tiempo hoy",
+      "name": "tiempo de hoy",
       "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "el tiempo",
-      "traffic": "500+",
+      "name": "tiempo hoy",
+      "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "clima bahia blanca",
-      "traffic": "200+",
+      "name": "el clima",
+      "traffic": "100+",
       "rank": 10
     }
   ]
