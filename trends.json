@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-30T00:30:32Z",
+  "updated": "2026-12-30T01:00:40Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "pronóstico",
+      "traffic": "500+",
+      "rank": 1
+    },
+    {
+      "name": "diogenes vinicius",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "la voz del interior",
+      "traffic": "1000+",
+      "rank": 3
+    },
+    {
+      "name": "clima rio cuarto",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "grizzlies - spurs",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "todo noticias",
+      "traffic": "500+",
+      "rank": 6
+    },
+    {
+      "name": "hornets - magic",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
+      "name": "clima merlo",
+      "traffic": "100+",
+      "rank": 8
+    },
+    {
       "name": "pacers - clippers",
       "traffic": "200+",
-      "rank": 1
+      "rank": 9
     },
     {
       "name": "eduardo taiano",
       "traffic": "100+",
-      "rank": 2
-    },
-    {
-      "name": "hawks - bulls",
-      "traffic": "200+",
-      "rank": 3
-    },
-    {
-      "name": "clima cordoba",
-      "traffic": "2000+",
-      "rank": 4
-    },
-    {
-      "name": "diego simeone",
-      "traffic": "1000+",
-      "rank": 5
-    },
-    {
-      "name": "formosa",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "multa",
-      "traffic": "2000+",
-      "rank": 7
-    },
-    {
-      "name": "posiciones de benfica contra sporting lisboa",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "agustín marchesín",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "hielo",
-      "traffic": "10000+",
       "rank": 10
     }
   ]
