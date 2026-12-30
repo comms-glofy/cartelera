@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-30T21:00:21Z",
+  "updated": "2026-12-30T21:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "retegui",
+      "name": "financiación",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "mateo retegui",
+      "name": "antonela roccuzzo",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "benjamín vicuña",
-      "traffic": "100+",
+      "name": "premier league hoy",
+      "traffic": "1000+",
       "rank": 3
     },
     {
-      "name": "mar del plata",
-      "traffic": "200+",
+      "name": "gualeguaychú",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "nicole neumann",
-      "traffic": "1000+",
+      "name": "high potential",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "djokovic",
+      "name": "united fc",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "aston villa - liverpool",
-      "traffic": "10000+",
+      "name": "celtic",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "ipswich - chelsea",
-      "traffic": "2000+",
+      "name": "mateo retegui",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "coventry city - brentford",
-      "traffic": "1000+",
+      "name": "premier league",
+      "traffic": "5000+",
       "rank": 9
     },
     {
-      "name": "concejal",
-      "traffic": "500+",
+      "name": "benjamín vicuña",
+      "traffic": "100+",
       "rank": 10
     }
   ]
