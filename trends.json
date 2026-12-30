@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-30T19:00:19Z",
+  "updated": "2026-12-30T19:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "fulham - arsenal",
-      "traffic": "500+",
+      "name": "coventry city - brentford",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "newcastle - nottingham forest",
+      "name": "concejal",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "manchester united - sunderland afc",
-      "traffic": "2000+",
+      "name": "crystal palace - bournemouth",
+      "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "juan román riquelme",
-      "traffic": "500+",
+      "name": "fulham - arsenal",
+      "traffic": "2000+",
       "rank": 4
     },
     {
-      "name": "salta",
-      "traffic": "1000+",
+      "name": "newcastle - nottingham forest",
+      "traffic": "500+",
       "rank": 5
+    },
+    {
+      "name": "manchester united - sunderland afc",
+      "traffic": "5000+",
+      "rank": 6
+    },
+    {
+      "name": "juan román riquelme",
+      "traffic": "1000+",
+      "rank": 7
+    },
+    {
+      "name": "salta",
+      "traffic": "2000+",
+      "rank": 8
     },
     {
       "name": "marchesín",
       "traffic": "1000+",
-      "rank": 6
-    },
-    {
-      "name": "diógenes santos",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "carlos robles actor",
-      "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "argentina",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "farmacia",
-      "traffic": "200+",
+      "name": "diógenes santos",
+      "traffic": "500+",
       "rank": 10
     }
   ]
