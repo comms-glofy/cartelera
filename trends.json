@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-30T17:30:22Z",
+  "updated": "2026-12-30T18:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "arresto",
+      "name": "josé elías",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "río de la plata",
+      "name": "arresto",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "vinicius diogenes",
+      "name": "río de la plata",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "marchesin",
+      "name": "pozo",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "máxima de los países bajos",
-      "traffic": "100+",
+      "name": "marchesin",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "vagón",
-      "traffic": "1000+",
+      "name": "máxima de los países bajos",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "álvaro montoro",
-      "traffic": "100+",
+      "name": "vagón",
+      "traffic": "2000+",
       "rank": 7
     },
     {
-      "name": "clima salta",
+      "name": "álvaro montoro",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "alvaro montoro",
+      "name": "clima salta",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "gta 6",
-      "traffic": "500+",
+      "name": "alvaro montoro",
+      "traffic": "200+",
       "rank": 10
     }
   ]
