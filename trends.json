@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-30T10:30:21Z",
+  "updated": "2026-12-30T11:00:26Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "clima posadas",
+      "name": "clima santiago del estero",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "clima caba",
-      "traffic": "500+",
+      "name": "nicole neumann manu urcera",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "clima san juan",
+      "name": "clima posadas",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "tiempo de hoy",
-      "traffic": "100+",
+      "name": "clima hoy",
+      "traffic": "5000+",
       "rank": 4
+    },
+    {
+      "name": "clima buenos aires",
+      "traffic": "1000+",
+      "rank": 5
+    },
+    {
+      "name": "tiempo hoy",
+      "traffic": "1000+",
+      "rank": 6
+    },
+    {
+      "name": "el clima",
+      "traffic": "100+",
+      "rank": 7
     },
     {
       "name": "el tiempo hoy",
       "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "el clima",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "pronostico",
-      "traffic": "5000+",
-      "rank": 7
-    },
-    {
-      "name": "clima bahia blanca",
-      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "encontraron a facundo herrera",
-      "traffic": "2000+",
+      "name": "el tiempo",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "angel de brito",
+      "name": "clima bahia blanca",
       "traffic": "200+",
       "rank": 10
     }
