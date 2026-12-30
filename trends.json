@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-30T22:30:19Z",
+  "updated": "2026-12-30T23:00:29Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "posiciones de aston villa contra liverpool fc",
+      "traffic": "5000+",
+      "rank": 1
+    },
+    {
       "name": "san lorenzo",
       "traffic": "100+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "alexis mac allister",
       "traffic": "200+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "posiciones de premier league",
       "traffic": "100+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "pensión no contributiva",
       "traffic": "200+",
-      "rank": 4
-    },
-    {
-      "name": "valeria mazza",
-      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "gianluigi buffon",
-      "traffic": "200+",
+      "name": "valeria mazza",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "financiación",
+      "name": "gianluigi buffon",
       "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "antonela roccuzzo",
+      "name": "financiación",
       "traffic": "500+",
       "rank": 8
     },
@@ -49,8 +49,8 @@
       "rank": 9
     },
     {
-      "name": "gualeguaychú",
-      "traffic": "100+",
+      "name": "antonela roccuzzo",
+      "traffic": "500+",
       "rank": 10
     }
   ]
