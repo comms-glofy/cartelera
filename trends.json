@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-30T03:36:25Z",
+  "updated": "2026-12-30T04:00:35Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "kings - 76ers",
-      "traffic": "200+",
+      "name": "cooper flagg",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "cromañon",
+      "name": "exo",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "lakers - rockets",
-      "traffic": "500+",
+      "name": "kings - 76ers",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "ruta nacional 68",
-      "traffic": "100+",
+      "name": "cromañon",
+      "traffic": "200+",
       "rank": 4
+    },
+    {
+      "name": "lakers - rockets",
+      "traffic": "500+",
+      "rank": 5
+    },
+    {
+      "name": "ruta nacional 68",
+      "traffic": "200+",
+      "rank": 6
     },
     {
       "name": "julieta prandi",
       "traffic": "200+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "hernán coronel",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "maría susini",
       "traffic": "200+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "maru botana",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "sedán",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "german martitegui",
-      "traffic": "500+",
       "rank": 10
     }
   ]
