@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-29T23:30:18Z",
+  "updated": "2026-12-30T00:00:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "diego simeone",
-      "traffic": "200+",
+      "name": "clima cordoba",
+      "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "formosa",
-      "traffic": "100+",
+      "name": "pronostico cordoba",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "tiempo en cordoba",
-      "traffic": "200+",
+      "name": "diego simeone",
+      "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "posiciones de benfica contra sporting lisboa",
+      "name": "formosa",
       "traffic": "200+",
       "rank": 4
     },
     {
       "name": "multa",
-      "traffic": "500+",
+      "traffic": "1000+",
       "rank": 5
+    },
+    {
+      "name": "posiciones de benfica contra sporting lisboa",
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "agustín marchesín",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "mohammed ben sulayem",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "clima san luis",
-      "traffic": "200+",
-      "rank": 8
+      "traffic": "500+",
+      "rank": 9
     },
     {
       "name": "erling haaland",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "lluvia",
-      "traffic": "10000+",
       "rank": 10
     }
   ]
