@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-30T20:30:18Z",
+  "updated": "2026-12-30T21:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "benjamín vicuña",
-      "traffic": "100+",
+      "name": "retegui",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "mar del plata",
+      "name": "mateo retegui",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "nicole neumann",
-      "traffic": "200+",
+      "name": "benjamín vicuña",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "djokovic",
-      "traffic": "100+",
+      "name": "mar del plata",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "aston villa - liverpool",
-      "traffic": "2000+",
+      "name": "nicole neumann",
+      "traffic": "1000+",
       "rank": 5
+    },
+    {
+      "name": "djokovic",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "aston villa - liverpool",
+      "traffic": "10000+",
+      "rank": 7
     },
     {
       "name": "ipswich - chelsea",
       "traffic": "2000+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "coventry city - brentford",
       "traffic": "1000+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "concejal",
       "traffic": "500+",
-      "rank": 8
-    },
-    {
-      "name": "crystal palace - bournemouth",
-      "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "fulham - arsenal",
-      "traffic": "5000+",
       "rank": 10
     }
   ]
