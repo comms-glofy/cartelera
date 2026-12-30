@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-30T14:30:21Z",
+  "updated": "2026-12-30T15:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "asociación de trabajadores del estado",
-      "traffic": "200+",
+      "name": "salario",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "santos fc",
+      "name": "mar",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "sector público",
+      "name": "dólar",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "fuerza aérea",
-      "traffic": "500+",
+      "name": "diego hernán martínez",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "clima tucuman",
-      "traffic": "500+",
+      "name": "asociación de trabajadores del estado",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "la voz",
-      "traffic": "100+",
+      "name": "santos fc",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "aire de santa fe",
-      "traffic": "100+",
+      "name": "sector público",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "finanzas",
+      "name": "fuerza aérea",
       "traffic": "1000+",
       "rank": 8
     },
     {
-      "name": "clima santiago del estero",
-      "traffic": "100+",
+      "name": "clima tucuman",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "nicole neumann manu urcera",
-      "traffic": "500+",
+      "name": "la voz",
+      "traffic": "100+",
       "rank": 10
     }
   ]
