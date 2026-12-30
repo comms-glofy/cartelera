@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-30T08:00:33Z",
+  "updated": "2026-12-30T08:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "encontraron a facundo herrera",
+      "traffic": "1000+",
+      "rank": 1
+    },
+    {
       "name": "clima rosario",
       "traffic": "100+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "angel de brito",
       "traffic": "200+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "trail blazers - nets",
       "traffic": "200+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "nicole neumann y manu urcera",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "exo",
       "traffic": "100+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "miami heat",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "kings - 76ers",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "cromañon",
       "traffic": "500+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "lakers - rockets",
       "traffic": "2000+",
-      "rank": 9
-    },
-    {
-      "name": "ruta nacional 68",
-      "traffic": "200+",
       "rank": 10
     }
   ]
