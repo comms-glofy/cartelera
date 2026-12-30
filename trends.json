@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-30T15:30:21Z",
+  "updated": "2026-12-30T16:00:23Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "subsidio",
-      "traffic": "100+",
+      "name": "policía",
+      "traffic": "2000+",
       "rank": 1
+    },
+    {
+      "name": "subsidio",
+      "traffic": "200+",
+      "rank": 2
     },
     {
       "name": "club atlético newell's old boys",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "allanamiento",
       "traffic": "100+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "salario",
       "traffic": "200+",
-      "rank": 4
-    },
-    {
-      "name": "mar",
-      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "dólar",
-      "traffic": "200+",
+      "name": "mar",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "diego hernán martínez",
-      "traffic": "200+",
+      "name": "dólar",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "asociación de trabajadores del estado",
-      "traffic": "200+",
+      "name": "diego hernán martínez",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "santos fc",
+      "name": "vinicius jr",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "sector público",
+      "name": "asociación de trabajadores del estado",
       "traffic": "500+",
       "rank": 10
     }
