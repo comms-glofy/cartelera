@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-30T20:00:26Z",
+  "updated": "2026-12-30T20:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "nicole neumann",
+      "name": "benjamín vicuña",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "djokovic",
-      "traffic": "100+",
+      "name": "mar del plata",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "aston villa - liverpool",
-      "traffic": "1000+",
+      "name": "nicole neumann",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "ipswich - chelsea",
-      "traffic": "1000+",
+      "name": "djokovic",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "coventry city - brentford",
-      "traffic": "200+",
+      "name": "aston villa - liverpool",
+      "traffic": "2000+",
       "rank": 5
     },
     {
-      "name": "concejal",
-      "traffic": "200+",
+      "name": "ipswich - chelsea",
+      "traffic": "2000+",
       "rank": 6
     },
     {
-      "name": "crystal palace - bournemouth",
-      "traffic": "500+",
+      "name": "coventry city - brentford",
+      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "fulham - arsenal",
-      "traffic": "2000+",
+      "name": "concejal",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "newcastle - nottingham forest",
+      "name": "crystal palace - bournemouth",
       "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "manchester united - sunderland afc",
-      "traffic": "10000+",
+      "name": "fulham - arsenal",
+      "traffic": "5000+",
       "rank": 10
     }
   ]
