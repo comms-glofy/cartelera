@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-31T19:30:19Z",
+  "updated": "2026-12-31T20:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "domingo cavallo",
-      "traffic": "100+",
+      "name": "lionel messi",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "alejandro garnacho",
+      "name": "matías biscay",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "javier milei",
-      "traffic": "500+",
+      "name": "inter de miami",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "decreto",
+      "name": "domingo cavallo",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "giuliano simeone",
-      "traffic": "500+",
+      "name": "alejandro garnacho",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "andrea bocelli",
-      "traffic": "200+",
+      "name": "javier milei",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "al ittihad",
+      "name": "decreto",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "hornets - spurs",
-      "traffic": "2000+",
+      "name": "giuliano simeone",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "al ittihad - al taawon",
+      "name": "andrea bocelli",
       "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "epic",
-      "traffic": "100+",
+      "name": "al ittihad",
+      "traffic": "200+",
       "rank": 10
     }
   ]
