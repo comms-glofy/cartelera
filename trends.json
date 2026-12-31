@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-31T14:00:27Z",
+  "updated": "2026-12-31T14:30:35Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "club atlético independiente",
-      "traffic": "200+",
+      "name": "tarjetas de año nuevo 2027",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "dario amodei",
+      "name": "hermanos russo",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "kiribati",
-      "traffic": "100+",
+      "name": "club atlético independiente",
+      "traffic": "500+",
       "rank": 3
+    },
+    {
+      "name": "dario amodei",
+      "traffic": "100+",
+      "rank": 4
     },
     {
       "name": "altura del río gualeguaychú",
       "traffic": "200+",
-      "rank": 4
-    },
-    {
-      "name": "feliz 2027",
-      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "julián weich",
-      "traffic": "100+",
+      "name": "feliz 2027",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "derogación",
-      "traffic": "1000+",
+      "name": "julián weich",
+      "traffic": "200+",
       "rank": 7
+    },
+    {
+      "name": "derogación",
+      "traffic": "2000+",
+      "rank": 8
     },
     {
       "name": "serie de televisión",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "club atlético nueva chicago",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "condenado",
-      "traffic": "100+",
       "rank": 10
     }
   ]
