@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-31T03:30:30Z",
+  "updated": "2026-12-31T04:00:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "kevin feige",
-      "traffic": "100+",
+      "name": "new year's eve",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "valentín yankelevich",
+      "name": "kevin feige",
       "traffic": "100+",
       "rank": 2
     },
     {
+      "name": "valentín yankelevich",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
       "name": "warriors - rockets",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "jazz - knicks",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "suns - 76ers",
       "traffic": "500+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "maru botana",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "lotería de santa fe",
       "traffic": "2000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "loteria de cordoba",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "mls",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "río paraguay",
-      "traffic": "200+",
       "rank": 10
     }
   ]
