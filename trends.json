@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-31T11:00:22Z",
+  "updated": "2026-12-31T11:30:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "vélez",
-      "traffic": "500+",
+      "name": "peter walker actor",
+      "traffic": "200+",
       "rank": 1
+    },
+    {
+      "name": "loto plus",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "vélez",
+      "traffic": "1000+",
+      "rank": 3
     },
     {
       "name": "unión tranviarios automotor",
       "traffic": "100+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "icardi",
-      "traffic": "200+",
-      "rank": 3
+      "traffic": "500+",
+      "rank": 5
     },
     {
       "name": "crecida del río de la plata",
       "traffic": "100+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "ruleta",
       "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "quini 6 sorteo 3439",
-      "traffic": "2000+",
-      "rank": 6
-    },
-    {
-      "name": "new year's eve",
-      "traffic": "1000+",
       "rank": 7
     },
     {
-      "name": "kevin feige",
+      "name": "warriors",
       "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "gordo de navidad 2026 cordoba",
-      "traffic": "100+",
+      "name": "quini 6 sorteo 3439",
+      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "valentín yankelevich",
-      "traffic": "100+",
+      "name": "new year's eve",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
