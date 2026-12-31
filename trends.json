@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-31T06:00:38Z",
+  "updated": "2026-12-31T06:30:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "warriors",
-      "traffic": "100+",
-      "rank": 1
-    },
-    {
       "name": "new year's eve",
       "traffic": "1000+",
-      "rank": 2
+      "rank": 1
     },
     {
       "name": "quini 6 sorteo 3439",
       "traffic": "2000+",
-      "rank": 3
+      "rank": 2
     },
     {
       "name": "kevin feige",
       "traffic": "100+",
-      "rank": 4
+      "rank": 3
     },
     {
       "name": "valentín yankelevich",
       "traffic": "100+",
-      "rank": 5
+      "rank": 4
     },
     {
       "name": "warriors - rockets",
       "traffic": "2000+",
-      "rank": 6
+      "rank": 5
     },
     {
       "name": "jazz - knicks",
       "traffic": "500+",
-      "rank": 7
+      "rank": 6
     },
     {
       "name": "suns - 76ers",
       "traffic": "1000+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "maru botana",
       "traffic": "200+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "loteria de cordoba",
+      "traffic": "100+",
+      "rank": 9
+    },
+    {
+      "name": "mls",
       "traffic": "100+",
       "rank": 10
     }
