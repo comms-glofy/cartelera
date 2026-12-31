@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-31T18:30:17Z",
+  "updated": "2026-12-31T19:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "giuliano simeone",
-      "traffic": "200+",
+      "name": "javier milei",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "andrea bocelli",
+      "name": "decreto",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "hornets - spurs",
-      "traffic": "1000+",
+      "name": "giuliano simeone",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "al ittihad - al taawon",
-      "traffic": "500+",
+      "name": "andrea bocelli",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "milei",
-      "traffic": "500+",
+      "name": "al ittihad",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "epic",
-      "traffic": "100+",
+      "name": "hornets - spurs",
+      "traffic": "2000+",
       "rank": 6
     },
     {
-      "name": "aerolínea",
+      "name": "al ittihad - al taawon",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "manuel adorni",
-      "traffic": "1000+",
+      "name": "epic",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "industria textil",
-      "traffic": "500+",
+      "name": "aerolínea",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "hong kong",
-      "traffic": "200+",
+      "name": "manuel adorni",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
