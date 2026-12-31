@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-31T02:00:37Z",
+  "updated": "2026-12-31T02:30:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "maru botana",
+      "name": "jazz - knicks",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "loteria de santa fe",
-      "traffic": "500+",
+      "name": "warriors - rockets",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "lotería de santa fe",
+      "name": "suns - 76ers",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "quiniela nacional nocturna",
-      "traffic": "1000+",
+      "name": "maru botana",
+      "traffic": "200+",
       "rank": 4
+    },
+    {
+      "name": "lotería de santa fe",
+      "traffic": "1000+",
+      "rank": 5
     },
     {
       "name": "loteria de cordoba",
       "traffic": "100+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "mls",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "río paraguay",
       "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "paracaídas",
-      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "concurso",
-      "traffic": "100+",
+      "name": "paracaídas",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "agrónomo",
-      "traffic": "1000+",
+      "name": "concurso",
+      "traffic": "200+",
       "rank": 10
     }
   ]
