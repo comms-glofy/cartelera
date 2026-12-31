@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-31T17:00:17Z",
+  "updated": "2026-12-31T17:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "aerolínea",
-      "traffic": "100+",
+      "name": "hornets - spurs",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "manuel adorni",
-      "traffic": "500+",
+      "name": "al ittihad - al taawon",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "hong kong",
-      "traffic": "200+",
+      "name": "milei",
+      "traffic": "500+",
       "rank": 3
     },
     {
-      "name": "industria textil",
-      "traffic": "200+",
+      "name": "epic",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "al-kholood club - al-hazm",
+      "name": "aerolínea",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "dia",
-      "traffic": "200+",
+      "name": "manuel adorni",
+      "traffic": "1000+",
       "rank": 6
     },
     {
-      "name": "quiniela de mendoza",
-      "traffic": "100+",
+      "name": "industria textil",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "fuerza aérea argentina",
-      "traffic": "100+",
+      "name": "hong kong",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "club atlético boca juniors",
-      "traffic": "2000+",
+      "name": "al-kholood club - al-hazm",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "la campora",
-      "traffic": "500+",
+      "name": "dia",
+      "traffic": "200+",
       "rank": 10
     }
   ]
