@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:00:21Z",
+  "updated": "2026-12-31T10:30:31Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -10,47 +10,47 @@
     },
     {
       "name": "icardi",
-      "traffic": "100+",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "ruleta",
+      "name": "crecida del río de la plata",
       "traffic": "100+",
       "rank": 3
     },
     {
+      "name": "ruleta",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "warriors",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
       "name": "quini 6 sorteo 3439",
       "traffic": "2000+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "new year's eve",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "kevin feige",
       "traffic": "100+",
-      "rank": 6
+      "rank": 8
+    },
+    {
+      "name": "gordo de navidad 2026 cordoba",
+      "traffic": "100+",
+      "rank": 9
     },
     {
       "name": "valentín yankelevich",
       "traffic": "100+",
-      "rank": 7
-    },
-    {
-      "name": "warriors - rockets",
-      "traffic": "2000+",
-      "rank": 8
-    },
-    {
-      "name": "jazz - knicks",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "suns - 76ers",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
