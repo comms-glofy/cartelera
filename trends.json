@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-31T22:30:16Z",
+  "updated": "2026-12-31T23:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "scuderia ferrari",
+      "name": "empleado",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "2026",
-      "traffic": "500+",
+      "name": "sky",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "scuderia ferrari",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "2026",
+      "traffic": "1000+",
+      "rank": 4
     },
     {
       "name": "soon-yi previn",
       "traffic": "200+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "guillermo tofoni",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "formosa",
       "traffic": "500+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "timberwolves - nuggets",
-      "traffic": "500+",
-      "rank": 6
+      "traffic": "1000+",
+      "rank": 8
     },
     {
       "name": "asociación ilícita",
-      "traffic": "200+",
-      "rank": 7
+      "traffic": "500+",
+      "rank": 9
     },
     {
       "name": "pacers - magic",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "club atlético unión",
-      "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "club deportivo morón",
-      "traffic": "100+",
       "rank": 10
     }
   ]
