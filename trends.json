@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-31T21:30:14Z",
+  "updated": "2026-12-31T21:41:34Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "guillermo tofoni",
+      "name": "soon-yi previn",
       "traffic": "100+",
       "rank": 1
     },
     {
+      "name": "guillermo tofoni",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
       "name": "formosa",
       "traffic": "200+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "timberwolves - nuggets",
       "traffic": "500+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "asociación ilícita",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "pacers - magic",
       "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "club atlético unión",
-      "traffic": "100+",
       "rank": 6
     },
     {
@@ -39,18 +39,18 @@
       "rank": 7
     },
     {
-      "name": "álvaro montoro",
-      "traffic": "200+",
+      "name": "club atlético unión",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "julián alvarez",
+      "name": "álvaro montoro",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "hawks - bucks",
-      "traffic": "100+",
+      "name": "julián alvarez",
+      "traffic": "200+",
       "rank": 10
     }
   ]
