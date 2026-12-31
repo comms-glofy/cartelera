@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-31T01:00:22Z",
+  "updated": "2026-12-31T01:30:22Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "quinielas de hoy",
+      "name": "río paraguay",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "fiscal",
-      "traffic": "200+",
+      "name": "concurso",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "bulls - celtics",
-      "traffic": "200+",
+      "name": "agrónomo",
+      "traffic": "1000+",
       "rank": 3
     },
     {
-      "name": "grupo razzini",
-      "traffic": "100+",
+      "name": "raptors - wizards",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "comercio",
-      "traffic": "200+",
+      "name": "quiniela hoy",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "gabriel mercado",
-      "traffic": "100+",
+      "name": "fiscal",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "pistons - pelicans",
+      "name": "bulls - celtics",
       "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "flavio briatore",
+      "name": "grupo razzini",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "noticias de boca",
+      "name": "comercio",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "paraná",
-      "traffic": "100+",
+      "name": "gabriel mercado",
+      "traffic": "200+",
       "rank": 10
     }
   ]
