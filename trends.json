@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-31T12:30:21Z",
+  "updated": "2026-12-31T13:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "planeta gigante",
+      "name": "serie de televisión",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "peter walker actor",
-      "traffic": "1000+",
+      "name": "club atlético nueva chicago",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "escuela",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "planeta gigante",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
+      "name": "feliz año nuevo 2027 frases bonitas",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "peter walker actor",
+      "traffic": "2000+",
+      "rank": 6
     },
     {
       "name": "periodismo deportivo",
       "traffic": "100+",
-      "rank": 3
+      "rank": 7
     },
     {
       "name": "loto plus",
       "traffic": "500+",
-      "rank": 4
+      "rank": 8
     },
     {
       "name": "vélez",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 9
     },
     {
       "name": "unión tranviarios automotor",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "icardi",
-      "traffic": "1000+",
-      "rank": 7
-    },
-    {
-      "name": "crecida del río de la plata",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "ruleta",
-      "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "agua",
-      "traffic": "200+",
       "rank": 10
     }
   ]
