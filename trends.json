@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-01T12:00:18Z",
+  "updated": "2027-01-01T12:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "guillermo coppola salud",
+      "name": "louie pérez",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "a",
+      "name": "guillermo coppola salud",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "lewis hamilton",
-      "traffic": "100+",
+      "name": "a",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "sebastian",
+      "name": "lewis hamilton",
       "traffic": "100+",
       "rank": 4
     },
     {
+      "name": "sebastian",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
       "name": "quinta presidencial de olivos",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "new year's day",
       "traffic": "2000+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "muñecos en la plata",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "inflación",
       "traffic": "500+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "la popu",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "2027",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
