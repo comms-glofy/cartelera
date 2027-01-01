@@ -1,36 +1,36 @@
 {
-  "updated": "2027-01-01T09:00:26Z",
+  "updated": "2027-01-01T09:30:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "a",
+      "name": "guillermo coppola salud",
       "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "lewis hamilton",
-      "traffic": "100+",
+      "name": "a",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "sebastian",
+      "name": "lewis hamilton",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "quinta presidencial de olivos",
-      "traffic": "200+",
+      "name": "sebastian",
+      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "coppola",
-      "traffic": "100+",
+      "name": "quinta presidencial de olivos",
+      "traffic": "200+",
       "rank": 5
     },
     {
       "name": "new year's day",
-      "traffic": "1000+",
+      "traffic": "5000+",
       "rank": 6
     },
     {
@@ -49,8 +49,8 @@
       "rank": 9
     },
     {
-      "name": "2027",
-      "traffic": "2000+",
+      "name": "pirotecnia",
+      "traffic": "200+",
       "rank": 10
     }
   ]
