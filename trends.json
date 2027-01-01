@@ -1,55 +1,55 @@
 {
-  "updated": "2027-01-01T16:00:39Z",
+  "updated": "2027-01-01T16:30:29Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "al-nassr - al hilal",
+      "traffic": "2000+",
+      "rank": 1
+    },
+    {
       "name": "benjamín vicuña",
       "traffic": "200+",
-      "rank": 1
+      "rank": 2
+    },
+    {
+      "name": "aerolínea",
+      "traffic": "500+",
+      "rank": 3
     },
     {
       "name": "salario",
       "traffic": "100+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "bristol city - west ham",
       "traffic": "200+",
-      "rank": 3
+      "rank": 5
+    },
+    {
+      "name": "empresa",
+      "traffic": "500+",
+      "rank": 6
     },
     {
       "name": "empleado",
       "traffic": "1000+",
-      "rank": 4
-    },
-    {
-      "name": "pensiones 2027",
-      "traffic": "200+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "magnus carlsen",
       "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "la niña",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "championship",
-      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "leonel flores",
-      "traffic": "2000+",
+      "name": "pensiones 2027",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "sandra bullock",
+      "name": "la niña",
       "traffic": "200+",
       "rank": 10
     }
