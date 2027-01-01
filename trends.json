@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-01T21:00:21Z",
+  "updated": "2027-01-01T21:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "feriados 2027",
-      "traffic": "500+",
+      "name": "rodrigo rey",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "juliana awada",
-      "traffic": "100+",
+      "name": "martín palermo",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "racing",
-      "traffic": "200+",
+      "name": "club atlético unión",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "talleres",
+      "name": "cristiano ronaldo",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "leeds - everton",
-      "traffic": "5000+",
+      "name": "feriados 2027",
+      "traffic": "500+",
       "rank": 5
     },
     {
-      "name": "burnley",
-      "traffic": "200+",
+      "name": "juliana awada",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "lotería",
+      "name": "racing",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "misiones",
+      "name": "talleres",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "manchester united football club",
-      "traffic": "200+",
+      "name": "leeds - everton",
+      "traffic": "5000+",
       "rank": 9
     },
     {
-      "name": "arthur sales",
-      "traffic": "10000+",
+      "name": "burnley",
+      "traffic": "200+",
       "rank": 10
     }
   ]
