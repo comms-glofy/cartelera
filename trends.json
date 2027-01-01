@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-01T01:00:21Z",
+  "updated": "2027-01-01T01:30:14Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "pelicans - lakers",
-      "traffic": "500+",
+      "name": "thunder - heat",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "enzo fernández",
+      "name": "neuquén",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "fuego",
-      "traffic": "200+",
+      "name": "montoro",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "río paraná",
-      "traffic": "200+",
+      "name": "pelicans - lakers",
+      "traffic": "1000+",
       "rank": 4
     },
     {
-      "name": "marcelo tinelli",
-      "traffic": "100+",
+      "name": "enzo fernández",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "tom hanks",
-      "traffic": "200+",
+      "name": "eclipse solar anular",
+      "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "thor",
+      "name": "fuego",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "balneario",
+      "name": "río paraná",
       "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "nicolás repetto",
-      "traffic": "100+",
+      "name": "marcelo tinelli",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "kings - nets",
-      "traffic": "500+",
+      "name": "tom hanks",
+      "traffic": "200+",
       "rank": 10
     }
   ]
