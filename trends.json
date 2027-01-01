@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:00:37Z",
+  "updated": "2027-01-01T08:30:25Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -19,38 +19,38 @@
       "rank": 3
     },
     {
+      "name": "quinta presidencial de olivos",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
       "name": "coppola",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "new year's day",
       "traffic": "1000+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "muñecos en la plata",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "inflación",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "la popu",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "2027",
       "traffic": "2000+",
-      "rank": 9
-    },
-    {
-      "name": "pirotecnia",
-      "traffic": "200+",
       "rank": 10
     }
   ]
