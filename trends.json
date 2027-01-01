@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-01T04:30:15Z",
+  "updated": "2027-01-01T05:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "coppola",
+      "name": "sebastian",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "new year's day",
-      "traffic": "500+",
+      "name": "coppola",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "inflación",
-      "traffic": "200+",
+      "name": "new year's day",
+      "traffic": "500+",
       "rank": 3
+    },
+    {
+      "name": "inflación",
+      "traffic": "500+",
+      "rank": 4
     },
     {
       "name": "la popu",
       "traffic": "100+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "pirotecnia",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "marina silva",
       "traffic": "100+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "champagne",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "happy new year",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "fecha",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "radio",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
