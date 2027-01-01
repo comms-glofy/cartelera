@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-01T13:00:20Z",
+  "updated": "2027-01-01T13:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "río paraguay",
-      "traffic": "500+",
+      "name": "la cocina rebelde",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "louie pérez",
-      "traffic": "500+",
+      "name": "río paraguay",
+      "traffic": "100+",
       "rank": 2
+    },
+    {
+      "name": "louie pérez",
+      "traffic": "1000+",
+      "rank": 3
     },
     {
       "name": "la capital",
       "traffic": "100+",
-      "rank": 3
-    },
-    {
-      "name": "pampita",
-      "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "guillermo coppola salud",
+      "name": "pampita",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "a",
+      "name": "guillermo coppola salud",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "lewis hamilton",
-      "traffic": "100+",
+      "name": "a",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "sebastian",
+      "name": "lewis hamilton",
       "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "quinta presidencial de olivos",
-      "traffic": "200+",
+      "name": "sebastian",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "new year's day",
-      "traffic": "5000+",
+      "name": "quinta presidencial de olivos",
+      "traffic": "200+",
       "rank": 10
     }
   ]
