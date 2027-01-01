@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-01T22:30:16Z",
+  "updated": "2027-01-01T23:00:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "estados unidos",
+      "traffic": "100+",
+      "rank": 1
+    },
+    {
       "name": "trabajo",
       "traffic": "200+",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "copa libertadores 2027",
       "traffic": "100+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "todo noticias",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "mamá de tini",
       "traffic": "500+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "antónio damásio",
       "traffic": "100+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "wizards - spurs",
       "traffic": "1000+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "montoro",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "rodrigo rey",
       "traffic": "1000+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "martín palermo",
       "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "club atlético unión",
-      "traffic": "200+",
       "rank": 10
     }
   ]
