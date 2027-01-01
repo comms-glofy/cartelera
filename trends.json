@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-01T04:00:18Z",
+  "updated": "2027-01-01T04:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "new year's day",
-      "traffic": "200+",
+      "name": "coppola",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "new year's day",
+      "traffic": "500+",
+      "rank": 2
     },
     {
       "name": "inflación",
       "traffic": "200+",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "la popu",
       "traffic": "100+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "pirotecnia",
       "traffic": "200+",
-      "rank": 4
-    },
-    {
-      "name": "happy new year",
-      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "champagne",
+      "name": "marina silva",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "fecha",
+      "name": "champagne",
       "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "radio",
-      "traffic": "1000+",
+      "name": "happy new year",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "ciberataque bancos",
+      "name": "fecha",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "anthropic",
-      "traffic": "200+",
+      "name": "radio",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
