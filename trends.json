@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-01T19:00:16Z",
+  "updated": "2027-01-01T19:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "misiones",
-      "traffic": "200+",
+      "name": "leeds - everton",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "leeds",
+      "name": "burnley",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "manchester united football club",
+      "name": "al hilal",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "arthur sales",
-      "traffic": "2000+",
+      "name": "misiones",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "al nassr",
-      "traffic": "2000+",
+      "name": "manchester united football club",
+      "traffic": "200+",
       "rank": 5
+    },
+    {
+      "name": "arthur sales",
+      "traffic": "5000+",
+      "rank": 6
     },
     {
       "name": "jubilaciones",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "comisario",
       "traffic": "200+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "kiefer sutherland",
       "traffic": "100+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "al-nassr - al hilal",
       "traffic": "10000+",
-      "rank": 9
-    },
-    {
-      "name": "benjamín vicuña",
-      "traffic": "500+",
       "rank": 10
     }
   ]
