@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:00:18Z",
+  "updated": "2027-01-01T18:04:29Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -34,23 +34,23 @@
       "rank": 6
     },
     {
-      "name": "west ham",
-      "traffic": "500+",
-      "rank": 7
-    },
-    {
       "name": "kiefer sutherland",
       "traffic": "100+",
-      "rank": 8
+      "rank": 7
     },
     {
       "name": "al-nassr - al hilal",
       "traffic": "10000+",
-      "rank": 9
+      "rank": 8
     },
     {
       "name": "benjamín vicuña",
       "traffic": "500+",
+      "rank": 9
+    },
+    {
+      "name": "aerolínea",
+      "traffic": "200+",
       "rank": 10
     }
   ]
