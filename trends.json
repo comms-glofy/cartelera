@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-01T03:30:17Z",
+  "updated": "2027-01-01T04:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "new year's day",
+      "traffic": "200+",
+      "rank": 1
+    },
+    {
+      "name": "inflación",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "la popu",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "pirotecnia",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
       "name": "happy new year",
       "traffic": "100+",
-      "rank": 1
+      "rank": 5
     },
     {
       "name": "champagne",
       "traffic": "100+",
-      "rank": 2
+      "rank": 6
     },
     {
       "name": "fecha",
       "traffic": "200+",
-      "rank": 3
+      "rank": 7
     },
     {
       "name": "radio",
       "traffic": "1000+",
-      "rank": 4
+      "rank": 8
     },
     {
       "name": "ciberataque bancos",
       "traffic": "200+",
-      "rank": 5
-    },
-    {
-      "name": "anthropic",
-      "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "ricky martin",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "bengals - ravens",
-      "traffic": "100+",
-      "rank": 8
-    },
-    {
-      "name": "luck ra",
-      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "suns - knicks",
-      "traffic": "500+",
+      "name": "anthropic",
+      "traffic": "200+",
       "rank": 10
     }
   ]
