@@ -1,55 +1,55 @@
 {
-  "updated": "2027-01-01T06:30:16Z",
+  "updated": "2027-01-01T07:00:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "sebastian",
+      "name": "a",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "coppola",
+      "name": "lewis hamilton",
       "traffic": "100+",
       "rank": 2
     },
     {
+      "name": "sebastian",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
+      "name": "coppola",
+      "traffic": "100+",
+      "rank": 4
+    },
+    {
       "name": "new year's day",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "muñecos en la plata",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "inflación",
       "traffic": "500+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "la popu",
       "traffic": "100+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "2027",
       "traffic": "2000+",
-      "rank": 7
-    },
-    {
-      "name": "pirotecnia",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "marina silva",
-      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "champagne",
+      "name": "pirotecnia",
       "traffic": "200+",
       "rank": 10
     }
