@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-01T12:30:16Z",
+  "updated": "2027-01-01T13:00:20Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "louie pérez",
-      "traffic": "200+",
+      "name": "río paraguay",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "guillermo coppola salud",
-      "traffic": "200+",
+      "name": "louie pérez",
+      "traffic": "500+",
       "rank": 2
     },
     {
-      "name": "a",
-      "traffic": "200+",
+      "name": "la capital",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "lewis hamilton",
+      "name": "pampita",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "sebastian",
-      "traffic": "100+",
+      "name": "guillermo coppola salud",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "quinta presidencial de olivos",
+      "name": "a",
       "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "new year's day",
-      "traffic": "2000+",
+      "name": "lewis hamilton",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "muñecos en la plata",
-      "traffic": "200+",
+      "name": "sebastian",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "inflación",
-      "traffic": "500+",
+      "name": "quinta presidencial de olivos",
+      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "la popu",
-      "traffic": "100+",
+      "name": "new year's day",
+      "traffic": "5000+",
       "rank": 10
     }
   ]
