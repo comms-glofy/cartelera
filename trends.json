@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-01T03:00:15Z",
+  "updated": "2027-01-01T03:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "radio",
-      "traffic": "200+",
+      "name": "happy new year",
+      "traffic": "100+",
       "rank": 1
+    },
+    {
+      "name": "champagne",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "fecha",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "radio",
+      "traffic": "1000+",
+      "rank": 4
     },
     {
       "name": "ciberataque bancos",
       "traffic": "200+",
-      "rank": 2
+      "rank": 5
     },
     {
       "name": "anthropic",
       "traffic": "100+",
-      "rank": 3
+      "rank": 6
     },
     {
       "name": "ricky martin",
       "traffic": "200+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "bengals - ravens",
       "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "suns - knicks",
-      "traffic": "200+",
-      "rank": 6
-    },
-    {
-      "name": "luck ra",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "robert pattinson",
-      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "concejal",
-      "traffic": "200+",
+      "name": "luck ra",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "67",
-      "traffic": "100+",
+      "name": "suns - knicks",
+      "traffic": "500+",
       "rank": 10
     }
   ]
