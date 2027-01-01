@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-01T20:30:16Z",
+  "updated": "2027-01-01T21:00:21Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
+      "name": "feriados 2027",
+      "traffic": "500+",
+      "rank": 1
+    },
+    {
+      "name": "juliana awada",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
       "name": "racing",
       "traffic": "200+",
-      "rank": 1
+      "rank": 3
     },
     {
       "name": "talleres",
       "traffic": "200+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "leeds - everton",
-      "traffic": "2000+",
-      "rank": 3
+      "traffic": "5000+",
+      "rank": 5
     },
     {
       "name": "burnley",
       "traffic": "200+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "lotería",
       "traffic": "200+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "misiones",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "manchester united football club",
       "traffic": "200+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "arthur sales",
       "traffic": "10000+",
-      "rank": 8
-    },
-    {
-      "name": "al nassr",
-      "traffic": "2000+",
-      "rank": 9
-    },
-    {
-      "name": "jubilaciones",
-      "traffic": "200+",
       "rank": 10
     }
   ]
