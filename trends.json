@@ -1,55 +1,55 @@
 {
-  "updated": "2027-01-01T01:30:14Z",
+  "updated": "2027-01-01T02:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "thunder - heat",
-      "traffic": "200+",
+      "name": "concejal",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "neuquén",
+      "name": "67",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "montoro",
-      "traffic": "100+",
+      "name": "cher",
+      "traffic": "200+",
       "rank": 3
+    },
+    {
+      "name": "thunder - heat",
+      "traffic": "200+",
+      "rank": 4
+    },
+    {
+      "name": "neuquén",
+      "traffic": "100+",
+      "rank": 5
+    },
+    {
+      "name": "montoro",
+      "traffic": "200+",
+      "rank": 6
     },
     {
       "name": "pelicans - lakers",
       "traffic": "1000+",
-      "rank": 4
+      "rank": 7
     },
     {
       "name": "enzo fernández",
       "traffic": "200+",
-      "rank": 5
+      "rank": 8
     },
     {
       "name": "eclipse solar anular",
       "traffic": "100+",
-      "rank": 6
-    },
-    {
-      "name": "fuego",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "río paraná",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "marcelo tinelli",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "tom hanks",
+      "name": "fuego",
       "traffic": "200+",
       "rank": 10
     }
