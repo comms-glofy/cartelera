@@ -1,55 +1,55 @@
 {
-  "updated": "2027-01-01T17:30:16Z",
+  "updated": "2027-01-01T18:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "manchester united football club",
+      "name": "misiones",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "arthur sales",
-      "traffic": "500+",
+      "name": "leeds",
+      "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "jubilaciones",
+      "name": "manchester united football club",
       "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "comisario",
-      "traffic": "100+",
+      "name": "arthur sales",
+      "traffic": "1000+",
       "rank": 4
+    },
+    {
+      "name": "jubilaciones",
+      "traffic": "200+",
+      "rank": 5
+    },
+    {
+      "name": "comisario",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "west ham",
+      "traffic": "500+",
+      "rank": 7
     },
     {
       "name": "kiefer sutherland",
       "traffic": "100+",
-      "rank": 5
-    },
-    {
-      "name": "al-nassr - al hilal",
-      "traffic": "5000+",
-      "rank": 6
-    },
-    {
-      "name": "benjamín vicuña",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "aerolínea",
-      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "salario",
-      "traffic": "100+",
+      "name": "al-nassr - al hilal",
+      "traffic": "10000+",
       "rank": 9
     },
     {
-      "name": "bristol city - west ham",
+      "name": "benjamín vicuña",
       "traffic": "500+",
       "rank": 10
     }
