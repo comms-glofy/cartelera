@@ -1,55 +1,55 @@
 {
-  "updated": "2027-01-01T02:23:07Z",
+  "updated": "2027-01-01T02:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "luck ra",
+      "name": "ricky martin",
       "traffic": "200+",
       "rank": 1
     },
     {
+      "name": "bengals - ravens",
+      "traffic": "100+",
+      "rank": 2
+    },
+    {
+      "name": "luck ra",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
       "name": "suns - knicks",
       "traffic": "200+",
-      "rank": 2
+      "rank": 4
     },
     {
       "name": "robert pattinson",
       "traffic": "100+",
-      "rank": 3
+      "rank": 5
     },
     {
       "name": "concejal",
       "traffic": "100+",
-      "rank": 4
+      "rank": 6
     },
     {
       "name": "67",
       "traffic": "100+",
-      "rank": 5
+      "rank": 7
     },
     {
       "name": "cher",
       "traffic": "200+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "thunder - heat",
       "traffic": "500+",
-      "rank": 7
-    },
-    {
-      "name": "neuquén",
-      "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "pelicans - lakers",
-      "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "enzo fernández",
+      "name": "neuquén",
       "traffic": "200+",
       "rank": 10
     }
