@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-01T23:00:16Z",
+  "updated": "2027-01-01T23:30:14Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "estados unidos",
+      "name": "marte",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "trabajo",
+      "name": "mercado cambiario",
       "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "copa libertadores 2027",
-      "traffic": "100+",
+      "name": "iran",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "todo noticias",
-      "traffic": "1000+",
+      "name": "fin de semana",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "mamá de tini",
-      "traffic": "500+",
+      "name": "estados unidos",
+      "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "antónio damásio",
-      "traffic": "100+",
+      "name": "trabajo",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "wizards - spurs",
-      "traffic": "1000+",
+      "name": "copa libertadores 2027",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "montoro",
-      "traffic": "500+",
+      "name": "todo noticias",
+      "traffic": "2000+",
       "rank": 8
     },
     {
-      "name": "rodrigo rey",
+      "name": "mamá de tini",
       "traffic": "1000+",
       "rank": 9
     },
     {
-      "name": "martín palermo",
-      "traffic": "500+",
+      "name": "antónio damásio",
+      "traffic": "100+",
       "rank": 10
     }
   ]
