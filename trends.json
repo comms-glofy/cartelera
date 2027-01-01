@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-01T00:00:18Z",
+  "updated": "2027-01-01T00:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "tom hanks",
-      "traffic": "100+",
+      "name": "pelicans - lakers",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "nicolás repetto",
+      "name": "enzo fernández",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "kings - nets",
-      "traffic": "200+",
+      "name": "fuego",
+      "traffic": "100+",
       "rank": 3
     },
     {
-      "name": "contrabando",
-      "traffic": "100+",
+      "name": "río paraná",
+      "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "empleado",
+      "name": "marcelo tinelli",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "economía",
-      "traffic": "500+",
+      "name": "tom hanks",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "mauro coronel",
-      "traffic": "200+",
+      "name": "thor",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "sky",
-      "traffic": "100+",
+      "name": "balneario",
+      "traffic": "200+",
       "rank": 8
     },
     {
-      "name": "scuderia ferrari",
-      "traffic": "200+",
+      "name": "nicolás repetto",
+      "traffic": "100+",
       "rank": 9
     },
     {
-      "name": "2026",
-      "traffic": "2000+",
+      "name": "kings - nets",
+      "traffic": "500+",
       "rank": 10
     }
   ]
