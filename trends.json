@@ -1,10 +1,10 @@
 {
-  "updated": "2027-01-01T20:00:24Z",
+  "updated": "2027-01-01T20:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "burnley - sheffield united",
+      "name": "racing",
       "traffic": "200+",
       "rank": 1
     },
@@ -19,38 +19,38 @@
       "rank": 3
     },
     {
-      "name": "misiones",
+      "name": "burnley",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "manchester united football club",
+      "name": "lotería",
       "traffic": "200+",
       "rank": 5
     },
     {
+      "name": "misiones",
+      "traffic": "200+",
+      "rank": 6
+    },
+    {
+      "name": "manchester united football club",
+      "traffic": "200+",
+      "rank": 7
+    },
+    {
       "name": "arthur sales",
       "traffic": "10000+",
-      "rank": 6
+      "rank": 8
     },
     {
       "name": "al nassr",
       "traffic": "2000+",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "jubilaciones",
       "traffic": "200+",
-      "rank": 8
-    },
-    {
-      "name": "comisario",
-      "traffic": "500+",
-      "rank": 9
-    },
-    {
-      "name": "kiefer sutherland",
-      "traffic": "100+",
       "rank": 10
     }
   ]
