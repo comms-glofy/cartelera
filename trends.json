@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-31T23:30:16Z",
+  "updated": "2027-01-01T00:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "kings - nets",
-      "traffic": "200+",
+      "name": "tom hanks",
+      "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "contrabando",
+      "name": "nicolás repetto",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "empleado",
-      "traffic": "100+",
+      "name": "kings - nets",
+      "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "sky",
+      "name": "contrabando",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "mauro coronel",
+      "name": "empleado",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "scuderia ferrari",
-      "traffic": "200+",
+      "name": "economía",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "2026",
-      "traffic": "2000+",
+      "name": "mauro coronel",
+      "traffic": "200+",
       "rank": 7
     },
     {
-      "name": "soon-yi previn",
-      "traffic": "200+",
+      "name": "sky",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "guillermo tofoni",
+      "name": "scuderia ferrari",
       "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "formosa",
-      "traffic": "1000+",
+      "name": "2026",
+      "traffic": "2000+",
       "rank": 10
     }
   ]
