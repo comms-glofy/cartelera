@@ -1,11 +1,11 @@
 {
-  "updated": "2027-01-02T04:00:20Z",
+  "updated": "2027-01-02T04:30:17Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
       "name": "jazz - celtics",
-      "traffic": "500+",
+      "traffic": "1000+",
       "rank": 1
     },
     {
@@ -15,7 +15,7 @@
     },
     {
       "name": "rincón de los sauces",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "rank": 3
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "name": "bucks - 76ers",
-      "traffic": "500+",
+      "traffic": "1000+",
       "rank": 10
     }
   ]
