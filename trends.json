@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T04:30:17Z",
+  "updated": "2027-01-02T05:00:04Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
@@ -19,38 +19,38 @@
       "rank": 3
     },
     {
-      "name": "rockets - mavericks",
-      "traffic": "500+",
+      "name": "alcalde",
+      "traffic": "5000+",
       "rank": 4
+    },
+    {
+      "name": "rockets - mavericks",
+      "traffic": "1000+",
+      "rank": 5
     },
     {
       "name": "aeropuerto internacional de fort lauderdale-hollywood",
       "traffic": "200+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "artemis ii",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "artemis 2",
       "traffic": "500+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "pistons - magic",
       "traffic": "200+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "playstation",
       "traffic": "100+",
-      "rank": 9
-    },
-    {
-      "name": "bucks - 76ers",
-      "traffic": "1000+",
       "rank": 10
     }
   ]
