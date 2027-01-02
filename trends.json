@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-02T00:00:15Z",
+  "updated": "2027-01-02T00:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "alpine f1 team",
-      "traffic": "200+",
+      "name": "fecha de cobro anses",
+      "traffic": "500+",
       "rank": 1
     },
     {
-      "name": "marte",
+      "name": "nicolás domínguez",
       "traffic": "100+",
       "rank": 2
     },
     {
-      "name": "mercado cambiario",
+      "name": "alpine f1 team",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "spurs",
+      "name": "marte",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "fin de semana",
-      "traffic": "500+",
+      "name": "mercado cambiario",
+      "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "estados unidos",
+      "name": "spurs",
       "traffic": "100+",
       "rank": 6
     },
     {
-      "name": "trabajo",
-      "traffic": "1000+",
+      "name": "fin de semana",
+      "traffic": "500+",
       "rank": 7
     },
     {
-      "name": "copa libertadores 2027",
-      "traffic": "200+",
+      "name": "estados unidos",
+      "traffic": "100+",
       "rank": 8
     },
     {
-      "name": "todo noticias",
+      "name": "trabajo",
       "traffic": "2000+",
       "rank": 9
     },
     {
-      "name": "mamá de tini",
-      "traffic": "1000+",
+      "name": "copa libertadores 2027",
+      "traffic": "200+",
       "rank": 10
     }
   ]
