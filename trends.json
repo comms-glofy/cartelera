@@ -1,55 +1,55 @@
 {
-  "updated": "2027-01-02T11:00:39Z",
+  "updated": "2027-01-02T11:30:16Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "bill gates",
+      "name": "ricky martin",
       "traffic": "100+",
       "rank": 1
     },
     {
-      "name": "robot",
+      "name": "bill gates",
       "traffic": "100+",
       "rank": 2
     },
     {
+      "name": "robot",
+      "traffic": "100+",
+      "rank": 3
+    },
+    {
       "name": "jazz - celtics",
       "traffic": "1000+",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "eeuu ataque iran",
       "traffic": "200+",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "rincón de los sauces",
       "traffic": "2000+",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "colapinto",
       "traffic": "200+",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "alcalde",
       "traffic": "5000+",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "rockets - mavericks",
       "traffic": "1000+",
-      "rank": 8
-    },
-    {
-      "name": "aeropuerto internacional de fort lauderdale-hollywood",
-      "traffic": "200+",
       "rank": 9
     },
     {
-      "name": "artemis ii",
+      "name": "aeropuerto internacional de fort lauderdale-hollywood",
       "traffic": "200+",
       "rank": 10
     }
