@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-02T12:02:23Z",
+  "updated": "2027-01-02T12:30:15Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "brighton - manchester united",
+      "name": "rayo vallecano - atlético madrid",
       "traffic": "1000+",
       "rank": 1
     },
     {
-      "name": "culturismo",
-      "traffic": "200+",
+      "name": "brighton - manchester united",
+      "traffic": "2000+",
       "rank": 2
     },
     {
-      "name": "cagliari - genoa",
+      "name": "culturismo",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "ricky martin",
+      "name": "cagliari - genoa",
       "traffic": "200+",
       "rank": 4
     },
     {
-      "name": "bill gates",
+      "name": "raphael veiga",
       "traffic": "100+",
       "rank": 5
     },
     {
-      "name": "¿cuando cobro anses?",
-      "traffic": "100+",
+      "name": "ricky martin",
+      "traffic": "200+",
       "rank": 6
     },
     {
-      "name": "robot",
+      "name": "bill gates",
       "traffic": "100+",
       "rank": 7
     },
     {
+      "name": "robot",
+      "traffic": "100+",
+      "rank": 8
+    },
+    {
       "name": "jazz - celtics",
       "traffic": "1000+",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "eeuu ataque iran",
       "traffic": "200+",
-      "rank": 9
-    },
-    {
-      "name": "rincón de los sauces",
-      "traffic": "2000+",
       "rank": 10
     }
   ]
