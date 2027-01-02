@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-02T00:30:15Z",
+  "updated": "2027-01-02T01:00:19Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "fecha de cobro anses",
-      "traffic": "500+",
+      "name": "antonio damasio",
+      "traffic": "200+",
       "rank": 1
     },
     {
-      "name": "nicolás domínguez",
-      "traffic": "100+",
+      "name": "marco trungelliti",
+      "traffic": "200+",
       "rank": 2
     },
     {
-      "name": "alpine f1 team",
+      "name": "raptors - clippers",
       "traffic": "200+",
       "rank": 3
     },
     {
-      "name": "marte",
+      "name": "lucas blondel",
       "traffic": "100+",
       "rank": 4
     },
     {
-      "name": "mercado cambiario",
+      "name": "matías galarza",
       "traffic": "200+",
       "rank": 5
     },
     {
-      "name": "spurs",
-      "traffic": "100+",
+      "name": "fecha de cobro anses",
+      "traffic": "500+",
       "rank": 6
     },
     {
-      "name": "fin de semana",
-      "traffic": "500+",
+      "name": "nicolás domínguez",
+      "traffic": "100+",
       "rank": 7
     },
     {
-      "name": "estados unidos",
-      "traffic": "100+",
+      "name": "alpine f1 team",
+      "traffic": "500+",
       "rank": 8
     },
     {
-      "name": "trabajo",
-      "traffic": "2000+",
+      "name": "mercado cambiario",
+      "traffic": "500+",
       "rank": 9
     },
     {
-      "name": "copa libertadores 2027",
-      "traffic": "200+",
+      "name": "marte",
+      "traffic": "100+",
       "rank": 10
     }
   ]
