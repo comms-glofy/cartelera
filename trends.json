@@ -1,56 +1,56 @@
 {
-  "updated": "2027-01-02T11:30:16Z",
+  "updated": "2027-01-02T12:00:18Z",
   "source": "Google Trends Argentina",
   "geo": "AR",
   "trends": [
     {
-      "name": "ricky martin",
-      "traffic": "100+",
+      "name": "brighton - manchester united",
+      "traffic": "1000+",
       "rank": 1
+    },
+    {
+      "name": "culturismo",
+      "traffic": "200+",
+      "rank": 2
+    },
+    {
+      "name": "cagliari - genoa",
+      "traffic": "200+",
+      "rank": 3
+    },
+    {
+      "name": "ricky martin",
+      "traffic": "200+",
+      "rank": 4
     },
     {
       "name": "bill gates",
       "traffic": "100+",
-      "rank": 2
+      "rank": 5
+    },
+    {
+      "name": "¿cuando cobro anses?",
+      "traffic": "100+",
+      "rank": 6
     },
     {
       "name": "robot",
       "traffic": "100+",
-      "rank": 3
+      "rank": 7
     },
     {
       "name": "jazz - celtics",
       "traffic": "1000+",
-      "rank": 4
+      "rank": 8
     },
     {
       "name": "eeuu ataque iran",
       "traffic": "200+",
-      "rank": 5
+      "rank": 9
     },
     {
       "name": "rincón de los sauces",
       "traffic": "2000+",
-      "rank": 6
-    },
-    {
-      "name": "colapinto",
-      "traffic": "200+",
-      "rank": 7
-    },
-    {
-      "name": "alcalde",
-      "traffic": "5000+",
-      "rank": 8
-    },
-    {
-      "name": "rockets - mavericks",
-      "traffic": "1000+",
-      "rank": 9
-    },
-    {
-      "name": "aeropuerto internacional de fort lauderdale-hollywood",
-      "traffic": "200+",
       "rank": 10
     }
   ]
